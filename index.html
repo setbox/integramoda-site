@@ -60,18 +60,6 @@
 </head>
 <body class="font-sans antialiased">
 
-  <!-- Announcement bar -->
-  <div class="bg-[#FEE7E8] border-b border-[#FEC3C6]" hidden>
-    <a href="#precos" class="block">
-      <div class="max-w-5xl mx-auto px-4 md:px-8 h-9 flex items-center justify-center gap-2">
-        <span class="text-[11px] font-semibold bg-[#AF0914] text-white px-2 py-0.5 rounded-full">Lançamento</span>
-        <span class="text-[12px] text-[#AF0914] hidden sm:inline">Aproveite o desconto promocional de lançamento da Integra Moda</span>
-        <span class="text-[12px] text-[#AF0914] sm:hidden">Desconto de lançamento</span>
-        <span class="text-[12px] text-[#AF0914] font-medium">· Ver preços →</span>
-      </div>
-    </a>
-  </div>
-
   <!-- Nav -->
   <nav id="site-nav" class="fixed top-0 inset-x-0 z-50 backdrop-blur-md">
     <div class="nav-layer-glass absolute inset-0 -z-10" aria-hidden="true"></div>
@@ -344,10 +332,10 @@
           </div>
         </div>
 
-        <!-- Setup steps table -->
+        <!-- Implantação steps table -->
         <div class="mt-12 md:mt-16 bg-white border border-[#E5E5E5] rounded-xl overflow-hidden">
           <div class="px-6 py-4 border-b border-[#F0F0F0]">
-            <p class="text-[13px] font-semibold text-[#111111]">Etapas do setup de integração</p>
+            <p class="text-[13px] font-semibold text-[#111111]">Etapas da implantação, incluída em todos os planos</p>
           </div>
           <div class="overflow-x-auto">
             <table class="w-full text-[13px]">
@@ -359,7 +347,7 @@
               </thead>
               <tbody>
                 <tr class="border-b border-[#F5F5F5]">
-                  <td class="px-6 py-4 font-medium text-[#111111] whitespace-nowrap">Setup &amp; Mapeamento</td>
+                  <td class="px-6 py-4 font-medium text-[#111111] whitespace-nowrap">Levantamento &amp; Mapeamento</td>
                   <td class="px-4 py-4 text-[#666666]">Levantamento de campos, construção do mapeamento de campos, configuração de credenciais e estruturação do ambiente</td>
                 </tr>
                 <tr class="border-b border-[#F5F5F5]">
@@ -485,7 +473,7 @@
       </div>
     </section>
 
-    <!-- BENEFÍCIOS / PLANO -->
+    <!-- BENEFÍCIOS -->
     <section class="py-16 md:py-24 border-b border-[#E5E5E5]">
       <div class="max-w-5xl mx-auto px-4 md:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 md:gap-16 items-start">
@@ -494,106 +482,181 @@
             <h2 class="text-[26px] md:text-[32px] font-bold leading-[1.2] tracking-tight text-[#111111] mb-5">
               Nunca mais procure por um evento que sumiu.
             </h2>
-            <p class="text-[15px] leading-[1.8] text-[#555555] mb-8">
+            <p class="text-[15px] leading-[1.8] text-[#555555]">
               90 dias de histórico completo de cada integração processada. Cada webhook, cada transformação, cada resposta do ERP - tudo registrado e auditável.
             </p>
-            <ul class="space-y-4">
-              <li class="flex gap-3 items-start">
-                <span class="text-[#AF0914] flex-shrink-0 font-bold mt-0.5">✓</span>
-                <div>
-                  <p class="text-[14px] font-medium text-[#111111]">Zero retrabalho</p>
-                  <p class="text-[13px] text-[#888888]">Dados fluem automaticamente - sem digitação manual, sem importação de arquivos</p>
-                </div>
-              </li>
-              <li class="flex gap-3 items-start">
-                <span class="text-[#AF0914] flex-shrink-0 font-bold mt-0.5">✓</span>
-                <div>
-                  <p class="text-[14px] font-medium text-[#111111]">Sincronismo bilateral</p>
-                  <p class="text-[13px] text-[#888888]">Fluxo em duas vias - do PLM para o ERP e do ERP para o PLM</p>
-                </div>
-              </li>
-              <li class="flex gap-3 items-start">
-                <span class="text-[#AF0914] flex-shrink-0 font-bold mt-0.5">✓</span>
-                <div>
-                  <p class="text-[14px] font-medium text-[#111111]">Tarefas agendadas</p>
-                  <p class="text-[13px] text-[#888888]">Configure sincronismos periódicos de imagens, precificação, grade e outros dados</p>
-                </div>
-              </li>
-              <li class="flex gap-3 items-start">
-                <span class="text-[#AF0914] flex-shrink-0 font-bold mt-0.5">✓</span>
-                <div>
-                  <p class="text-[14px] font-medium text-[#111111]">Mapeamento de campos configurável</p>
-                  <p class="text-[13px] text-[#888888]">Mapeamento de campos específico para sua operação</p>
-                </div>
-              </li>
-              <li class="flex gap-3 items-start">
-                <span class="text-[#AF0914] flex-shrink-0 font-bold mt-0.5">✓</span>
-                <div>
-                  <p class="text-[14px] font-medium text-[#111111]">Sem limite de marcas</p>
-                  <p class="text-[13px] text-[#888888]">Todas as marcas da sua empresa em um único painel, sem custo por marca</p>
-                </div>
-              </li>
-              <li class="flex gap-3 items-start">
-                <span class="text-[#AF0914] flex-shrink-0 font-bold mt-0.5">✓</span>
-                <div>
-                  <p class="text-[14px] font-medium text-[#111111]">Disponibilidade 24/7</p>
-                  <p class="text-[13px] text-[#888888]">Infraestrutura gerenciada pela equipe da Integra Moda</p>
-                </div>
-              </li>
-              <li class="flex gap-3 items-start">
-                <span class="text-[#AF0914] flex-shrink-0 font-bold mt-0.5">✓</span>
-                <div>
-                  <p class="text-[14px] font-medium text-[#111111]">Continuidade</p>
-                  <p class="text-[13px] text-[#888888]">A integração não depende de quem a construiu. Monitoramento, logs, reprocessamento e suporte seguem, independente de quem está na sua empresa ou na nossa</p>
-                </div>
-              </li>
-            </ul>
           </div>
+          <ul class="space-y-4">
+            <li class="flex gap-3 items-start">
+              <span class="text-[#AF0914] flex-shrink-0 font-bold mt-0.5">✓</span>
+              <div>
+                <p class="text-[14px] font-medium text-[#111111]">Zero retrabalho</p>
+                <p class="text-[13px] text-[#888888]">Dados fluem automaticamente - sem digitação manual, sem importação de arquivos</p>
+              </div>
+            </li>
+            <li class="flex gap-3 items-start">
+              <span class="text-[#AF0914] flex-shrink-0 font-bold mt-0.5">✓</span>
+              <div>
+                <p class="text-[14px] font-medium text-[#111111]">Nos dois sentidos</p>
+                <p class="text-[13px] text-[#888888]">Do ERP para o Coleção Moda e do Coleção Moda para o ERP. O plano define até onde a sua integração vai</p>
+              </div>
+            </li>
+            <li class="flex gap-3 items-start">
+              <span class="text-[#AF0914] flex-shrink-0 font-bold mt-0.5">✓</span>
+              <div>
+                <p class="text-[14px] font-medium text-[#111111]">Tarefas agendadas</p>
+                <p class="text-[13px] text-[#888888]">Configure sincronismos periódicos de imagens, precificação, grade e outros dados</p>
+              </div>
+            </li>
+            <li class="flex gap-3 items-start">
+              <span class="text-[#AF0914] flex-shrink-0 font-bold mt-0.5">✓</span>
+              <div>
+                <p class="text-[14px] font-medium text-[#111111]">Mapeamento de campos configurável</p>
+                <p class="text-[13px] text-[#888888]">Mapeamento de campos específico para sua operação</p>
+              </div>
+            </li>
+            <li class="flex gap-3 items-start">
+              <span class="text-[#AF0914] flex-shrink-0 font-bold mt-0.5">✓</span>
+              <div>
+                <p class="text-[14px] font-medium text-[#111111]">Sem limite de marcas</p>
+                <p class="text-[13px] text-[#888888]">Todas as marcas da sua empresa em um único painel, sem custo por marca</p>
+              </div>
+            </li>
+            <li class="flex gap-3 items-start">
+              <span class="text-[#AF0914] flex-shrink-0 font-bold mt-0.5">✓</span>
+              <div>
+                <p class="text-[14px] font-medium text-[#111111]">Disponibilidade 24/7</p>
+                <p class="text-[13px] text-[#888888]">Infraestrutura gerenciada pela equipe da Integra Moda</p>
+              </div>
+            </li>
+            <li class="flex gap-3 items-start">
+              <span class="text-[#AF0914] flex-shrink-0 font-bold mt-0.5">✓</span>
+              <div>
+                <p class="text-[14px] font-medium text-[#111111]">Continuidade</p>
+                <p class="text-[13px] text-[#888888]">A integração não depende de quem a construiu. Monitoramento, logs, reprocessamento e suporte seguem, independente de quem está na sua empresa ou na nossa</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-          <!-- Pricing card -->
-          <div id="precos">
-            <div class="border border-[#E5E5E5] rounded-xl p-6 md:p-8 bg-white">
-              <p class="text-[12px] text-[#888888] font-medium uppercase tracking-wide mb-4">Plano mensal</p>
-              <div class="flex items-baseline gap-1.5 mb-1">
-                <span class="text-[42px] font-bold text-[#111111] tracking-tight">R$ 299,90</span>
+    <!-- PREÇOS -->
+    <section id="precos" class="py-16 md:py-24 border-b border-[#E5E5E5] scroll-mt-14">
+      <div class="max-w-5xl mx-auto px-4 md:px-8">
+        <p class="text-[11px] text-[#AF0914] font-semibold tracking-wide uppercase mb-3 text-center">Preços</p>
+        <h2 class="text-[28px] md:text-[38px] font-bold leading-[1.15] tracking-tight text-[#111111] mb-4 text-center max-w-2xl mx-auto">
+          Seu PLM e seu ERP conversando, sem redigitação
+        </h2>
+        <p class="text-[15px] md:text-[16px] leading-[1.7] text-[#555555] text-center max-w-xl mx-auto mb-10 md:mb-14">
+          Sem custo de implantação. Você paga uma mensalidade, a partir da assinatura, e escolhe até onde a integração vai.
+        </p>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-5 items-stretch">
+            <article class="bg-white border border-[#E5E5E5] rounded-xl p-6 md:p-7 flex flex-col gap-6 hover:border-[#FB0D1C] transition-colors">
+              <div class="flex flex-col gap-2">
+                <h3 class="text-[20px] font-bold text-[#111111]">Essencial</h3>
+                <p class="text-[14px] leading-[1.55] text-[#555555] lg:min-h-[66px]">Os cadastros do ERP chegam ao Coleção Moda. O estilista monta a ficha com insumos reais.</p>
+              </div>
+              <div class="flex items-baseline gap-1.5">
+                <span class="text-[40px] font-extrabold text-[#111111] tracking-tight">R$ 390</span>
                 <span class="text-[15px] text-[#888888]">/mês</span>
               </div>
-              <p class="text-[12px] text-[#888888] mb-8">Impostos inclusos · cobrado mensalmente</p>
-
-              <ul class="space-y-2.5 mb-8">
-                <li class="flex gap-2.5 text-[13px] text-[#444444]"><span class="text-[#AF0914]">✓</span>Plataforma 24h/dia, 7 dias/semana</li>
-                <li class="flex gap-2.5 text-[13px] text-[#444444]"><span class="text-[#AF0914]">✓</span>Sincronismo bilateral PLM ↔ ERP</li>
-                <li class="flex gap-2.5 text-[13px] text-[#444444]"><span class="text-[#AF0914]">✓</span>Mapeamento de campos configurável</li>
-                <li class="flex gap-2.5 text-[13px] text-[#444444]"><span class="text-[#AF0914]">✓</span>Histórico de 90 dias</li>
-                <li class="flex gap-2.5 text-[13px] text-[#444444]"><span class="text-[#AF0914]">✓</span>Logs de sucesso e falha em tempo real</li>
-                <li class="flex gap-2.5 text-[13px] text-[#444444]"><span class="text-[#AF0914]">✓</span>Alertas por e-mail em caso de falha (configurável)</li>
-                <li class="flex gap-2.5 text-[13px] text-[#444444]"><span class="text-[#AF0914]">✓</span>Até 3 usuários para monitoramento</li>
-                <li class="flex gap-2.5 text-[13px] text-[#444444]">
-                  <span class="text-[#AF0914]">✓</span>
-                  <span>2.000 requisições/mês inclusas
-                    <span class="block text-[11px] leading-[1.6] text-[#888888] mt-1">Acima do limite: R$ 0,05 por requisição adicional, cobrada no mês seguinte. Reprocessamento não conta. <a href="faq.html#requisicoes" class="text-[#AF0914]">O que é uma requisição</a></span>
-                  </span>
-                </li>
-                <li class="flex gap-2.5 text-[13px] text-[#444444]">
-                  <span class="text-[#AF0914]">✓</span>
-                  <span>Sem limite de marcas
-                    <span class="block text-[11px] leading-[1.6] text-[#888888] mt-1">Valores por empresa. Cada CNPJ tem contrato, setup e mensalidade próprios</span>
-                  </span>
-                </li>
-                <li class="flex gap-2.5 text-[13px] text-[#444444]"><span class="text-[#AF0914]">✓</span>Suporte via e-mail e telefone (seg a sex)</li>
-                <li class="flex gap-2.5 text-[13px] text-[#444444]"><span class="text-[#AF0914]">✓</span>Treinamento virtual de 1h incluso</li>
-              </ul>
-
-              <div class="border-t border-[#F5F5F5] pt-5">
-                <p class="text-[12px] text-[#888888]">
-                  + R$ 25/mês por usuário adicional<br>
-                  Setup cobrado separadamente, conforme o seu ERP e as integrações escolhidas
-                  <span hidden><br><br>
-                  <span class="block text-center mt-1 bg-[#FEE7E8] border border-[#FEC3C6] text-[#AF0914] rounded-md px-2.5 py-1.5 leading-snug">Setup com <strong>15% de desconto</strong> para contratos assinados em até 7 dias após o envio da proposta.</span></span>
-                </p>
+              <div class="flex flex-col gap-1.5 text-[14px] text-[#555555]">
+                <span><strong class="text-[#111111] font-bold">1 usuário</strong> incluído</span>
+                <span><strong class="text-[#111111] font-bold">2.000 requisições</strong> por mês</span>
               </div>
-            </div>
+              <a href="mailto:contato@setbox.com.br?subject=Integra%20Moda%20-%20Plano%20Essencial" class="block text-center text-[14px] bg-white border border-[#D4D4D4] text-[#111111] px-4 py-3 rounded-[6px] hover:border-[#111111] transition-colors font-semibold">Quero o Essencial</a>
+              <div class="border-t border-[#F0F0F0] pt-5 flex flex-col gap-3">
+                <p class="text-[12px] font-semibold text-[#111111]">Do ERP para o Coleção Moda</p>
+                <ul class="flex flex-col gap-2.5 text-[14px] leading-[1.5] text-[#444444]">
+                  <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Tecidos, com composição, largura e gramatura</span></li>
+                  <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Aviamentos</span></li>
+                  <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Fornecedores de tecido e de aviamento</span></li>
+                  <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Preço e custo dos insumos</span></li>
+                  <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Descrição e preço da peça vindos do ERP</span></li>
+                  <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Cartela de cores</span></li>
+                  <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Tamanhos e grades</span></li>
+                  <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Opções de campos: grupo, linha, marca, etiqueta</span></li>
+                  <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Imagens dos insumos</span></li>
+                </ul>
+              </div>
+            </article>
+            <article class="bg-white border border-[#E5E5E5] rounded-xl p-6 md:p-7 flex flex-col gap-6 hover:border-[#FB0D1C] transition-colors">
+              <div class="flex flex-col gap-2">
+                <h3 class="text-[20px] font-bold text-[#111111]">Padrão</h3>
+                <p class="text-[14px] leading-[1.55] text-[#555555] lg:min-h-[66px]">Os dois sentidos. A peça aprovada vai para o ERP e o código volta para o Coleção Moda.</p>
+              </div>
+              <div class="flex items-baseline gap-1.5">
+                <span class="text-[40px] font-extrabold text-[#111111] tracking-tight">R$ 590</span>
+                <span class="text-[15px] text-[#888888]">/mês</span>
+              </div>
+              <div class="flex flex-col gap-1.5 text-[14px] text-[#555555]">
+                <span><strong class="text-[#111111] font-bold">3 usuários</strong> incluídos</span>
+                <span><strong class="text-[#111111] font-bold">5.000 requisições</strong> por mês</span>
+              </div>
+              <a href="mailto:contato@setbox.com.br?subject=Integra%20Moda%20-%20Plano%20Padr%C3%A3o" class="block text-center text-[14px] bg-white border border-[#D4D4D4] text-[#111111] px-4 py-3 rounded-[6px] hover:border-[#111111] transition-colors font-semibold">Quero o Padrão</a>
+              <div class="border-t border-[#F0F0F0] pt-5 flex flex-col gap-3">
+                <p class="text-[12px] font-semibold text-[#111111]">Tudo do Essencial, mais o envio para o ERP</p>
+                <ul class="flex flex-col gap-2.5 text-[14px] leading-[1.5] text-[#444444]">
+                  <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Peça ou protótipo: referência, descrição, coleção, marca e tipo de peça</span></li>
+                  <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Variantes e grade, com SKU por cor e tamanho</span></li>
+                  <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Código do ERP de volta na peça</span></li>
+                  <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Consumo de tecidos e aviamentos (ficha técnica)</span></li>
+                  <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Composição</span></li>
+                  <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Imagem de capa</span></li>
+                </ul>
+              </div>
+            </article>
+            <article class="relative bg-white border-2 border-[#111111] rounded-xl p-[23px] md:p-[27px] flex flex-col gap-6 hover:border-[#FB0D1C] transition-colors">
+              <p class="absolute -top-[13px] left-[23px] md:left-[27px] bg-[#111111] text-white text-[11px] font-semibold tracking-wide uppercase rounded-[6px] px-2.5 py-1">Recomendado</p>
+              <div class="flex flex-col gap-2">
+                <h3 class="text-[20px] font-bold text-[#111111]">Avançado</h3>
+                <p class="text-[14px] leading-[1.55] text-[#555555] lg:min-h-[66px]">O cadastro completo da peça no ERP, sem nada para completar à mão.</p>
+              </div>
+              <div class="flex items-baseline gap-1.5">
+                <span class="text-[40px] font-extrabold text-[#111111] tracking-tight">R$ 690</span>
+                <span class="text-[15px] text-[#888888]">/mês</span>
+              </div>
+              <div class="flex flex-col gap-1.5 text-[14px] text-[#555555]">
+                <span><strong class="text-[#111111] font-bold">9 usuários</strong> incluídos</span>
+                <span><strong class="text-[#111111] font-bold">10.000 requisições</strong> por mês</span>
+              </div>
+              <a href="mailto:contato@setbox.com.br?subject=Integra%20Moda%20-%20Plano%20Avan%C3%A7ado" class="block text-center text-[14px] bg-[#AF0914] text-white px-4 py-3 rounded-[6px] hover:bg-[#8C0710] transition-colors font-semibold">Quero o Avançado</a>
+              <div class="border-t border-[#F0F0F0] pt-5 flex flex-col gap-3">
+                <p class="text-[12px] font-semibold text-[#111111]">Tudo do Padrão, mais o envio completo</p>
+                <ul class="flex flex-col gap-2.5 text-[14px] leading-[1.5] text-[#444444]">
+                  <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Tabela de medidas</span></li>
+                  <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Estampas</span></li>
+                  <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Precificação e custo da peça</span></li>
+                  <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Detalhes de produção e terceiros</span></li>
+                  <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Acesso por MCP: consulte a integração pelo seu assistente de IA</span></li>
+                </ul>
+              </div>
+            </article>
+        </div>
+
+        <div class="mt-5 bg-[#111111] text-white rounded-xl p-6 md:p-10 flex flex-col md:flex-row md:items-center gap-8 md:gap-10">
+          <div class="md:flex-1 flex flex-col gap-3">
+            <p class="text-[11px] text-[#FF8A91] font-semibold tracking-wide uppercase">Sob Medida</p>
+            <h3 class="text-[24px] md:text-[28px] font-extrabold leading-[1.2] tracking-tight">Precisa de algo fora dos planos?</h3>
+            <p class="text-[15px] leading-[1.6] text-[#B5B5B5]">Contratado junto com qualquer plano, com orçamento próprio para o seu escopo.</p>
+            <a href="mailto:contato@setbox.com.br?subject=Integra%20Moda%20-%20Sob%20Medida" class="self-start mt-2 text-[14px] bg-[#E10C19] text-white px-6 py-3 rounded-[6px] hover:bg-[#AF0914] transition-colors font-semibold">Pedir orçamento</a>
           </div>
+          <ul class="md:flex-1 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3.5 text-[14px] text-[#E5E5E5]">
+            <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#FF8A91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M8 3v10M3 8h10"/></svg><span>Reserva de tecidos e aviamentos</span></li>
+            <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#FF8A91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M8 3v10M3 8h10"/></svg><span>Migração de dados históricos</span></li>
+            <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#FF8A91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M8 3v10M3 8h10"/></svg><span>Ordem de produção</span></li>
+            <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#FF8A91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M8 3v10M3 8h10"/></svg><span>Etapa movida pelo ERP</span></li>
+            <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#FF8A91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M8 3v10M3 8h10"/></svg><span>Pedido</span></li>
+            <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#FF8A91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M8 3v10M3 8h10"/></svg><span>Estoque</span></li>
+          </ul>
+        </div>
+
+        <div class="mt-10 flex flex-col items-center gap-1.5 text-center text-[13px] leading-[1.6] text-[#666666] max-w-3xl mx-auto">
+          <p>Todos os planos: plataforma 24h, histórico de 90 dias, alertas de falha por e-mail e suporte de segunda a sexta.</p>
+          <p>Usuário adicional: R$ 49/mês. Passou do <a href="faq.html#requisicoes" class="text-[#AF0914]">limite de requisições</a>? Até 20% acima, só um aviso por e-mail; acima disso, R$ 49 a cada 1.000 requisições excedentes, no mês seguinte.</p>
+          <p>Contrato mínimo de 24 meses. O token de acesso à API do Coleção Moda é contratado direto com o Coleção Moda.</p>
         </div>
       </div>
     </section>

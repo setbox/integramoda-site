@@ -80,7 +80,9 @@ Nav links: Como funciona, Integrações, Preços, FAQ, then Entrar and the CTA. 
 ## Content Conventions
 
 - Language: Brazilian Portuguese
-- Before changing any public text, read `~/obsidian/setbox/produtos/integramoda/decisoes-de-discurso-comercial.md` and `glossario-e-fronteiras.md`. Never publish hours, setup price, price tiers, or field-level mapping detail.
+- Before changing any public text, read `~/obsidian/setbox/produtos/integramoda/decisoes-de-discurso-comercial.md`, `glossario-e-fronteiras.md` and `modelo-de-precos-por-plano.md`.
+- Plan prices may be published (owner decision of 2026-12-03): the three plans (Essencial, Padrão, Avançado) appear side by side in `index.html#precos`, because the decoy effect only works with all three visible, and the setup the old rule protected no longer exists. Keep the values in sync between `index.html#precos` and the Comercial section of `faq.html`.
+- Still never publish hours, hourly rate, hour-based quotes or field-level mapping detail. Sob Medida goes out as scope and value, never as hours times rate.
 - Never use em dash (—). Use hyphen (-) or comma instead.
 - All CTAs point to `mailto:contato@setbox.com.br`
 - Partner logos use `.logo-partner` class (grayscale → color on hover)
