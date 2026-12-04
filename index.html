@@ -32,10 +32,11 @@
   <meta name="msapplication-TileColor" content="#FB0D1C">
   <meta name="msapplication-config" content="/browserconfig.xml">
   <meta name="theme-color" content="#FB0D1C">
+  <link rel="preload" as="image" href="assets/screenshots/dashboard.webp" type="image/webp">
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
   <script>
     tailwind.config = {
       theme: {
@@ -49,8 +50,12 @@
   </script>
   <style>
     body { background-color: #FAFAFA; color: #111111; }
-    .logo-partner { filter: grayscale(1) opacity(0.4); transition: filter 0.2s, opacity 0.2s; }
-    .logo-partner:hover { filter: grayscale(0) opacity(1); }
+    p { text-wrap: pretty; }
+    h1, h2, h3 { text-wrap: balance; }
+    ::selection { background-color: #FEE7E8; color: #111111; }
+    a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid #AF0914; outline-offset: 3px; border-radius: 4px; }
+    .logo-partner { filter: grayscale(1); opacity: 0.7; mix-blend-mode: multiply; transition: filter 0.2s, opacity 0.2s; }
+    .logo-partner:hover { filter: grayscale(0); opacity: 1; }
     #site-nav { --nav-p: 0; --nav-t: 0; --nav-fg: #FFFFFF; color: var(--nav-fg); border-bottom: 1px solid rgba(229, 229, 229, var(--nav-p)); }
     #site-nav .nav-layer-glass { background-color: rgba(17, 17, 17, 0.35); opacity: calc(1 - var(--nav-p)); }
     #site-nav .nav-layer-solid { background-color: #FAFAFA; opacity: var(--nav-p); }
@@ -66,33 +71,33 @@
     <div class="nav-layer-solid absolute inset-0 -z-10" aria-hidden="true"></div>
     <div class="max-w-5xl mx-auto px-4 md:px-8 h-14 flex items-center justify-between">
       <a href="index.html" class="relative flex items-center gap-2.5">
-        <img src="assets/logo-horizontal-dark.svg" alt="Integra Moda" class="nav-logo-light h-11 w-auto">
-        <img src="assets/logo-horizontal.svg" alt="" aria-hidden="true" class="nav-logo-dark absolute left-0 top-0 h-11 w-auto">
+        <img src="assets/logo-horizontal-dark.svg" alt="Integra Moda" width="2088" height="614" class="nav-logo-light h-11 w-auto">
+        <img src="assets/logo-horizontal.svg" alt="" aria-hidden="true" width="2088" height="614" class="nav-logo-dark absolute left-0 top-0 h-11 w-auto">
       </a>
-      <div class="flex items-center gap-3 md:gap-4 lg:gap-7">
+      <div class="flex items-center gap-2 md:gap-4 lg:gap-7">
         <a href="#como-funciona" class="hidden md:block text-sm hover:opacity-50 transition-opacity">Como funciona</a>
         <a href="integracoes.html" class="hidden md:block text-sm hover:opacity-50 transition-opacity">Integrações</a>
         <a href="#precos" class="hidden md:block text-sm hover:opacity-50 transition-opacity">Preços</a>
         <a href="faq.html" class="hidden md:block text-sm hover:opacity-50 transition-opacity">FAQ</a>
         <a href="https://app.integramoda.com.br" class="hidden md:block text-sm opacity-60 hover:opacity-100 transition-opacity font-medium whitespace-nowrap">Entrar</a>
-        <button id="nav-toggle" class="md:hidden p-1" aria-label="Abrir menu" aria-expanded="false">
-          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <a href="#contato" class="inline-flex items-center h-11 md:h-9 text-sm bg-[#AF0914] text-white px-4 rounded-[6px] hover:bg-[#8C0710] transition-colors font-medium whitespace-nowrap">Falar com a equipe</a>
+        <button id="nav-toggle" class="md:hidden w-11 h-11 -mr-3 flex items-center justify-center" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <rect y="3" width="20" height="2" rx="1" fill="currentColor"/>
             <rect y="9" width="20" height="2" rx="1" fill="currentColor"/>
             <rect y="15" width="20" height="2" rx="1" fill="currentColor"/>
           </svg>
         </button>
-        <a href="mailto:contato@setbox.com.br" class="text-sm bg-[#AF0914] text-white px-4 py-1.5 rounded-[6px] hover:bg-[#8C0710] transition-colors font-medium whitespace-nowrap">Falar com a equipe</a>
       </div>
     </div>
     <!-- Mobile menu -->
     <div id="nav-menu" class="hidden md:hidden border-t border-[#E5E5E5] bg-[#FAFAFA]">
-      <div class="max-w-5xl mx-auto px-4 py-3 flex flex-col">
-        <a href="#como-funciona" class="text-sm text-[#111111] py-2.5 border-b border-[#F0F0F0] hover:opacity-50 transition-opacity">Como funciona</a>
-        <a href="integracoes.html" class="text-sm text-[#111111] py-2.5 border-b border-[#F0F0F0] hover:opacity-50 transition-opacity">Integrações</a>
-        <a href="#precos" class="text-sm text-[#111111] py-2.5 border-b border-[#F0F0F0] hover:opacity-50 transition-opacity">Preços</a>
-        <a href="faq.html" class="text-sm text-[#111111] py-2.5 border-b border-[#F0F0F0] hover:opacity-50 transition-opacity">FAQ</a>
-        <a href="https://app.integramoda.com.br" class="text-sm text-[#111111] py-2.5 hover:opacity-50 transition-opacity">Entrar na plataforma</a>
+      <div class="max-w-5xl mx-auto px-4 py-2 flex flex-col">
+        <a href="#como-funciona" class="text-[15px] text-[#111111] py-3 border-b border-[#F0F0F0] hover:opacity-50 transition-opacity">Como funciona</a>
+        <a href="integracoes.html" class="text-[15px] text-[#111111] py-3 border-b border-[#F0F0F0] hover:opacity-50 transition-opacity">Integrações</a>
+        <a href="#precos" class="text-[15px] text-[#111111] py-3 border-b border-[#F0F0F0] hover:opacity-50 transition-opacity">Preços</a>
+        <a href="faq.html" class="text-[15px] text-[#111111] py-3 border-b border-[#F0F0F0] hover:opacity-50 transition-opacity">FAQ</a>
+        <a href="https://app.integramoda.com.br" class="text-[15px] text-[#111111] py-3 hover:opacity-50 transition-opacity">Entrar na plataforma</a>
       </div>
     </div>
   </nav>
@@ -110,433 +115,207 @@
           <p class="text-[15px] md:text-[17px] leading-[1.7] text-[#A8A8A8] mb-10">
             Integrar a Coleção Moda ao seu ERP é o começo: cada integração é definida com a sua equipe e desenvolvida para as regras da sua empresa. Manter funcionando é o nosso trabalho, com histórico, reprocessamento e suporte.
           </p>
-          <div class="flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6">
-            <a href="mailto:contato@setbox.com.br" class="w-full sm:w-auto text-center text-[14px] bg-[#E10C19] text-white px-6 py-3 rounded-[6px] hover:bg-[#AF0914] transition-colors font-semibold">
-              Agendar uma conversa →
+          <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
+            <a href="#contato" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 text-[14px] bg-[#E10C19] text-white px-6 py-3 rounded-[6px] hover:bg-[#AF0914] transition-colors font-semibold">
+              Falar com a equipe
+              <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
             </a>
-            <a href="#como-funciona" class="text-center sm:text-left text-[14px] text-white/80 hover:text-white transition-colors font-medium">
+            <a href="#como-funciona" class="text-center sm:text-left text-[14px] text-white/80 hover:text-white transition-colors font-medium py-3">
               Ver como funciona
             </a>
           </div>
-          <a href="https://setbox.com.br" target="_blank" rel="noopener" class="mt-10 md:mt-12 inline-flex items-center gap-2.5 text-[12px] text-white/60 hover:text-white transition-colors">Um produto <img src="assets/setbox-lockup-escuro.svg" alt="Setbox" class="h-5 w-auto" width="1284" height="380"></a>
+          <a href="https://setbox.com.br" target="_blank" rel="noopener" class="mt-6 md:mt-8 inline-flex items-center min-h-[44px] gap-2.5 text-[12px] text-white/60 hover:text-white transition-colors">Um produto <img src="assets/setbox-lockup-escuro.svg" alt="Setbox" class="h-5 w-auto" width="1284" height="380"></a>
         </div>
 
         <!-- App screenshot hero -->
-        <div class="lg:[perspective:1800px] lg:-mb-48">
+        <div class="relative lg:[perspective:1800px] lg:-mb-48">
+          <figure class="hidden lg:block absolute z-10 left-[-6%] top-[36%] w-[92%] rounded-xl overflow-hidden border-[6px] border-[#111111] bg-white">
+            <img src="assets/screenshots/execucao-peca.webp" alt="Execução da peça REF-1007, vestido midi em viscose da coleção Alto Verão 2027, enviada ao ERP com sucesso" width="1020" height="695" decoding="async" class="w-full h-auto block">
+          </figure>
           <div class="rounded-xl overflow-hidden border border-[#2E2E2E] bg-white lg:w-[230%] lg:origin-left lg:[transform:rotateY(-16deg)_rotateX(6deg)_rotateZ(-2deg)]">
             <!-- Browser chrome -->
-            <div class="bg-[#F2F2F2] border-b border-[#E5E5E5] px-4 py-2.5 flex items-center gap-3">
+            <div class="bg-[#F2F2F2] border-b border-[#E5E5E5] px-4 py-2.5 flex items-center gap-3" aria-hidden="true">
               <div class="flex items-center gap-1.5 flex-shrink-0">
                 <span class="w-3 h-3 rounded-full bg-[#CCCCCC]"></span>
                 <span class="w-3 h-3 rounded-full bg-[#CCCCCC]"></span>
                 <span class="w-3 h-3 rounded-full bg-[#CCCCCC]"></span>
               </div>
-              <div class="flex-1 px-3 py-1 text-[11px] text-[#888888] text-center truncate">
+              <div class="flex-1 px-3 py-1 text-[12px] text-[#666666] text-center truncate">
                 app.integramoda.com.br
               </div>
             </div>
-            <img src="assets/screenshots/dashboard.png" alt="Painel da Integra Moda" class="w-full block">
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- FEATURE: VISIBILIDADE -->
-    <section class="py-16 md:py-24 border-b border-[#E5E5E5]">
-      <div class="max-w-5xl mx-auto px-4 md:px-8">
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-center">
-          <div>
-            <p class="text-[11px] text-[#AF0914] font-semibold tracking-wide uppercase mb-3">Visibilidade</p>
-            <h2 class="text-[26px] md:text-[32px] font-bold leading-[1.2] tracking-tight text-[#111111] mb-5">
-              Acompanhe cada sincronização sem precisar abrir ticket.
-            </h2>
-            <p class="text-[15px] leading-[1.8] text-[#555555] mb-6">
-              A plataforma Integra Moda dá visibilidade total sobre o que acontece com os seus dados - sem precisar ligar para o suporte para saber se uma informação chegou no ERP.
-            </p>
-            <ul class="space-y-3">
-              <li class="flex gap-3 text-[14px] text-[#444444]">
-                <span class="text-[#AF0914] flex-shrink-0 font-bold">→</span>
-                <span>Status de cada integração atualizado em tempo real</span>
-              </li>
-              <li class="flex gap-3 text-[14px] text-[#444444]">
-                <span class="text-[#AF0914] flex-shrink-0 font-bold">→</span>
-                <span>Saiba exatamente quando cada dado foi enviado ao ERP e se chegou com sucesso</span>
-              </li>
-              <li class="flex gap-3 text-[14px] text-[#444444]">
-                <span class="text-[#AF0914] flex-shrink-0 font-bold">→</span>
-                <span>Gerencie múltiplas marcas e integrações em um único painel</span>
-              </li>
-            </ul>
-          </div>
-          <div class="rounded-xl overflow-hidden border border-[#E5E5E5]">
-            <img src="assets/screenshots/dashboard.png" alt="Integra Moda" class="w-full block">
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- FEATURE: OPERACIONAL -->
-    <section class="py-16 md:py-24 border-b border-[#E5E5E5]">
-      <div class="max-w-5xl mx-auto px-4 md:px-8">
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-center">
-          <div class="rounded-xl overflow-hidden border border-[#E5E5E5] order-2 md:order-1">
-            <img src="assets/screenshots/details.png" alt="Histórico de execuções" class="w-full block">
-          </div>
-          <div class="order-1 md:order-2">
-            <p class="text-[11px] text-[#AF0914] font-semibold tracking-wide uppercase mb-3">Operacional</p>
-            <h2 class="text-[26px] md:text-[32px] font-bold leading-[1.2] tracking-tight text-[#111111] mb-5">
-              Cada execução registrada. Falhas visíveis na hora.
-            </h2>
-            <p class="text-[15px] leading-[1.8] text-[#555555] mb-4">
-              Cada sincronização gera um registro completo. Sem precisar esperar alguém do suporte para saber o que aconteceu.
-            </p>
-            <div class="overflow-x-auto">
-              <table class="w-full text-[13px]">
-                <thead>
-                  <tr class="border-b border-[#E5E5E5]">
-                    <th class="text-left text-[#888888] font-medium pb-2 pr-4 whitespace-nowrap">Campo</th>
-                    <th class="text-left text-[#888888] font-medium pb-2">Detalhe</th>
-                  </tr>
-                </thead>
-                <tbody class="text-[#444444]">
-                  <tr class="border-b border-[#F5F5F5]">
-                    <td class="py-2.5 pr-4 font-medium whitespace-nowrap">Integração</td>
-                    <td class="py-2.5 text-[#666666]">Fluxo executado (ex: Coleção Moda → TOTVS)</td>
-                  </tr>
-                  <tr class="border-b border-[#F5F5F5]">
-                    <td class="py-2.5 pr-4 font-medium whitespace-nowrap">Recebido em</td>
-                    <td class="py-2.5 text-[#666666]">Data e hora do evento na origem</td>
-                  </tr>
-                  <tr class="border-b border-[#F5F5F5]">
-                    <td class="py-2.5 pr-4 font-medium whitespace-nowrap">Duração</td>
-                    <td class="py-2.5 text-[#666666]">Tempo total de processamento em segundos</td>
-                  </tr>
-                  <tr class="border-b border-[#F5F5F5]">
-                    <td class="py-2.5 pr-4 font-medium whitespace-nowrap">Tentativas</td>
-                    <td class="py-2.5 text-[#666666]">Reprocessamentos automáticos em caso de falha</td>
-                  </tr>
-                  <tr>
-                    <td class="py-2.5 pr-4 font-medium whitespace-nowrap">Status</td>
-                    <td class="py-2.5">
-                      <span class="text-[11px] font-semibold text-[#16794A] bg-[#E3F4EA] px-2 py-0.5 rounded-full">Sucesso</span>
-                      <span class="text-[11px] font-semibold text-[#AF0914] bg-[#FEE7E8] px-2 py-0.5 rounded-full ml-1">Falha</span>
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- FEATURE: AUDITORIA -->
-    <section class="py-16 md:py-24 border-b border-[#E5E5E5]">
-      <div class="max-w-5xl mx-auto px-4 md:px-8">
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-center">
-          <div>
-            <p class="text-[11px] text-[#AF0914] font-semibold tracking-wide uppercase mb-3">Auditoria</p>
-            <h2 class="text-[26px] md:text-[32px] font-bold leading-[1.2] tracking-tight text-[#111111] mb-5">
-              90 dias de histórico. Cada byte registrado.
-            </h2>
-            <p class="text-[15px] leading-[1.8] text-[#555555] mb-6">
-              Quando algo dá errado, ou quando auditoria é exigida, o payload completo está lá: o que foi recebido, o que foi enviado e o que o ERP respondeu.
-            </p>
-            <ul class="space-y-3 mb-6">
-              <li class="flex gap-3 text-[14px] text-[#444444]">
-                <span class="text-[#AF0914] flex-shrink-0 font-bold">→</span>
-                <span>Notificações por e-mail automáticas em caso de falha, destinatários e frequência configuráveis</span>
-              </li>
-              <li class="flex gap-3 text-[14px] text-[#444444]">
-                <span class="text-[#AF0914] flex-shrink-0 font-bold">→</span>
-                <span>Payload completo retido por 90 dias para reprocessamento manual</span>
-              </li>
-            </ul>
-            <div class="overflow-x-auto">
-              <table class="w-full text-[13px]">
-                <thead>
-                  <tr class="border-b border-[#E5E5E5]">
-                    <th class="text-left text-[#888888] font-medium pb-2 pr-4 whitespace-nowrap">Campo</th>
-                    <th class="text-left text-[#888888] font-medium pb-2">Detalhe</th>
-                  </tr>
-                </thead>
-                <tbody class="text-[#444444]">
-                  <tr class="border-b border-[#F5F5F5]">
-                    <td class="py-2.5 pr-4 font-medium whitespace-nowrap">Dados de origem</td>
-                    <td class="py-2.5 text-[#666666]">Payload completo recebido da origem</td>
-                  </tr>
-                  <tr class="border-b border-[#F5F5F5]">
-                    <td class="py-2.5 pr-4 font-medium whitespace-nowrap">Dados enviados</td>
-                    <td class="py-2.5 text-[#666666]">Payload transformado e enviado ao destino</td>
-                  </tr>
-                  <tr>
-                    <td class="py-2.5 pr-4 font-medium whitespace-nowrap">Resposta do destino</td>
-                    <td class="py-2.5 text-[#666666]">Retorno da API, sucesso ou detalhe do erro</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-          <div class="rounded-xl overflow-hidden border border-[#E5E5E5]">
-            <img src="assets/screenshots/execucao.png" alt="Auditoria e histórico" class="w-full block">
+            <img src="assets/screenshots/dashboard.webp" alt="Painel da Integra Moda com a lista de integrações executadas entre a Coleção Moda e o TOTVS" width="2400" height="1433" fetchpriority="high" decoding="async" class="w-full h-auto block">
           </div>
         </div>
       </div>
     </section>
 
     <!-- COMO FUNCIONA -->
-    <section id="como-funciona" class="py-16 md:py-24 bg-[#F7F7F7] border-b border-[#E5E5E5]">
+    <section id="como-funciona" class="py-16 md:py-24 bg-[#F7F7F7] border-b border-[#E5E5E5] scroll-mt-14">
       <div class="max-w-5xl mx-auto px-4 md:px-8">
         <p class="text-[11px] text-[#AF0914] font-semibold tracking-wide uppercase mb-3 text-center">Como funciona</p>
-        <h2 class="text-[30px] md:text-[38px] font-bold leading-[1.15] tracking-tight text-[#111111] mb-4 text-center">
-          Nunca mais comece do zero.
+        <h2 class="text-[30px] md:text-[38px] font-bold leading-[1.15] tracking-tight text-[#111111] mb-4 text-center [text-wrap:balance]">
+          Da ficha técnica ao ERP, sem ninguém redigitar.
         </h2>
-        <p class="text-[15px] text-[#666666] text-center max-w-xl mx-auto mb-10 md:mb-16">
-          A Coleção Moda sincroniza. A Integra Moda processa. O ERP atualiza. Em ambas as direções.
+        <p class="text-[15px] md:text-[16px] leading-[1.7] text-[#555555] text-center max-w-2xl mx-auto mb-10 md:mb-16">
+          Os cadastros do ERP chegam à Coleção Moda e a peça aprovada volta para o ERP. O que vai em cada direção é definido com a sua equipe, e o plano diz até onde a integração vai.
         </p>
 
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
-          <div class="bg-white border border-[#E5E5E5] rounded-xl p-6 md:p-7 hover:border-[#FB0D1C] transition-colors">
+        <ol class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+          <li class="bg-white border border-[#E5E5E5] rounded-xl p-6 md:p-7">
             <div class="flex items-center gap-2 mb-4">
-              <img src="assets/logo-colecaomoda.png" alt="Coleção Moda" class="w-7 h-7 rounded-md object-cover border border-[#E5E5E5]">
+              <img src="assets/logo-colecaomoda.png" alt="" width="84" height="84" class="w-7 h-7 rounded-md object-cover border border-[#E5E5E5]">
               <span class="text-[13px] font-bold text-[#AF0914] tracking-wide">01</span>
             </div>
-            <h3 class="text-[15px] font-semibold text-[#111111] mb-2">PLM envia o evento</h3>
-            <p class="text-[13px] leading-[1.75] text-[#666666]">
-              Protótipos, produtos, materiais e coleções criados ou atualizados na Coleção Moda são capturados automaticamente pelo Integra Moda - sem exportação de arquivo, sem digitação, sem intervenção da sua equipe.
+            <h3 class="text-[15px] font-semibold text-[#111111] mb-2">A Coleção Moda avisa</h3>
+            <p class="text-[14px] leading-[1.7] text-[#555555]">
+              Protótipos, produtos, materiais e coleções criados ou alterados na Coleção Moda chegam à Integra Moda na hora, sem exportar arquivo e sem digitar de novo.
             </p>
-          </div>
-          <div class="bg-white border border-[#E5E5E5] rounded-xl p-6 md:p-7 hover:border-[#FB0D1C] transition-colors">
+          </li>
+          <li class="bg-white border border-[#E5E5E5] rounded-xl p-6 md:p-7">
             <div class="flex items-center gap-2 mb-4">
-              <img src="assets/icon.svg" alt="Integra Moda" class="w-7 h-7 rounded-md object-cover border border-[#E5E5E5]">
+              <img src="assets/icon.svg" alt="" width="1024" height="1024" class="w-7 h-7 rounded-md object-cover border border-[#E5E5E5]">
               <span class="text-[13px] font-bold text-[#AF0914] tracking-wide">02</span>
             </div>
-            <h3 class="text-[15px] font-semibold text-[#111111] mb-2">Motor de mapeamento processa</h3>
-            <p class="text-[13px] leading-[1.75] text-[#666666]">
-              O motor de mapeamento converte os campos da Coleção Moda para o formato do ERP conforme as regras de negócio configuradas. Formatos, obrigatoriedades e validações são aplicados automaticamente.
+            <h3 class="text-[15px] font-semibold text-[#111111] mb-2">As regras da sua empresa entram</h3>
+            <p class="text-[14px] leading-[1.7] text-[#555555]">
+              Cada campo é convertido para o formato do seu ERP com as regras, obrigatoriedades e validações definidas com a sua equipe no Mapeamento de Campos.
             </p>
-          </div>
-          <div class="bg-white border border-[#E5E5E5] rounded-xl p-6 md:p-7 hover:border-[#FB0D1C] transition-colors">
+          </li>
+          <li class="bg-white border border-[#E5E5E5] rounded-xl p-6 md:p-7">
             <div class="flex items-center gap-2 mb-4">
-              <div class="w-7 h-7 rounded-md border border-[#E5E5E5] flex items-center justify-center">
-                <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
-                  <path d="M3 8h10M9 4l4 4-4 4" stroke="#AF0914" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </div>
+              <div class="w-7 h-7 rounded-md border border-[#E5E5E5] bg-[#111111] flex items-center justify-center text-[9px] font-extrabold tracking-wide text-white" aria-hidden="true">ERP</div>
               <span class="text-[13px] font-bold text-[#AF0914] tracking-wide">03</span>
             </div>
-            <h3 class="text-[15px] font-semibold text-[#111111] mb-2">ERP atualizado em tempo real</h3>
-            <p class="text-[13px] leading-[1.75] text-[#666666]">
-              Os dados formatados chegam no ERP via API REST. Falhas são tratadas com reprocessamento automático. Nenhum dado é descartado - tudo fica no histórico de workflows.
+            <h3 class="text-[15px] font-semibold text-[#111111] mb-2">O ERP recebe</h3>
+            <p class="text-[14px] leading-[1.7] text-[#555555]">
+              Os dados chegam ao ERP pela API dele. Se o ERP estiver fora do ar, a execução é refeita sozinha. Se ele recusar um cadastro, o erro fica registrado no histórico, com a resposta do ERP.
             </p>
+          </li>
+        </ol>
+
+        <!-- O que vai e o que volta -->
+        <div class="mt-5 grid grid-cols-1 md:grid-cols-2 gap-5">
+          <div class="bg-white border border-[#E5E5E5] rounded-xl p-6 md:p-7">
+            <h3 class="text-[15px] font-semibold text-[#111111] mb-4">Do ERP para a Coleção Moda</h3>
+            <ul class="flex flex-col gap-2.5 text-[14px] leading-[1.5] text-[#444444]">
+              <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Tecidos e aviamentos, com fornecedor, preço e custo</span></li>
+              <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Cartela de cores, tamanhos e grades</span></li>
+              <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>O estilista monta a ficha com insumos reais</span></li>
+            </ul>
+          </div>
+          <div class="bg-white border border-[#E5E5E5] rounded-xl p-6 md:p-7">
+            <h3 class="text-[15px] font-semibold text-[#111111] mb-4">Da Coleção Moda para o ERP</h3>
+            <ul class="flex flex-col gap-2.5 text-[14px] leading-[1.5] text-[#444444]">
+              <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>A peça aprovada, com grade e SKU por cor e tamanho</span></li>
+              <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Ficha técnica com o consumo de tecidos e aviamentos</span></li>
+              <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>O código do ERP de volta na peça</span></li>
+            </ul>
           </div>
         </div>
+        <p class="mt-5 text-[13px] leading-[1.6] text-[#666666] text-center">O que cada plano inclui está em <a href="#precos" class="text-[#AF0914] font-medium">Preços</a>. Tudo o que dá para integrar está nas <a href="integracoes.html" class="text-[#AF0914] font-medium">possibilidades de integração</a>.</p>
 
-        <!-- Implantação steps table -->
+        <!-- Implantação -->
         <div class="mt-12 md:mt-16 bg-white border border-[#E5E5E5] rounded-xl overflow-hidden">
           <div class="px-6 py-4 border-b border-[#F0F0F0]">
-            <p class="text-[13px] font-semibold text-[#111111]">Etapas da implantação, incluída em todos os planos</p>
+            <h3 class="text-[14px] font-semibold text-[#111111]">Implantação incluída em todos os planos</h3>
           </div>
-          <div class="overflow-x-auto">
-            <table class="w-full text-[13px]">
-              <thead class="bg-[#FAFAFA]">
-                <tr class="border-b border-[#F0F0F0]">
-                  <th class="text-left text-[#888888] font-medium px-6 py-3 whitespace-nowrap">Etapa</th>
-                  <th class="text-left text-[#888888] font-medium px-4 py-3">Descrição</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr class="border-b border-[#F5F5F5]">
-                  <td class="px-6 py-4 font-medium text-[#111111] whitespace-nowrap">Levantamento &amp; Mapeamento</td>
-                  <td class="px-4 py-4 text-[#666666]">Levantamento de campos, construção do mapeamento de campos, configuração de credenciais e estruturação do ambiente</td>
-                </tr>
-                <tr class="border-b border-[#F5F5F5]">
-                  <td class="px-6 py-4 font-medium text-[#111111] whitespace-nowrap">Desenvolvimento</td>
-                  <td class="px-4 py-4 text-[#666666]">Autenticação com a API do ERP, mapeamento de campos e sincronização de protótipos, produtos, coleções, materiais, grades, preços e imagens</td>
-                </tr>
-                <tr>
-                  <td class="px-6 py-4 font-medium text-[#111111] whitespace-nowrap">Testes &amp; Homologação</td>
-                  <td class="px-4 py-4 text-[#666666]">Validação completa, correções e aceite final com documentação técnica incluída</td>
-                </tr>
-              </tbody>
-            </table>
+          <ol class="divide-y divide-[#F0F0F0] text-[14px]">
+            <li class="px-6 py-4 grid grid-cols-1 md:grid-cols-[220px_1fr] gap-1 md:gap-6">
+              <p class="font-semibold text-[#111111]">Levantamento e mapeamento</p>
+              <p class="leading-[1.6] text-[#555555] max-w-[62ch]">Levantamento de campos, construção do mapeamento de campos, configuração de credenciais e estruturação do ambiente</p>
+            </li>
+            <li class="px-6 py-4 grid grid-cols-1 md:grid-cols-[220px_1fr] gap-1 md:gap-6">
+              <p class="font-semibold text-[#111111]">Desenvolvimento</p>
+              <p class="leading-[1.6] text-[#555555] max-w-[62ch]">Autenticação com a API do ERP, mapeamento de campos e sincronização de protótipos, produtos, coleções, materiais, grades, preços e imagens</p>
+            </li>
+            <li class="px-6 py-4 grid grid-cols-1 md:grid-cols-[220px_1fr] gap-1 md:gap-6">
+              <p class="font-semibold text-[#111111]">Testes e homologação</p>
+              <p class="leading-[1.6] text-[#555555] max-w-[62ch]">Validação completa, correções e aceite final com documentação técnica incluída</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEPOIS DE PRONTA -->
+    <section id="operacao" class="py-16 md:py-24 border-b border-[#E5E5E5]">
+      <div class="max-w-5xl mx-auto px-4 md:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-center">
+          <div>
+            <p class="text-[11px] text-[#AF0914] font-semibold tracking-wide uppercase mb-3">Depois de pronta</p>
+            <h2 class="text-[26px] md:text-[32px] font-bold leading-[1.2] tracking-tight text-[#111111] mb-5 [text-wrap:balance]">
+              A integração tem quem cuide, todo dia.
+            </h2>
+            <p class="text-[15px] leading-[1.8] text-[#555555] mb-6">
+              Cada sincronização fica registrada: o que a Coleção Moda enviou, o que foi para o ERP e o que o ERP respondeu. Quando algo falha, você vê no painel na hora, sem abrir chamado para saber se o dado chegou.
+            </p>
+            <ul class="flex flex-col gap-3 text-[14px] leading-[1.55] text-[#444444] mb-6">
+              <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Status de cada integração em tempo real, com reprocessamento automático em caso de falha</span></li>
+              <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>90 dias de histórico completo, com o payload retido para reprocessamento manual</span></li>
+              <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Alerta de falha por e-mail, com destinatários e frequência configuráveis</span></li>
+              <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Tarefas agendadas para imagens, preços, grades e outros dados</span></li>
+              <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Todas as marcas da empresa em um painel, sem custo por marca</span></li>
+              <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Plataforma no ar 24 horas, suporte em dias úteis</span></li>
+            </ul>
+            <p class="text-[14px] leading-[1.7] text-[#111111] font-medium">
+              A integração não depende de quem a construiu. Monitoramento, histórico, reprocessamento e suporte seguem, independente de quem está na sua empresa ou na nossa.
+            </p>
           </div>
+          <figure>
+            <div class="rounded-xl overflow-hidden border border-[#E5E5E5] bg-white">
+              <img src="assets/screenshots/execucao-detalhe.webp" alt="Execução registrada na Integra Moda: o vestido midi em viscose REF-1007, da coleção Alto Verão 2027, enviado ao ERP com sucesso" width="1020" height="990" loading="lazy" decoding="async" class="w-full h-auto block">
+            </div>
+            <figcaption class="mt-3 text-[13px] leading-[1.6] text-[#666666]">Exemplo de execução: a peça REF-1007 enviada ao ERP, com o que foi recebido e o que voltou.</figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
     <!-- ERPs SUPORTADOS -->
-    <section id="erps" class="py-16 md:py-24 border-b border-[#E5E5E5]">
+    <section id="erps" class="py-16 md:py-24 border-b border-[#E5E5E5] scroll-mt-14">
       <div class="max-w-5xl mx-auto px-4 md:px-8">
         <p class="text-[11px] text-[#AF0914] font-semibold tracking-wide uppercase mb-3 text-center">ERPs suportados</p>
-        <h2 class="text-[28px] md:text-[38px] font-bold leading-[1.15] tracking-tight text-[#111111] mb-4 text-center">
-          Compatível com os principais ERPs<br>do setor têxtil.
+        <h2 class="text-[28px] md:text-[38px] font-bold leading-[1.15] tracking-tight text-[#111111] mb-4 text-center [text-wrap:balance]">
+          Compatível com os principais ERPs do setor têxtil.
         </h2>
-        <p class="text-[15px] text-[#666666] text-center max-w-lg mx-auto mb-10 md:mb-16">
-          Conectores nativos desenvolvidos e mantidos pela equipe da Integra Moda. Novos ERPs sob consulta.
+        <p class="text-[15px] text-[#555555] text-center max-w-lg mx-auto mb-10 md:mb-16">
+          Conectores desenvolvidos e mantidos pela equipe da Integra Moda. Novos ERPs sob consulta.
         </p>
 
-        <div class="flex flex-wrap justify-center items-center gap-x-8 md:gap-x-12 gap-y-8 mb-8">
-          <img src="assets/logo-totvs.png" alt="TOTVS" class="logo-partner h-7 w-auto">
-          <img src="assets/logo-sisplan.png" alt="Sisplan" class="logo-partner h-8 w-auto">
-          <img src="assets/logo-linx.png" alt="Linx" class="logo-partner h-8 w-auto">
-          <img src="assets/logo-senior.png" alt="Senior Sistemas" class="logo-partner h-7 w-auto">
-          <img src="assets/logo-adsomos.png" alt="Adsomos" class="logo-partner h-6 w-auto">
-          <img src="assets/logo-consistem.svg" alt="Consistem" class="logo-partner h-7 w-auto">
-          <img src="assets/logo-excia.png" alt="Excia" class="logo-partner h-6 w-auto">
+        <div class="flex flex-wrap justify-center items-center gap-x-8 md:gap-x-9 gap-y-8 mb-8">
+          <img src="assets/logo-totvs.png" alt="TOTVS" width="286" height="84" loading="lazy" class="logo-partner h-7 w-auto">
+          <img src="assets/logo-sisplan.png" alt="Sisplan" width="176" height="90" loading="lazy" class="logo-partner h-11 w-auto">
+          <img src="assets/logo-linx.png" alt="Linx" width="163" height="96" loading="lazy" class="logo-partner h-9 w-auto">
+          <img src="assets/logo-senior.png" alt="Senior Sistemas" width="258" height="84" loading="lazy" class="logo-partner h-7 w-auto">
+          <img src="assets/logo-adsomos.png" alt="Adsomos" width="220" height="63" loading="lazy" class="logo-partner h-9 w-auto">
+          <img src="assets/logo-consistem.svg" alt="Consistem" width="1134" height="245" loading="lazy" class="logo-partner h-7 w-auto">
+          <img src="assets/logo-excia.png" alt="Excia" width="480" height="72" loading="lazy" class="logo-partner h-6 w-auto">
         </div>
 
-        <!-- ERP table -->
         <div class="bg-white border border-[#E5E5E5] rounded-xl overflow-hidden mt-10">
-          <div class="px-6 py-4 border-b border-[#F0F0F0]">
-            <p class="text-[13px] font-semibold text-[#111111]">Conectores disponíveis</p>
+          <div class="px-6 py-4 border-b border-[#F0F0F0] flex items-center justify-between gap-4">
+            <h3 class="text-[14px] font-semibold text-[#111111]">12 conectores disponíveis</h3>
           </div>
-          <div class="overflow-x-auto">
-            <table class="w-full text-[13px]">
-              <thead class="bg-[#FAFAFA]">
-                <tr class="border-b border-[#F0F0F0]">
-                  <th class="text-left text-[#888888] font-medium px-6 py-3">ERP</th>
-                  <th class="text-left text-[#888888] font-medium px-4 py-3">Segmento</th>
-                  <th class="text-left text-[#888888] font-medium px-4 py-3">Status</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr class="border-b border-[#F5F5F5]">
-                  <td class="px-6 py-3.5 font-medium text-[#111111]">TOTVS Moda</td>
-                  <td class="px-4 py-3.5 text-[#666666]">Têxtil / Moda</td>
-                  <td class="px-4 py-3.5"><span class="text-[11px] font-semibold text-[#16794A] bg-[#E3F4EA] px-2 py-0.5 rounded-full">Disponível</span></td>
-                </tr>
-                <tr class="border-b border-[#F5F5F5]">
-                  <td class="px-6 py-3.5 font-medium text-[#111111]">Sisplan</td>
-                  <td class="px-4 py-3.5 text-[#666666]">Têxtil / Confecção</td>
-                  <td class="px-4 py-3.5"><span class="text-[11px] font-semibold text-[#16794A] bg-[#E3F4EA] px-2 py-0.5 rounded-full">Disponível</span></td>
-                </tr>
-                <tr class="border-b border-[#F5F5F5]">
-                  <td class="px-6 py-3.5 font-medium text-[#111111]">Linx</td>
-                  <td class="px-4 py-3.5 text-[#666666]">Varejo / Moda</td>
-                  <td class="px-4 py-3.5"><span class="text-[11px] font-semibold text-[#16794A] bg-[#E3F4EA] px-2 py-0.5 rounded-full">Disponível</span></td>
-                </tr>
-                <tr class="border-b border-[#F5F5F5]">
-                  <td class="px-6 py-3.5 font-medium text-[#111111]">Senior Sistemas</td>
-                  <td class="px-4 py-3.5 text-[#666666]">Gestão Empresarial</td>
-                  <td class="px-4 py-3.5"><span class="text-[11px] font-semibold text-[#16794A] bg-[#E3F4EA] px-2 py-0.5 rounded-full">Disponível</span></td>
-                </tr>
-                <tr class="border-b border-[#F5F5F5]">
-                  <td class="px-6 py-3.5 font-medium text-[#111111]">Adsomos</td>
-                  <td class="px-4 py-3.5 text-[#666666]">Gestão Empresarial</td>
-                  <td class="px-4 py-3.5"><span class="text-[11px] font-semibold text-[#16794A] bg-[#E3F4EA] px-2 py-0.5 rounded-full">Disponível</span></td>
-                </tr>
-                <tr class="border-b border-[#F5F5F5]">
-                  <td class="px-6 py-3.5 font-medium text-[#111111]">Consistem</td>
-                  <td class="px-4 py-3.5 text-[#666666]">Gestão Empresarial</td>
-                  <td class="px-4 py-3.5"><span class="text-[11px] font-semibold text-[#16794A] bg-[#E3F4EA] px-2 py-0.5 rounded-full">Disponível</span></td>
-                </tr>
-                <tr class="border-b border-[#F5F5F5]">
-                  <td class="px-6 py-3.5 font-medium text-[#111111]">Excia</td>
-                  <td class="px-4 py-3.5 text-[#666666]">Têxtil / Indústria</td>
-                  <td class="px-4 py-3.5"><span class="text-[11px] font-semibold text-[#16794A] bg-[#E3F4EA] px-2 py-0.5 rounded-full">Disponível</span></td>
-                </tr>
-                <tr class="border-b border-[#F5F5F5]">
-                  <td class="px-6 py-3.5 font-medium text-[#111111]">Systextil</td>
-                  <td class="px-4 py-3.5 text-[#666666]">Têxtil / Confecção</td>
-                  <td class="px-4 py-3.5"><span class="text-[11px] font-semibold text-[#16794A] bg-[#E3F4EA] px-2 py-0.5 rounded-full">Disponível</span></td>
-                </tr>
-                <tr class="border-b border-[#F5F5F5]">
-                  <td class="px-6 py-3.5 font-medium text-[#111111]">Virtual Age</td>
-                  <td class="px-4 py-3.5 text-[#666666]">Têxtil / Moda</td>
-                  <td class="px-4 py-3.5"><span class="text-[11px] font-semibold text-[#16794A] bg-[#E3F4EA] px-2 py-0.5 rounded-full">Disponível</span></td>
-                </tr>
-                <tr class="border-b border-[#F5F5F5]">
-                  <td class="px-6 py-3.5 font-medium text-[#111111]">Vexta</td>
-                  <td class="px-4 py-3.5 text-[#666666]">Têxtil / Confecção</td>
-                  <td class="px-4 py-3.5"><span class="text-[11px] font-semibold text-[#16794A] bg-[#E3F4EA] px-2 py-0.5 rounded-full">Disponível</span></td>
-                </tr>
-                <tr class="border-b border-[#F5F5F5]">
-                  <td class="px-6 py-3.5 font-medium text-[#111111]">Organiza Têxtil</td>
-                  <td class="px-4 py-3.5 text-[#666666]">Têxtil / Confecção</td>
-                  <td class="px-4 py-3.5"><span class="text-[11px] font-semibold text-[#16794A] bg-[#E3F4EA] px-2 py-0.5 rounded-full">Disponível</span></td>
-                </tr>
-                <tr>
-                  <td class="px-6 py-3.5 font-medium text-[#111111]">Produtec</td>
-                  <td class="px-4 py-3.5 text-[#666666]">Têxtil / Confecção</td>
-                  <td class="px-4 py-3.5"><span class="text-[11px] font-semibold text-[#16794A] bg-[#E3F4EA] px-2 py-0.5 rounded-full">Disponível</span></td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
+          <ul class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-px bg-[#F0F0F0]">
+            <li class="bg-white px-6 py-4"><p class="text-[14px] font-semibold text-[#111111]">TOTVS Moda</p><p class="text-[12px] text-[#666666]">Têxtil e moda</p></li>
+            <li class="bg-white px-6 py-4"><p class="text-[14px] font-semibold text-[#111111]">Sisplan</p><p class="text-[12px] text-[#666666]">Têxtil e confecção</p></li>
+            <li class="bg-white px-6 py-4"><p class="text-[14px] font-semibold text-[#111111]">Linx</p><p class="text-[12px] text-[#666666]">Varejo e moda</p></li>
+            <li class="bg-white px-6 py-4"><p class="text-[14px] font-semibold text-[#111111]">Senior Sistemas</p><p class="text-[12px] text-[#666666]">Gestão empresarial</p></li>
+            <li class="bg-white px-6 py-4"><p class="text-[14px] font-semibold text-[#111111]">Adsomos</p><p class="text-[12px] text-[#666666]">Gestão empresarial</p></li>
+            <li class="bg-white px-6 py-4"><p class="text-[14px] font-semibold text-[#111111]">Consistem</p><p class="text-[12px] text-[#666666]">Gestão empresarial</p></li>
+            <li class="bg-white px-6 py-4"><p class="text-[14px] font-semibold text-[#111111]">Excia</p><p class="text-[12px] text-[#666666]">Têxtil e indústria</p></li>
+            <li class="bg-white px-6 py-4"><p class="text-[14px] font-semibold text-[#111111]">Systextil</p><p class="text-[12px] text-[#666666]">Têxtil e confecção</p></li>
+            <li class="bg-white px-6 py-4"><p class="text-[14px] font-semibold text-[#111111]">Virtual Age</p><p class="text-[12px] text-[#666666]">Têxtil e moda</p></li>
+            <li class="bg-white px-6 py-4"><p class="text-[14px] font-semibold text-[#111111]">Vexta</p><p class="text-[12px] text-[#666666]">Têxtil e confecção</p></li>
+            <li class="bg-white px-6 py-4"><p class="text-[14px] font-semibold text-[#111111]">Organiza Têxtil</p><p class="text-[12px] text-[#666666]">Têxtil e confecção</p></li>
+            <li class="bg-white px-6 py-4"><p class="text-[14px] font-semibold text-[#111111]">Produtec</p><p class="text-[12px] text-[#666666]">Têxtil e confecção</p></li>
+          </ul>
           <div class="px-6 py-4 border-t border-[#F0F0F0] bg-[#FAFAFA]">
-            <p class="text-[12px] leading-[1.7] text-[#666666]">
+            <p class="text-[13px] leading-[1.7] text-[#555555] max-w-[62ch]">
               <span class="font-semibold text-[#111111]">Conector disponível quer dizer que a comunicação com aquele ERP já está resolvida.</span> A integração em si continua sendo desenvolvida para a sua empresa: quais campos, em qual formato, com quais regras. Dois clientes com o mesmo ERP têm integrações diferentes. <a href="faq.html#parametrizar" class="text-[#AF0914] font-medium">Entenda o que já está pronto e o que não está</a>
             </p>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- BENEFÍCIOS -->
-    <section class="py-16 md:py-24 border-b border-[#E5E5E5]">
-      <div class="max-w-5xl mx-auto px-4 md:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 md:gap-16 items-start">
-          <div>
-            <p class="text-[11px] text-[#AF0914] font-semibold tracking-wide uppercase mb-3">Tudo incluído</p>
-            <h2 class="text-[26px] md:text-[32px] font-bold leading-[1.2] tracking-tight text-[#111111] mb-5">
-              Nunca mais procure por um evento que sumiu.
-            </h2>
-            <p class="text-[15px] leading-[1.8] text-[#555555]">
-              90 dias de histórico completo de cada integração processada. Cada webhook, cada transformação, cada resposta do ERP - tudo registrado e auditável.
-            </p>
-          </div>
-          <ul class="space-y-4">
-            <li class="flex gap-3 items-start">
-              <span class="text-[#AF0914] flex-shrink-0 font-bold mt-0.5">✓</span>
-              <div>
-                <p class="text-[14px] font-medium text-[#111111]">Zero retrabalho</p>
-                <p class="text-[13px] text-[#888888]">Dados fluem automaticamente - sem digitação manual, sem importação de arquivos</p>
-              </div>
-            </li>
-            <li class="flex gap-3 items-start">
-              <span class="text-[#AF0914] flex-shrink-0 font-bold mt-0.5">✓</span>
-              <div>
-                <p class="text-[14px] font-medium text-[#111111]">Nos dois sentidos</p>
-                <p class="text-[13px] text-[#888888]">Do ERP para o Coleção Moda e do Coleção Moda para o ERP. O plano define até onde a sua integração vai</p>
-              </div>
-            </li>
-            <li class="flex gap-3 items-start">
-              <span class="text-[#AF0914] flex-shrink-0 font-bold mt-0.5">✓</span>
-              <div>
-                <p class="text-[14px] font-medium text-[#111111]">Tarefas agendadas</p>
-                <p class="text-[13px] text-[#888888]">Configure sincronismos periódicos de imagens, precificação, grade e outros dados</p>
-              </div>
-            </li>
-            <li class="flex gap-3 items-start">
-              <span class="text-[#AF0914] flex-shrink-0 font-bold mt-0.5">✓</span>
-              <div>
-                <p class="text-[14px] font-medium text-[#111111]">Mapeamento de campos configurável</p>
-                <p class="text-[13px] text-[#888888]">Mapeamento de campos específico para sua operação</p>
-              </div>
-            </li>
-            <li class="flex gap-3 items-start">
-              <span class="text-[#AF0914] flex-shrink-0 font-bold mt-0.5">✓</span>
-              <div>
-                <p class="text-[14px] font-medium text-[#111111]">Sem limite de marcas</p>
-                <p class="text-[13px] text-[#888888]">Todas as marcas da sua empresa em um único painel, sem custo por marca</p>
-              </div>
-            </li>
-            <li class="flex gap-3 items-start">
-              <span class="text-[#AF0914] flex-shrink-0 font-bold mt-0.5">✓</span>
-              <div>
-                <p class="text-[14px] font-medium text-[#111111]">Disponibilidade 24/7</p>
-                <p class="text-[13px] text-[#888888]">Infraestrutura gerenciada pela equipe da Integra Moda</p>
-              </div>
-            </li>
-            <li class="flex gap-3 items-start">
-              <span class="text-[#AF0914] flex-shrink-0 font-bold mt-0.5">✓</span>
-              <div>
-                <p class="text-[14px] font-medium text-[#111111]">Continuidade</p>
-                <p class="text-[13px] text-[#888888]">A integração não depende de quem a construiu. Monitoramento, logs, reprocessamento e suporte seguem, independente de quem está na sua empresa ou na nossa</p>
-              </div>
-            </li>
-          </ul>
         </div>
       </div>
     </section>
@@ -545,22 +324,63 @@
     <section id="precos" class="py-16 md:py-24 border-b border-[#E5E5E5] scroll-mt-14">
       <div class="max-w-5xl mx-auto px-4 md:px-8">
         <p class="text-[11px] text-[#AF0914] font-semibold tracking-wide uppercase mb-3 text-center">Preços</p>
-        <h2 class="text-[28px] md:text-[38px] font-bold leading-[1.15] tracking-tight text-[#111111] mb-4 text-center max-w-2xl mx-auto">
-          Seu PLM e seu ERP conversando, sem redigitação
+        <h2 class="text-[28px] md:text-[38px] font-bold leading-[1.15] tracking-tight text-[#111111] mb-4 text-center max-w-2xl mx-auto [text-wrap:balance]">
+          Escolha até onde a integração vai.
         </h2>
         <p class="text-[15px] md:text-[16px] leading-[1.7] text-[#555555] text-center max-w-xl mx-auto mb-10 md:mb-14">
-          Sem custo de implantação. Você paga uma mensalidade, a partir da assinatura, e escolhe até onde a integração vai.
+          Sem custo de implantação: a implantação está incluída e você paga só a mensalidade, a partir da assinatura.
         </p>
+
+        <!-- Resumo dos planos (mobile) -->
+        <div class="lg:hidden mb-8 bg-white border border-[#E5E5E5] rounded-xl overflow-hidden">
+          <table class="w-full text-[13px] leading-[1.4]">
+            <caption class="sr-only">Resumo dos três planos</caption>
+            <thead>
+              <tr class="border-b border-[#F0F0F0]">
+                <th scope="col" class="w-[28%]"><span class="sr-only">Item</span></th>
+                <th scope="col" class="px-2 py-3 text-left font-bold text-[#111111]">Essencial</th>
+                <th scope="col" class="px-2 py-3 text-left font-bold text-[#111111]">Padrão</th>
+                <th scope="col" class="px-2 py-3 text-left font-bold text-[#111111] relative"><span class="block text-[10px] font-semibold uppercase tracking-wide text-[#AF0914]">Recomendado</span>Avançado</th>
+              </tr>
+            </thead>
+            <tbody class="text-[#444444]">
+              <tr class="border-b border-[#F0F0F0]">
+                <th scope="row" class="pl-4 pr-2 py-2.5 text-left font-medium text-[#666666]">Mensal</th>
+                <td class="px-2 py-2.5 font-bold text-[#111111]">R$ 390</td>
+                <td class="px-2 py-2.5 font-bold text-[#111111]">R$ 590</td>
+                <td class="px-2 py-2.5 font-bold text-[#111111]">R$ 690</td>
+              </tr>
+              <tr class="border-b border-[#F0F0F0]">
+                <th scope="row" class="pl-4 pr-2 py-2.5 text-left font-medium text-[#666666]">Usuários</th>
+                <td class="px-2 py-2.5">1</td>
+                <td class="px-2 py-2.5">3</td>
+                <td class="px-2 py-2.5">9</td>
+              </tr>
+              <tr class="border-b border-[#F0F0F0]">
+                <th scope="row" class="pl-4 pr-2 py-2.5 text-left font-medium text-[#666666]">Requisições</th>
+                <td class="px-2 py-2.5">2.000</td>
+                <td class="px-2 py-2.5">5.000</td>
+                <td class="px-2 py-2.5">10.000</td>
+              </tr>
+              <tr>
+                <th scope="row" class="pl-4 pr-2 py-2.5 text-left font-medium text-[#666666]">Sentido</th>
+                <td class="px-2 py-2.5">ERP para a Coleção Moda</td>
+                <td class="px-2 py-2.5">Os dois</td>
+                <td class="px-2 py-2.5">Os dois, cadastro completo</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-5 items-stretch">
             <article class="bg-white border border-[#E5E5E5] rounded-xl p-6 md:p-7 flex flex-col gap-6 hover:border-[#FB0D1C] transition-colors">
               <div class="flex flex-col gap-2">
                 <h3 class="text-[20px] font-bold text-[#111111]">Essencial</h3>
-                <p class="text-[14px] leading-[1.55] text-[#555555] lg:min-h-[66px]">Os cadastros do ERP chegam ao Coleção Moda. O estilista monta a ficha com insumos reais.</p>
+                <p class="text-[14px] leading-[1.55] text-[#555555] lg:min-h-[66px]">Os cadastros do ERP chegam à Coleção Moda. O estilista monta a ficha com insumos reais.</p>
               </div>
               <div class="flex items-baseline gap-1.5">
                 <span class="text-[40px] font-extrabold text-[#111111] tracking-tight">R$ 390</span>
-                <span class="text-[15px] text-[#888888]">/mês</span>
+                <span class="text-[15px] text-[#666666]">/mês</span>
               </div>
               <div class="flex flex-col gap-1.5 text-[14px] text-[#555555]">
                 <span><strong class="text-[#111111] font-bold">1 usuário</strong> incluído</span>
@@ -568,7 +388,7 @@
               </div>
               <a href="mailto:contato@setbox.com.br?subject=Integra%20Moda%20-%20Plano%20Essencial" class="block text-center text-[14px] bg-white border border-[#D4D4D4] text-[#111111] px-4 py-3 rounded-[6px] hover:border-[#111111] transition-colors font-semibold">Quero o Essencial</a>
               <div class="border-t border-[#F0F0F0] pt-5 flex flex-col gap-3">
-                <p class="text-[12px] font-semibold text-[#111111]">Do ERP para o Coleção Moda</p>
+                <p class="text-[12px] font-semibold text-[#111111]">Do ERP para a Coleção Moda</p>
                 <ul class="flex flex-col gap-2.5 text-[14px] leading-[1.5] text-[#444444]">
                   <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Tecidos, com composição, largura e gramatura</span></li>
                   <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Aviamentos</span></li>
@@ -585,11 +405,11 @@
             <article class="bg-white border border-[#E5E5E5] rounded-xl p-6 md:p-7 flex flex-col gap-6 hover:border-[#FB0D1C] transition-colors">
               <div class="flex flex-col gap-2">
                 <h3 class="text-[20px] font-bold text-[#111111]">Padrão</h3>
-                <p class="text-[14px] leading-[1.55] text-[#555555] lg:min-h-[66px]">Os dois sentidos. A peça aprovada vai para o ERP e o código volta para o Coleção Moda.</p>
+                <p class="text-[14px] leading-[1.55] text-[#555555] lg:min-h-[66px]">Os dois sentidos. A peça aprovada vai para o ERP e o código volta para a Coleção Moda.</p>
               </div>
               <div class="flex items-baseline gap-1.5">
                 <span class="text-[40px] font-extrabold text-[#111111] tracking-tight">R$ 590</span>
-                <span class="text-[15px] text-[#888888]">/mês</span>
+                <span class="text-[15px] text-[#666666]">/mês</span>
               </div>
               <div class="flex flex-col gap-1.5 text-[14px] text-[#555555]">
                 <span><strong class="text-[#111111] font-bold">3 usuários</strong> incluídos</span>
@@ -616,7 +436,7 @@
               </div>
               <div class="flex items-baseline gap-1.5">
                 <span class="text-[40px] font-extrabold text-[#111111] tracking-tight">R$ 690</span>
-                <span class="text-[15px] text-[#888888]">/mês</span>
+                <span class="text-[15px] text-[#666666]">/mês</span>
               </div>
               <div class="flex flex-col gap-1.5 text-[14px] text-[#555555]">
                 <span><strong class="text-[#111111] font-bold">9 usuários</strong> incluídos</span>
@@ -630,18 +450,42 @@
                   <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Estampas</span></li>
                   <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Precificação e custo da peça</span></li>
                   <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Detalhes de produção e terceiros</span></li>
-                  <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Acesso por MCP: consulte a integração pelo seu assistente de IA</span></li>
+                  <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M3 8.5l3 3 7-7"/></svg><span>Consulta à integração pelo seu assistente de IA (MCP)</span></li>
                 </ul>
               </div>
             </article>
         </div>
 
-        <div class="mt-5 bg-[#111111] text-white rounded-xl p-6 md:p-10 flex flex-col md:flex-row md:items-center gap-8 md:gap-10">
+        <div class="mt-5 bg-white border border-[#E5E5E5] rounded-xl p-6 md:p-7">
+          <h3 class="text-[15px] font-semibold text-[#111111] mb-5">Condições, iguais nos três planos</h3>
+          <dl class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-5 text-[14px] leading-[1.6]">
+            <div>
+              <dt class="font-semibold text-[#111111]">Contrato mínimo de 24 meses</dt>
+              <dd class="mt-1 text-[#444444]">Contados da assinatura. A correção de defeitos da integração está incluída na mensalidade durante todo o contrato.</dd>
+            </div>
+            <div>
+              <dt class="font-semibold text-[#111111]">Token da Coleção Moda à parte</dt>
+              <dd class="mt-1 text-[#444444]">O acesso à API da Coleção Moda é contratado pela sua empresa direto com a Coleção Moda, fora desta mensalidade.</dd>
+            </div>
+            <div>
+              <dt class="font-semibold text-[#111111]">Limite de requisições</dt>
+              <dd class="mt-1 text-[#444444]">Uma <a href="faq.html#requisicoes" class="text-[#AF0914] font-medium">requisição</a> é uma integração executada, e reprocessamento não conta. Até 20% acima do limite, só um aviso por e-mail. Acima disso, todo o excedente é cobrado a R$ 49 a cada 1.000 requisições, no mês seguinte. No Essencial: com 2.300 no mês, só o aviso; com 2.500, R$ 49.</dd>
+            </div>
+            <div>
+              <dt class="font-semibold text-[#111111]">Usuário adicional e operação</dt>
+              <dd class="mt-1 text-[#444444]">Usuário adicional por R$ 49/mês. Em todos os planos: plataforma no ar 24 horas, histórico de 90 dias, alertas de falha por e-mail e suporte em dias úteis.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <p class="mt-6 text-center text-[14px] leading-[1.6] text-[#555555]">Prefere conversar antes de escolher? <a href="https://wa.me/5541999073688?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Integra%20Moda%20e%20quero%20entender%20qual%20plano%20serve%20para%20a%20minha%20empresa." target="_blank" rel="noopener" class="text-[#AF0914] font-medium">WhatsApp (41) 99907-3688</a> ou <a href="mailto:contato@setbox.com.br?subject=Integra%20Moda%20-%20qual%20plano" class="text-[#AF0914] font-medium">contato@setbox.com.br</a></p>
+
+        <div class="mt-10 bg-[#111111] text-white rounded-xl p-6 md:p-10 flex flex-col md:flex-row md:items-center gap-8 md:gap-10">
           <div class="md:flex-1 flex flex-col gap-3">
             <p class="text-[11px] text-[#FF8A91] font-semibold tracking-wide uppercase">Sob Medida</p>
             <h3 class="text-[24px] md:text-[28px] font-extrabold leading-[1.2] tracking-tight">Precisa de algo fora dos planos?</h3>
             <p class="text-[15px] leading-[1.6] text-[#B5B5B5]">Contratado junto com qualquer plano, com orçamento próprio para o seu escopo.</p>
-            <a href="mailto:contato@setbox.com.br?subject=Integra%20Moda%20-%20Sob%20Medida" class="self-start mt-2 text-[14px] bg-[#E10C19] text-white px-6 py-3 rounded-[6px] hover:bg-[#AF0914] transition-colors font-semibold">Pedir orçamento</a>
+            <a href="mailto:contato@setbox.com.br?subject=Integra%20Moda%20-%20Sob%20Medida" class="self-start mt-2 text-[14px] border border-white/40 text-white px-6 py-3 rounded-[6px] hover:border-white hover:bg-white/5 transition-colors font-semibold">Pedir orçamento</a>
           </div>
           <ul class="md:flex-1 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3.5 text-[14px] text-[#E5E5E5]">
             <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#FF8A91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M8 3v10M3 8h10"/></svg><span>Reserva de tecidos e aviamentos</span></li>
@@ -652,33 +496,27 @@
             <li class="flex gap-2.5"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#FF8A91" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[3px]"><path d="M8 3v10M3 8h10"/></svg><span>Estoque</span></li>
           </ul>
         </div>
-
-        <div class="mt-10 flex flex-col items-center gap-1.5 text-center text-[13px] leading-[1.6] text-[#666666] max-w-3xl mx-auto">
-          <p>Todos os planos: plataforma 24h, histórico de 90 dias, alertas de falha por e-mail e suporte de segunda a sexta.</p>
-          <p>Usuário adicional: R$ 49/mês. Passou do <a href="faq.html#requisicoes" class="text-[#AF0914]">limite de requisições</a>? Até 20% acima, só um aviso por e-mail; acima disso, R$ 49 a cada 1.000 requisições excedentes, no mês seguinte.</p>
-          <p>Contrato mínimo de 24 meses. O token de acesso à API do Coleção Moda é contratado direto com o Coleção Moda.</p>
-        </div>
       </div>
     </section>
 
     <!-- CTA FINAL -->
-    <section id="contato" class="py-16 md:py-24 bg-[#F7F7F7] border-b border-[#E5E5E5]">
+    <section id="contato" class="py-16 md:py-24 bg-[#F7F7F7] border-b border-[#E5E5E5] scroll-mt-14">
       <div class="max-w-5xl mx-auto px-4 md:px-8 grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-center">
         <div>
           <p class="text-[11px] text-[#AF0914] font-semibold tracking-wide uppercase mb-3">Próximo passo</p>
-          <h2 class="text-[32px] md:text-[42px] font-bold leading-[1.15] tracking-tight text-[#111111] mb-5">
-            Pronto para integrar?
+          <h2 class="text-[32px] md:text-[42px] font-bold leading-[1.15] tracking-tight text-[#111111] mb-5 [text-wrap:balance]">
+            Cada coleção redigitada tem um custo invisível.
           </h2>
-          <p class="text-[15px] md:text-[16px] leading-[1.75] text-[#666666]">
-            Se sua equipe ainda transfere dados do PLM para o ERP por digitação ou exportação e importação de arquivos, cada coleção tem um custo invisível. Fale com a nossa equipe.
+          <p class="text-[15px] md:text-[16px] leading-[1.75] text-[#555555]">
+            Se a sua equipe ainda passa dados do PLM para o ERP digitando ou importando planilha, conte como é hoje. A gente mostra o que muda no seu cenário e qual plano serve para ele.
           </p>
         </div>
         <div class="border border-[#E5E5E5] rounded-xl bg-white p-6 md:p-7 flex flex-col gap-3">
-          <a href="mailto:contato@setbox.com.br?subject=Integra%20Moda%20-%20agendar%20conversa" class="block text-center text-[14px] bg-[#AF0914] text-white px-6 py-3 rounded-[6px] hover:bg-[#8C0710] transition-colors font-semibold">Agendar conversa por e-mail</a>
+          <a href="mailto:contato@setbox.com.br?subject=Integra%20Moda%20-%20agendar%20conversa" class="block text-center text-[14px] bg-[#AF0914] text-white px-6 py-3 rounded-[6px] hover:bg-[#8C0710] transition-colors font-semibold">Falar com a equipe por e-mail</a>
           <a href="https://wa.me/5541999073688?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Integra%20Moda%20e%20gostaria%20de%20agendar%20uma%20conversa." target="_blank" rel="noopener" class="block text-center text-[14px] border border-[#E5E5E5] text-[#111111] px-6 py-3 rounded-[6px] hover:border-[#111111] transition-colors font-semibold">Conversar no WhatsApp</a>
-          <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 pt-2 text-[13px] text-[#888888]">
-            <a href="mailto:contato@setbox.com.br" class="hover:text-[#AF0914] transition-colors">contato@setbox.com.br</a>
-            <a href="https://wa.me/5541999073688" target="_blank" rel="noopener" class="hover:text-[#111111] transition-colors">(41) 99907-3688</a>
+          <div class="flex flex-wrap items-center justify-center gap-x-6 pt-1 text-[13px] text-[#555555]">
+            <a href="mailto:contato@setbox.com.br" class="py-3 hover:text-[#AF0914] transition-colors">contato@setbox.com.br</a>
+            <a href="https://wa.me/5541999073688" target="_blank" rel="noopener" class="py-3 hover:text-[#111111] transition-colors">(41) 99907-3688</a>
           </div>
         </div>
       </div>
@@ -691,36 +529,36 @@
     <div class="max-w-5xl mx-auto px-4 md:px-8 py-10 md:py-14">
       <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
         <div class="col-span-2 md:col-span-1">
-          <a href="index.html"><img src="assets/logo-horizontal-dark.svg" alt="Integra Moda" class="h-11 w-auto"></a>
+          <a href="index.html"><img src="assets/logo-horizontal-dark.svg" alt="Integra Moda" width="2088" height="614" loading="lazy" class="h-11 w-auto"></a>
         </div>
         <div>
-          <p class="text-[12px] font-semibold text-white mb-4">Produto</p>
-          <ul class="space-y-2.5">
-            <li><a href="#como-funciona" class="text-[12px] text-[#A8A8A8] hover:text-white transition-colors">Como funciona</a></li>
-            <li><a href="integracoes.html" class="text-[12px] text-[#A8A8A8] hover:text-white transition-colors">Integrações</a></li>
-            <li><a href="#erps" class="text-[12px] text-[#A8A8A8] hover:text-white transition-colors">ERPs suportados</a></li>
-            <li><a href="#precos" class="text-[12px] text-[#A8A8A8] hover:text-white transition-colors">Preços</a></li>
-            <li><a href="faq.html" class="text-[12px] text-[#A8A8A8] hover:text-white transition-colors">Perguntas frequentes</a></li>
+          <p class="text-[12px] font-semibold text-white mb-3">Produto</p>
+          <ul class="space-y-0.5">
+            <li><a href="#como-funciona" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Como funciona</a></li>
+            <li><a href="integracoes.html" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Integrações</a></li>
+            <li><a href="#erps" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">ERPs suportados</a></li>
+            <li><a href="#precos" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Preços</a></li>
+            <li><a href="faq.html" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Perguntas frequentes</a></li>
           </ul>
         </div>
         <div>
-          <p class="text-[12px] font-semibold text-white mb-4">Clientes</p>
-          <ul class="space-y-2.5">
-            <li><a href="https://app.integramoda.com.br" class="text-[12px] text-[#A8A8A8] hover:text-white transition-colors">Entrar na plataforma</a></li>
-            <li><a href="mailto:contato@setbox.com.br" class="text-[12px] text-[#A8A8A8] hover:text-white transition-colors">Suporte</a></li>
+          <p class="text-[12px] font-semibold text-white mb-3">Clientes</p>
+          <ul class="space-y-0.5">
+            <li><a href="https://app.integramoda.com.br" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Entrar na plataforma</a></li>
+            <li><a href="mailto:contato@setbox.com.br" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Suporte</a></li>
           </ul>
         </div>
         <div>
-          <p class="text-[12px] font-semibold text-white mb-4">Empresa</p>
-          <ul class="space-y-2.5">
-            <li><a href="https://setbox.com.br" target="_blank" rel="noopener" class="text-[12px] text-[#A8A8A8] hover:text-white transition-colors">Setbox</a></li>
-            <li><a href="mailto:contato@setbox.com.br" class="text-[12px] text-[#A8A8A8] hover:text-white transition-colors">Contato</a></li>
-            <li><a href="privacidade.html" class="text-[12px] text-[#A8A8A8] hover:text-white transition-colors">Política de privacidade</a></li>
+          <p class="text-[12px] font-semibold text-white mb-3">Empresa</p>
+          <ul class="space-y-0.5">
+            <li><a href="https://setbox.com.br" target="_blank" rel="noopener" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Setbox</a></li>
+            <li><a href="mailto:contato@setbox.com.br" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Contato</a></li>
+            <li><a href="privacidade.html" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Política de privacidade</a></li>
           </ul>
         </div>
       </div>
       <div class="mt-10 pt-6 border-t border-[#2A2A2A] flex flex-col md:flex-row md:items-center md:justify-between gap-4">
-        <a href="https://setbox.com.br" target="_blank" rel="noopener" class="flex items-center gap-2.5 text-[12px] text-[#888888] hover:text-white transition-colors self-start md:self-auto">Um produto <img src="assets/setbox-lockup-escuro.svg" alt="Setbox" class="h-5 w-auto" width="1284" height="380"></a>
+        <a href="https://setbox.com.br" target="_blank" rel="noopener" class="flex items-center min-h-[44px] gap-2.5 text-[12px] text-[#888888] hover:text-white transition-colors self-start md:self-auto">Um produto <img src="assets/setbox-lockup-escuro.svg" alt="Setbox" class="h-5 w-auto" width="1284" height="380" loading="lazy"></a>
         <p class="text-[12px] leading-[1.7] text-[#888888] md:text-right">© 2026 Setbox Serviços Digitais · SETBOX INFORMATICA LTDA · CNPJ 08.889.601/0001-09<br>Av. Carneiro Leão, 563 - Zona 01, Maringá / PR - 87014-010</p>
       </div>
     </div>
@@ -730,6 +568,7 @@
     (function() {
       var nav = document.getElementById('site-nav');
       var menu = document.getElementById('nav-menu');
+      var toggle = document.getElementById('nav-toggle');
       var hero = document.querySelector('main > section');
       var range = 160;
       function update() {
@@ -742,10 +581,20 @@
         nav.style.setProperty('--nav-t', t.toFixed(3));
         nav.style.setProperty('--nav-fg', 'rgb(' + c + ', ' + c + ', ' + c + ')');
       }
-      document.getElementById('nav-toggle').addEventListener('click', function() {
-        menu.classList.toggle('hidden');
-        this.setAttribute('aria-expanded', String(!menu.classList.contains('hidden')));
+      function setMenu(open) {
+        menu.classList.toggle('hidden', !open);
+        toggle.setAttribute('aria-expanded', String(open));
+        toggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
         update();
+      }
+      toggle.addEventListener('click', function() {
+        setMenu(menu.classList.contains('hidden'));
+      });
+      menu.addEventListener('click', function(e) {
+        if (e.target.closest('a')) setMenu(false);
+      });
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && !menu.classList.contains('hidden')) { setMenu(false); toggle.focus(); }
       });
       window.addEventListener('scroll', update, { passive: true });
       window.addEventListener('resize', update);

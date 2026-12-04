@@ -35,7 +35,7 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
   <script>
     tailwind.config = {
       theme: {
@@ -48,8 +48,14 @@
     }
   </script>
   <style>
+    p { text-wrap: pretty; }
+    h1, h2, h3 { text-wrap: balance; }
+    [aria-current="true"] { color: #AF0914 !important; }
+    ::selection { background-color: #FEE7E8; color: #111111; }
+    a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid #AF0914; outline-offset: 3px; border-radius: 4px; }
     body { background-color: #FAFAFA; color: #111111; }
     .row { display: grid; gap: 0.25rem 2rem; padding: 1rem 0; border-bottom: 1px solid #F0F0F0; }
+    .row > p + p, .measure p, .rounded-xl > p, main p.max-w-2xl { max-width: 62ch; }
     @media (min-width: 768px) { .row { grid-template-columns: 230px 1fr; gap: 0 2.5rem; padding: 1.125rem 0; } }
   </style>
 </head>
@@ -59,22 +65,22 @@
   <nav class="sticky top-0 z-50 bg-[#FAFAFA] border-b border-[#E5E5E5]">
     <div class="max-w-5xl mx-auto px-4 md:px-8 h-14 flex items-center justify-between">
       <a href="index.html" class="flex items-center gap-2.5">
-        <img src="assets/logo-horizontal.svg" alt="Integra Moda" class="h-11 w-auto">
+        <img src="assets/logo-horizontal.svg" alt="Integra Moda" width="2088" height="614" class="h-11 w-auto">
       </a>
       <div class="flex items-center gap-3 md:gap-4 lg:gap-7">
         <a href="index.html#como-funciona" class="hidden md:block text-sm text-[#111111] hover:opacity-50 transition-opacity">Como funciona</a>
         <a href="integracoes.html" class="hidden md:block text-sm text-[#AF0914] font-medium transition-opacity">Integrações</a>
         <a href="index.html#precos" class="hidden md:block text-sm text-[#111111] hover:opacity-50 transition-opacity">Preços</a>
         <a href="faq.html" class="hidden md:block text-sm text-[#111111] hover:opacity-50 transition-opacity">FAQ</a>
-        <a href="https://app.integramoda.com.br" class="hidden md:block text-sm text-[#888888] hover:text-[#111111] transition-colors font-medium whitespace-nowrap">Entrar</a>
-        <button id="nav-toggle" class="md:hidden p-1" aria-label="Abrir menu" aria-expanded="false">
+        <a href="https://app.integramoda.com.br" class="hidden md:block text-sm text-[#666666] hover:text-[#111111] transition-colors font-medium whitespace-nowrap">Entrar</a>
+        <button id="nav-toggle" class="md:hidden w-11 h-11 -mr-2 flex items-center justify-center" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
           <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
             <rect y="3" width="20" height="2" rx="1" fill="#111111"/>
             <rect y="9" width="20" height="2" rx="1" fill="#111111"/>
             <rect y="15" width="20" height="2" rx="1" fill="#111111"/>
           </svg>
         </button>
-        <a href="mailto:contato@setbox.com.br" class="text-sm bg-[#AF0914] text-white px-4 py-1.5 rounded-[6px] hover:bg-[#8C0710] transition-colors font-medium whitespace-nowrap">Falar com a equipe</a>
+        <a href="index.html#contato" class="inline-flex items-center h-11 md:h-9 text-sm bg-[#AF0914] text-white px-4 rounded-[6px] hover:bg-[#8C0710] transition-colors font-medium whitespace-nowrap">Falar com a equipe</a>
       </div>
     </div>
     <!-- Mobile menu -->
@@ -103,9 +109,9 @@
         </p>
         <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
           <a href="mailto:contato@setbox.com.br" class="w-full sm:w-auto text-[14px] bg-[#AF0914] text-white px-6 py-3 rounded-[6px] hover:bg-[#8C0710] transition-colors font-semibold">
-            Avaliar o meu cenário →
+            Avaliar o meu cenário por e-mail
           </a>
-          <a href="#avaliacao" class="text-[14px] text-[#888888] hover:text-[#111111] transition-colors font-medium">
+          <a href="#avaliacao" class="inline-block py-3 text-[14px] text-[#666666] hover:text-[#111111] transition-colors font-medium">
             Como funciona a avaliação
           </a>
         </div>
@@ -114,14 +120,14 @@
 
     <!-- ÍNDICE -->
     <section class="border-b border-[#E5E5E5] bg-[#FAFAFA] sticky top-14 z-40">
-      <div class="max-w-5xl mx-auto px-4 md:px-8 py-4">
-        <div class="flex flex-wrap gap-x-6 gap-y-2 justify-center">
-          <a href="#partida" class="text-[13px] text-[#888888] hover:text-[#AF0914] transition-colors">Por onde começar</a>
-          <a href="#inbound" class="text-[13px] text-[#888888] hover:text-[#AF0914] transition-colors">ERP → PLM <span class="text-[#CCCCCC]">16</span></a>
-          <a href="#outbound" class="text-[13px] text-[#888888] hover:text-[#AF0914] transition-colors">PLM → ERP <span class="text-[#CCCCCC]">13</span></a>
-          <a href="#terceiros" class="text-[13px] text-[#888888] hover:text-[#AF0914] transition-colors">Além do ERP <span class="text-[#CCCCCC]">3</span></a>
-          <a href="#automacoes" class="text-[13px] text-[#888888] hover:text-[#AF0914] transition-colors">Automações <span class="text-[#CCCCCC]">5</span></a>
-          <a href="#momentos" class="text-[13px] text-[#888888] hover:text-[#AF0914] transition-colors">Quando acontece</a>
+      <div class="max-w-5xl mx-auto px-4 md:px-8 md:py-1">
+        <div id="indice" class="flex flex-nowrap md:flex-wrap gap-x-6 md:justify-center overflow-x-auto -mx-4 px-4 md:mx-0 md:px-0 [scrollbar-width:none]">
+          <a href="#partida" class="inline-block py-3 whitespace-nowrap text-[13px] text-[#666666] hover:text-[#AF0914] transition-colors">Por onde começar</a>
+          <a href="#inbound" class="inline-block py-3 whitespace-nowrap text-[13px] text-[#666666] hover:text-[#AF0914] transition-colors">ERP → PLM <span class="text-[#666666]">16</span></a>
+          <a href="#outbound" class="inline-block py-3 whitespace-nowrap text-[13px] text-[#666666] hover:text-[#AF0914] transition-colors">PLM → ERP <span class="text-[#666666]">13</span></a>
+          <a href="#terceiros" class="inline-block py-3 whitespace-nowrap text-[13px] text-[#666666] hover:text-[#AF0914] transition-colors">Além do ERP <span class="text-[#666666]">3</span></a>
+          <a href="#automacoes" class="inline-block py-3 whitespace-nowrap text-[13px] text-[#666666] hover:text-[#AF0914] transition-colors">Automações <span class="text-[#666666]">5</span></a>
+          <a href="#momentos" class="inline-block py-3 whitespace-nowrap text-[13px] text-[#666666] hover:text-[#AF0914] transition-colors">Quando acontece</a>
         </div>
       </div>
     </section>
@@ -131,7 +137,7 @@
       <div class="max-w-3xl mx-auto px-4 md:px-8">
         <div class="bg-white border border-[#E5E5E5] rounded-xl p-6 md:p-8">
           <p class="text-[11px] text-[#AF0914] font-semibold tracking-wide uppercase mb-4">Antes de tudo, três coisas importantes</p>
-          <div class="space-y-5">
+          <div class="space-y-5 measure">
             <div>
               <p class="text-[14px] font-semibold text-[#111111] mb-2">Esta página mostra o que a plataforma suporta, não o que está no seu contrato</p>
               <p class="text-[14px] leading-[1.8] text-[#555555]">
@@ -179,19 +185,19 @@
           </div>
           <div class="bg-white border border-[#E5E5E5] rounded-xl p-5 md:p-6">
             <div class="flex items-baseline gap-3 mb-2">
-              <span class="text-[11px] font-semibold text-[#888888] bg-[#F0F0F0] px-2 py-0.5 rounded-full">Fluxo</span>
+              <span class="text-[11px] font-semibold text-[#666666] bg-[#F0F0F0] px-2 py-0.5 rounded-full">Fluxo</span>
               <p class="text-[15px] font-semibold text-[#111111]">Ficha técnica gera o produto no ERP</p>
             </div>
             <p class="text-[14px] leading-[1.75] text-[#555555]">O produto desenvolvido no PLM é cadastrado no ERP com grade, cores, códigos e valores padrão, sem ninguém redigitar. Costuma ser o primeiro bloco porque é onde está o maior volume de digitação manual.</p>
-            <p class="text-[12px] text-[#888888] mt-3">Itens do catálogo: <a href="#outbound" class="text-[#AF0914]">produto, tabela de medidas, ficha técnica e estrutura, código e SKU, imagens, ciclo de vida</a></p>
+            <p class="text-[12px] text-[#666666] mt-3">Itens do catálogo: <a href="#outbound" class="text-[#AF0914]">produto, tabela de medidas, ficha técnica e estrutura, código e SKU, imagens, ciclo de vida</a></p>
           </div>
           <div class="bg-white border border-[#E5E5E5] rounded-xl p-5 md:p-6">
             <div class="flex items-baseline gap-3 mb-2">
-              <span class="text-[11px] font-semibold text-[#888888] bg-[#F0F0F0] px-2 py-0.5 rounded-full">Fluxo</span>
+              <span class="text-[11px] font-semibold text-[#666666] bg-[#F0F0F0] px-2 py-0.5 rounded-full">Fluxo</span>
               <p class="text-[15px] font-semibold text-[#111111]">Insumos e consumo entre os dois sistemas</p>
             </div>
             <p class="text-[14px] leading-[1.75] text-[#555555]">Materiais e aviamentos sincronizados, e o consumo por produto alimentando o ERP para gerar ordens e necessidades de compra. Aqui a direção precisa ser definida caso a caso: há empresas em que o insumo nasce no ERP e desce para o PLM, e empresas em que a composição nasce no PLM e sobe para o ERP.</p>
-            <p class="text-[12px] text-[#888888] mt-3">Itens do catálogo: <a href="#inbound" class="text-[#AF0914]">insumos, preços, estoque, reservas</a> · <a href="#outbound" class="text-[#AF0914]">insumos do produto, pré-cadastro de insumo, consumo</a></p>
+            <p class="text-[12px] text-[#666666] mt-3">Itens do catálogo: <a href="#inbound" class="text-[#AF0914]">insumos, preços, estoque, reservas</a> · <a href="#outbound" class="text-[#AF0914]">insumos do produto, pré-cadastro de insumo, consumo</a></p>
           </div>
         </div>
 
@@ -209,7 +215,7 @@
       <div class="max-w-4xl mx-auto px-4 md:px-8">
         <div class="flex items-center gap-3 mb-3">
           <p class="text-[11px] text-[#AF0914] font-semibold tracking-wide uppercase">Do ERP para o PLM</p>
-          <span class="text-[11px] font-semibold text-[#888888] bg-[#F0F0F0] px-2 py-0.5 rounded-full">16 possibilidades</span>
+          <span class="text-[11px] font-semibold text-[#666666] bg-[#F0F0F0] px-2 py-0.5 rounded-full">16 possibilidades</span>
         </div>
         <h2 class="text-[24px] md:text-[32px] font-bold leading-[1.2] tracking-tight text-[#111111] mb-4">
           Sua equipe trabalha com o dado oficial da gestão.
@@ -221,7 +227,7 @@
           Insumo também percorre o caminho inverso. Se na sua empresa o material e a composição nascem no PLM e precisam chegar ao ERP, os itens correspondentes estão em <a href="#outbound" class="text-[#AF0914] font-medium">Do PLM para o ERP</a>: insumos do produto, pré-cadastro de insumo e consumo. A direção de cada um é escolhida no levantamento.
         </p>
 
-        <p class="text-[11px] text-[#888888] font-semibold tracking-wide uppercase mb-1 pb-3 border-b border-[#E5E5E5]">Insumos</p>
+        <p class="text-[11px] text-[#666666] font-semibold tracking-wide uppercase mb-1 pb-3 border-b border-[#E5E5E5]">Insumos</p>
         <div>
           <div class="row">
             <p class="text-[14px] font-semibold text-[#111111]">Materiais</p>
@@ -249,7 +255,7 @@
           </div>
         </div>
 
-        <p class="text-[11px] text-[#888888] font-semibold tracking-wide uppercase mb-1 pb-3 border-b border-[#E5E5E5] mt-12">Cadastros base</p>
+        <p class="text-[11px] text-[#666666] font-semibold tracking-wide uppercase mb-1 pb-3 border-b border-[#E5E5E5] mt-12">Cadastros base</p>
         <div>
           <div class="row">
             <p class="text-[14px] font-semibold text-[#111111]">Fornecedores</p>
@@ -277,7 +283,7 @@
           </div>
         </div>
 
-        <p class="text-[11px] text-[#888888] font-semibold tracking-wide uppercase mb-1 pb-3 border-b border-[#E5E5E5] mt-12">Produto</p>
+        <p class="text-[11px] text-[#666666] font-semibold tracking-wide uppercase mb-1 pb-3 border-b border-[#E5E5E5] mt-12">Produto</p>
         <div>
           <div class="row">
             <p class="text-[14px] font-semibold text-[#111111]">Preços de produto</p>
@@ -304,7 +310,7 @@
       <div class="max-w-4xl mx-auto px-4 md:px-8">
         <div class="flex items-center gap-3 mb-3">
           <p class="text-[11px] text-[#AF0914] font-semibold tracking-wide uppercase">Do PLM para o ERP</p>
-          <span class="text-[11px] font-semibold text-[#888888] bg-[#EDEDED] px-2 py-0.5 rounded-full">13 possibilidades</span>
+          <span class="text-[11px] font-semibold text-[#666666] bg-[#EDEDED] px-2 py-0.5 rounded-full">13 possibilidades</span>
         </div>
         <h2 class="text-[24px] md:text-[32px] font-bold leading-[1.2] tracking-tight text-[#111111] mb-4">
           O cadastro é feito uma vez e chega pronto no ERP.
@@ -313,7 +319,7 @@
           Dados criados durante o desenvolvimento no PLM Coleção Moda e enviados ao ERP, eliminando a redigitação e o erro que vem junto com ela.
         </p>
 
-        <p class="text-[11px] text-[#888888] font-semibold tracking-wide uppercase mb-1 pb-3 border-b border-[#DDDDDD]">Produto</p>
+        <p class="text-[11px] text-[#666666] font-semibold tracking-wide uppercase mb-1 pb-3 border-b border-[#DDDDDD]">Produto</p>
         <div>
           <div class="row">
             <p class="text-[14px] font-semibold text-[#111111]">Produto</p>
@@ -341,7 +347,7 @@
           </div>
         </div>
 
-        <p class="text-[11px] text-[#888888] font-semibold tracking-wide uppercase mb-1 pb-3 border-b border-[#DDDDDD] mt-12">Custo e preço</p>
+        <p class="text-[11px] text-[#666666] font-semibold tracking-wide uppercase mb-1 pb-3 border-b border-[#DDDDDD] mt-12">Custo e preço</p>
         <div>
           <div class="row">
             <p class="text-[14px] font-semibold text-[#111111]">Custo e pré-custo</p>
@@ -353,7 +359,7 @@
           </div>
         </div>
 
-        <p class="text-[11px] text-[#888888] font-semibold tracking-wide uppercase mb-1 pb-3 border-b border-[#DDDDDD] mt-12">Insumos e cores</p>
+        <p class="text-[11px] text-[#666666] font-semibold tracking-wide uppercase mb-1 pb-3 border-b border-[#DDDDDD] mt-12">Insumos e cores</p>
         <div>
           <div class="row">
             <p class="text-[14px] font-semibold text-[#111111]">Cores da coleção</p>
@@ -369,7 +375,7 @@
           </div>
         </div>
 
-        <p class="text-[11px] text-[#888888] font-semibold tracking-wide uppercase mb-1 pb-3 border-b border-[#DDDDDD] mt-12">Documentos e rastreabilidade</p>
+        <p class="text-[11px] text-[#666666] font-semibold tracking-wide uppercase mb-1 pb-3 border-b border-[#DDDDDD] mt-12">Documentos e rastreabilidade</p>
         <div>
           <div class="row">
             <p class="text-[14px] font-semibold text-[#111111]">Anexar documentos no ERP</p>
@@ -394,7 +400,7 @@
             </p>
           </div>
           <a href="mailto:contato@setbox.com.br" class="flex-shrink-0 text-[14px] bg-[#AF0914] text-white px-6 py-3 rounded-[6px] hover:bg-[#8C0710] transition-colors font-semibold text-center whitespace-nowrap">
-            Falar com a equipe →
+            Falar com a equipe por e-mail
           </a>
         </div>
       </div>
@@ -405,7 +411,7 @@
       <div class="max-w-4xl mx-auto px-4 md:px-8">
         <div class="flex items-center gap-3 mb-3">
           <p class="text-[11px] text-[#AF0914] font-semibold tracking-wide uppercase">Além do ERP</p>
-          <span class="text-[11px] font-semibold text-[#888888] bg-[#F0F0F0] px-2 py-0.5 rounded-full">3 possibilidades</span>
+          <span class="text-[11px] font-semibold text-[#666666] bg-[#F0F0F0] px-2 py-0.5 rounded-full">3 possibilidades</span>
         </div>
         <h2 class="text-[24px] md:text-[32px] font-bold leading-[1.2] tracking-tight text-[#111111] mb-4">
           O ERP é o destino mais comum. Não é o único.
@@ -436,7 +442,7 @@
       <div class="max-w-4xl mx-auto px-4 md:px-8">
         <div class="flex items-center gap-3 mb-3">
           <p class="text-[11px] text-[#AF0914] font-semibold tracking-wide uppercase">Automações internas</p>
-          <span class="text-[11px] font-semibold text-[#888888] bg-[#EDEDED] px-2 py-0.5 rounded-full">5 automações</span>
+          <span class="text-[11px] font-semibold text-[#666666] bg-[#EDEDED] px-2 py-0.5 rounded-full">5 automações</span>
         </div>
         <h2 class="text-[24px] md:text-[32px] font-bold leading-[1.2] tracking-tight text-[#111111] mb-4">
           Rotinas que o PLM executa sozinho.
@@ -449,27 +455,27 @@
           <div class="bg-white border border-[#E5E5E5] rounded-xl p-5">
             <p class="text-[14px] font-semibold text-[#111111] mb-2">Iniciar fluxos de trabalho</p>
             <p class="text-[13px] leading-[1.75] text-[#555555] mb-3">Quando as condições definidas pela sua empresa são atendidas, o próximo fluxo começa sozinho, sem depender de alguém lembrar de iniciar.</p>
-            <p class="text-[12px] leading-[1.7] text-[#888888] border-l-2 border-[#FEC3C6] pl-3">Produto com ficha aprovada e insumos definidos inicia o fluxo de modelagem.</p>
+            <p class="text-[12px] leading-[1.7] text-[#666666] border-l-2 border-[#FEC3C6] pl-3">Produto com ficha aprovada e insumos definidos inicia o fluxo de modelagem.</p>
           </div>
           <div class="bg-white border border-[#E5E5E5] rounded-xl p-5">
             <p class="text-[14px] font-semibold text-[#111111] mb-2">Iniciar fluxo ao avançar de etapa</p>
             <p class="text-[13px] leading-[1.75] text-[#555555] mb-3">A entrada do produto em uma etapa específica dispara um novo fluxo, encadeando as áreas envolvidas.</p>
-            <p class="text-[12px] leading-[1.7] text-[#888888] border-l-2 border-[#FEC3C6] pl-3">Ao entrar em "Piloto aprovado", o fluxo de custos começa automaticamente.</p>
+            <p class="text-[12px] leading-[1.7] text-[#666666] border-l-2 border-[#FEC3C6] pl-3">Ao entrar em "Piloto aprovado", o fluxo de custos começa automaticamente.</p>
           </div>
           <div class="bg-white border border-[#E5E5E5] rounded-xl p-5">
             <p class="text-[14px] font-semibold text-[#111111] mb-2">Calcular tabelas do produto</p>
             <p class="text-[13px] leading-[1.75] text-[#555555] mb-3">Calculadoras de custo, preço, quantidade e consumo são executadas automaticamente conforme a regra de negócio da empresa.</p>
-            <p class="text-[12px] leading-[1.7] text-[#888888] border-l-2 border-[#FEC3C6] pl-3">Tabela de preço por canal recalculada com impostos e markup a cada mudança de custo.</p>
+            <p class="text-[12px] leading-[1.7] text-[#666666] border-l-2 border-[#FEC3C6] pl-3">Tabela de preço por canal recalculada com impostos e markup a cada mudança de custo.</p>
           </div>
           <div class="bg-white border border-[#E5E5E5] rounded-xl p-5">
             <p class="text-[14px] font-semibold text-[#111111] mb-2">Preencher e validar campos</p>
             <p class="text-[13px] leading-[1.75] text-[#555555] mb-3">Campos são preenchidos ou validados automaticamente, como geração de código interno e indicadores de disponibilidade.</p>
-            <p class="text-[12px] leading-[1.7] text-[#888888] border-l-2 border-[#FEC3C6] pl-3">Código interno gerado no cadastro, e um campo indica se o produto já pode seguir para pré-cadastro.</p>
+            <p class="text-[12px] leading-[1.7] text-[#666666] border-l-2 border-[#FEC3C6] pl-3">Código interno gerado no cadastro, e um campo indica se o produto já pode seguir para pré-cadastro.</p>
           </div>
           <div class="bg-white border border-[#E5E5E5] rounded-xl p-5 md:col-span-2">
             <p class="text-[14px] font-semibold text-[#111111] mb-2">Dividir fluxos de trabalho</p>
             <p class="text-[13px] leading-[1.75] text-[#555555] mb-3">Um fluxo pode ser dividido automaticamente conforme a característica do produto, direcionando cada caminho para a área correta.</p>
-            <p class="text-[12px] leading-[1.7] text-[#888888] border-l-2 border-[#FEC3C6] pl-3">Peça com bordado e peça lisa seguem caminhos diferentes a partir da mesma etapa.</p>
+            <p class="text-[12px] leading-[1.7] text-[#666666] border-l-2 border-[#FEC3C6] pl-3">Peça com bordado e peça lisa seguem caminhos diferentes a partir da mesma etapa.</p>
           </div>
         </div>
       </div>
@@ -491,8 +497,8 @@
             <table class="w-full text-[13px]">
               <thead class="bg-[#FAFAFA]">
                 <tr class="border-b border-[#F0F0F0]">
-                  <th class="text-left text-[#888888] font-medium px-5 md:px-6 py-3 whitespace-nowrap">Momento</th>
-                  <th class="text-left text-[#888888] font-medium px-4 py-3">Uso típico</th>
+                  <th class="text-left text-[#666666] font-medium px-5 md:px-6 py-3 whitespace-nowrap">Momento</th>
+                  <th class="text-left text-[#666666] font-medium px-4 py-3">Uso típico</th>
                 </tr>
               </thead>
               <tbody>
@@ -540,32 +546,32 @@
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 md:gap-8">
           <div>
-            <span class="text-[26px] font-bold text-[#C8C8C8] block mb-2">01</span>
+            <span class="text-[26px] font-bold text-[#8A8A8A] block mb-2">01</span>
             <h3 class="text-[15px] font-semibold text-[#111111] mb-2">Levantamento das direções</h3>
             <p class="text-[13px] leading-[1.75] text-[#666666]">Quais dados devem ir do ERP para o PLM Coleção Moda e quais devem voltar do PLM para o ERP.</p>
           </div>
           <div>
-            <span class="text-[26px] font-bold text-[#C8C8C8] block mb-2">02</span>
+            <span class="text-[26px] font-bold text-[#8A8A8A] block mb-2">02</span>
             <h3 class="text-[15px] font-semibold text-[#111111] mb-2">Verificação do seu ERP</h3>
             <p class="text-[13px] leading-[1.75] text-[#666666]">Quais informações o seu ERP disponibiliza e em qual formato. É aqui que a lista genérica vira a sua lista.</p>
           </div>
           <div>
-            <span class="text-[26px] font-bold text-[#C8C8C8] block mb-2">03</span>
+            <span class="text-[26px] font-bold text-[#8A8A8A] block mb-2">03</span>
             <h3 class="text-[15px] font-semibold text-[#111111] mb-2">Frequência e momento</h3>
             <p class="text-[13px] leading-[1.75] text-[#666666]">Definimos quando cada sincronização acontece, conforme a rotina real das suas equipes.</p>
           </div>
           <div>
-            <span class="text-[26px] font-bold text-[#C8C8C8] block mb-2">04</span>
+            <span class="text-[26px] font-bold text-[#8A8A8A] block mb-2">04</span>
             <h3 class="text-[15px] font-semibold text-[#111111] mb-2">Construção do Mapeamento de Campos</h3>
             <p class="text-[13px] leading-[1.75] text-[#666666]">Campo a campo, definimos qual informação do PLM corresponde a qual campo do seu ERP, com formatos, conversões de valores e regras de obrigatoriedade.</p>
           </div>
           <div>
-            <span class="text-[26px] font-bold text-[#C8C8C8] block mb-2">05</span>
+            <span class="text-[26px] font-bold text-[#8A8A8A] block mb-2">05</span>
             <h3 class="text-[15px] font-semibold text-[#111111] mb-2">Desenvolvimento</h3>
             <p class="text-[13px] leading-[1.75] text-[#666666]">Autenticação com a API do ERP e sincronização de protótipos, produtos, coleções, materiais, grades, preços e imagens, conforme o Mapeamento de Campos aprovado.</p>
           </div>
           <div>
-            <span class="text-[26px] font-bold text-[#C8C8C8] block mb-2">06</span>
+            <span class="text-[26px] font-bold text-[#8A8A8A] block mb-2">06</span>
             <h3 class="text-[15px] font-semibold text-[#111111] mb-2">Implantação</h3>
             <p class="text-[13px] leading-[1.75] text-[#666666]">Testes, homologação e aceite com a sua equipe, entrada em produção e acompanhamento das primeiras execuções.</p>
           </div>
@@ -602,7 +608,7 @@
           </p>
           <a href="mailto:contato@setbox.com.br?subject=Checklist%20de%20escopo%20-%20Integra%20Moda&body=Ol%C3%A1%2C%20gostaria%20de%20receber%20o%20checklist%20de%20escopo.%0A%0AEmpresa%3A%0AERP%20utilizado%3A%0ANome%20e%20telefone%3A%0A"
              class="inline-block w-full sm:w-auto text-center text-[14px] bg-[#AF0914] text-white px-6 py-3 rounded-[6px] hover:bg-[#8C0710] transition-colors font-semibold">
-            Receber o checklist por e-mail →
+            Receber o checklist por e-mail
           </a>
         </div>
       </div>
@@ -619,16 +625,16 @@
         </p>
         <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-10">
           <a href="mailto:contato@setbox.com.br" class="w-full sm:w-auto text-[14px] bg-[#AF0914] text-white px-6 py-3 rounded-[6px] hover:bg-[#8C0710] transition-colors font-semibold">
-            Agendar uma conversa →
+            Falar com a equipe por e-mail
           </a>
-          <a href="faq.html" class="text-[14px] text-[#888888] hover:text-[#111111] transition-colors font-medium">
+          <a href="faq.html" class="inline-block py-3 text-[14px] text-[#666666] hover:text-[#111111] transition-colors font-medium">
             Ver perguntas frequentes
           </a>
         </div>
-        <div class="flex flex-wrap items-center justify-center gap-3 md:gap-6 text-[13px] text-[#888888]">
-          <a href="mailto:contato@setbox.com.br" class="hover:text-[#AF0914] transition-colors">contato@setbox.com.br</a>
+        <div class="flex flex-wrap items-center justify-center gap-3 md:gap-6 text-[13px] text-[#666666]">
+          <a href="mailto:contato@setbox.com.br" class="inline-block py-3 hover:text-[#AF0914] transition-colors">contato@setbox.com.br</a>
           <span class="hidden sm:inline">·</span>
-          <a href="https://wa.me/5541999073688" target="_blank" rel="noopener" class="hover:text-[#111111] transition-colors">(41) 99907-3688</a>
+          <a href="https://wa.me/5541999073688" target="_blank" rel="noopener" class="inline-block py-3 hover:text-[#111111] transition-colors">(41) 99907-3688</a>
           <span class="hidden sm:inline">·</span>
           <span>integramoda.com.br</span>
         </div>
@@ -642,47 +648,87 @@
     <div class="max-w-5xl mx-auto px-4 md:px-8 py-10 md:py-14">
       <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
         <div class="col-span-2 md:col-span-1">
-          <a href="index.html"><img src="assets/logo-horizontal-dark.svg" alt="Integra Moda" class="h-11 w-auto"></a>
+          <a href="index.html"><img src="assets/logo-horizontal-dark.svg" alt="Integra Moda" width="2088" height="614" loading="lazy" class="h-11 w-auto"></a>
         </div>
         <div>
-          <p class="text-[12px] font-semibold text-white mb-4">Produto</p>
-          <ul class="space-y-2.5">
-            <li><a href="index.html#como-funciona" class="text-[12px] text-[#A8A8A8] hover:text-white transition-colors">Como funciona</a></li>
-            <li><a href="integracoes.html" class="text-[12px] text-[#A8A8A8] hover:text-white transition-colors">Integrações</a></li>
-            <li><a href="index.html#erps" class="text-[12px] text-[#A8A8A8] hover:text-white transition-colors">ERPs suportados</a></li>
-            <li><a href="index.html#precos" class="text-[12px] text-[#A8A8A8] hover:text-white transition-colors">Preços</a></li>
-            <li><a href="faq.html" class="text-[12px] text-[#A8A8A8] hover:text-white transition-colors">Perguntas frequentes</a></li>
+          <p class="text-[12px] font-semibold text-white mb-3">Produto</p>
+          <ul class="space-y-0.5">
+            <li><a href="index.html#como-funciona" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Como funciona</a></li>
+            <li><a href="integracoes.html" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Integrações</a></li>
+            <li><a href="index.html#erps" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">ERPs suportados</a></li>
+            <li><a href="index.html#precos" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Preços</a></li>
+            <li><a href="faq.html" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Perguntas frequentes</a></li>
           </ul>
         </div>
         <div>
-          <p class="text-[12px] font-semibold text-white mb-4">Clientes</p>
-          <ul class="space-y-2.5">
-            <li><a href="https://app.integramoda.com.br" class="text-[12px] text-[#A8A8A8] hover:text-white transition-colors">Entrar na plataforma</a></li>
-            <li><a href="mailto:contato@setbox.com.br" class="text-[12px] text-[#A8A8A8] hover:text-white transition-colors">Suporte</a></li>
+          <p class="text-[12px] font-semibold text-white mb-3">Clientes</p>
+          <ul class="space-y-0.5">
+            <li><a href="https://app.integramoda.com.br" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Entrar na plataforma</a></li>
+            <li><a href="mailto:contato@setbox.com.br" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Suporte</a></li>
           </ul>
         </div>
         <div>
-          <p class="text-[12px] font-semibold text-white mb-4">Empresa</p>
-          <ul class="space-y-2.5">
-            <li><a href="https://setbox.com.br" target="_blank" rel="noopener" class="text-[12px] text-[#A8A8A8] hover:text-white transition-colors">Setbox</a></li>
-            <li><a href="mailto:contato@setbox.com.br" class="text-[12px] text-[#A8A8A8] hover:text-white transition-colors">Contato</a></li>
-            <li><a href="privacidade.html" class="text-[12px] text-[#A8A8A8] hover:text-white transition-colors">Política de privacidade</a></li>
+          <p class="text-[12px] font-semibold text-white mb-3">Empresa</p>
+          <ul class="space-y-0.5">
+            <li><a href="https://setbox.com.br" target="_blank" rel="noopener" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Setbox</a></li>
+            <li><a href="mailto:contato@setbox.com.br" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Contato</a></li>
+            <li><a href="privacidade.html" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Política de privacidade</a></li>
           </ul>
         </div>
       </div>
       <div class="mt-10 pt-6 border-t border-[#2A2A2A] flex flex-col md:flex-row md:items-center md:justify-between gap-4">
-        <a href="https://setbox.com.br" target="_blank" rel="noopener" class="flex items-center gap-2.5 text-[12px] text-[#888888] hover:text-white transition-colors self-start md:self-auto">Um produto <img src="assets/setbox-lockup-escuro.svg" alt="Setbox" class="h-5 w-auto" width="1284" height="380"></a>
+        <a href="https://setbox.com.br" target="_blank" rel="noopener" class="flex items-center min-h-[44px] gap-2.5 text-[12px] text-[#888888] hover:text-white transition-colors self-start md:self-auto">Um produto <img src="assets/setbox-lockup-escuro.svg" alt="Setbox" class="h-5 w-auto" width="1284" height="380"></a>
         <p class="text-[12px] leading-[1.7] text-[#888888] md:text-right">© 2026 Setbox Serviços Digitais · SETBOX INFORMATICA LTDA · CNPJ 08.889.601/0001-09<br>Av. Carneiro Leão, 563 - Zona 01, Maringá / PR - 87014-010</p>
       </div>
     </div>
   </footer>
 
   <script>
-    document.getElementById('nav-toggle').addEventListener('click', function() {
+    (function() {
       var menu = document.getElementById('nav-menu');
-      menu.classList.toggle('hidden');
-      this.setAttribute('aria-expanded', String(!menu.classList.contains('hidden')));
-    });
+      var toggle = document.getElementById('nav-toggle');
+      function setMenu(open) {
+        menu.classList.toggle('hidden', !open);
+        toggle.setAttribute('aria-expanded', String(open));
+        toggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+      }
+      toggle.addEventListener('click', function() {
+        setMenu(menu.classList.contains('hidden'));
+      });
+      menu.addEventListener('click', function(e) {
+        if (e.target.closest('a')) setMenu(false);
+      });
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && !menu.classList.contains('hidden')) { setMenu(false); toggle.focus(); }
+      });
+    })();
+    (function() {
+      var index = document.getElementById('indice');
+      if (!index || !('IntersectionObserver' in window)) return;
+      var links = {};
+      index.querySelectorAll('a[href^="#"]').forEach(function(a) { links[a.getAttribute('href').slice(1)] = a; });
+      var visible = {};
+      function mark() {
+        var current = null;
+        Object.keys(links).forEach(function(id) { if (visible[id] && !current) current = id; });
+        Object.keys(links).forEach(function(id) {
+          var on = id === current;
+          links[id].setAttribute('aria-current', on ? 'true' : 'false');
+          if (on && index.scrollWidth > index.clientWidth) {
+            var a = links[id];
+            index.scrollTo({ left: a.offsetLeft - 16, behavior: 'smooth' });
+          }
+        });
+      }
+      var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(e) { visible[e.target.id] = e.isIntersecting; });
+        mark();
+      }, { rootMargin: '-120px 0px -55% 0px' });
+      Object.keys(links).forEach(function(id) {
+        var section = document.getElementById(id);
+        if (section) observer.observe(section);
+      });
+    })();
   </script>
 </body>
 </html>

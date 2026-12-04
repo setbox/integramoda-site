@@ -35,7 +35,7 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
   <script>
     tailwind.config = {
       theme: {
@@ -48,6 +48,12 @@
     }
   </script>
   <style>
+    p { text-wrap: pretty; }
+    h1, h2, h3 { text-wrap: balance; }
+    [aria-current="true"] { color: #AF0914 !important; }
+    main section p, main section li { max-width: 62ch; }
+    ::selection { background-color: #FEE7E8; color: #111111; }
+    a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid #AF0914; outline-offset: 3px; border-radius: 4px; }
     body { background-color: #FAFAFA; color: #111111; }
   </style>
 </head>
@@ -57,22 +63,22 @@
   <nav class="sticky top-0 z-50 bg-[#FAFAFA] border-b border-[#E5E5E5]">
     <div class="max-w-5xl mx-auto px-4 md:px-8 h-14 flex items-center justify-between">
       <a href="index.html" class="flex items-center gap-2.5">
-        <img src="assets/logo-horizontal.svg" alt="Integra Moda" class="h-11 w-auto">
+        <img src="assets/logo-horizontal.svg" alt="Integra Moda" width="2088" height="614" class="h-11 w-auto">
       </a>
       <div class="flex items-center gap-3 md:gap-4 lg:gap-7">
         <a href="index.html#como-funciona" class="hidden md:block text-sm text-[#111111] hover:opacity-50 transition-opacity">Como funciona</a>
         <a href="integracoes.html" class="hidden md:block text-sm text-[#111111] hover:opacity-50 transition-opacity">Integrações</a>
         <a href="index.html#precos" class="hidden md:block text-sm text-[#111111] hover:opacity-50 transition-opacity">Preços</a>
         <a href="faq.html" class="hidden md:block text-sm text-[#111111] hover:opacity-50 transition-opacity">FAQ</a>
-        <a href="https://app.integramoda.com.br" class="hidden md:block text-sm text-[#888888] hover:text-[#111111] transition-colors font-medium whitespace-nowrap">Entrar</a>
-        <button id="nav-toggle" class="md:hidden p-1" aria-label="Abrir menu" aria-expanded="false">
+        <a href="https://app.integramoda.com.br" class="hidden md:block text-sm text-[#666666] hover:text-[#111111] transition-colors font-medium whitespace-nowrap">Entrar</a>
+        <button id="nav-toggle" class="md:hidden w-11 h-11 -mr-2 flex items-center justify-center" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
           <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
             <rect y="3" width="20" height="2" rx="1" fill="#111111"/>
             <rect y="9" width="20" height="2" rx="1" fill="#111111"/>
             <rect y="15" width="20" height="2" rx="1" fill="#111111"/>
           </svg>
         </button>
-        <a href="mailto:contato@setbox.com.br" class="text-sm bg-[#AF0914] text-white px-4 py-1.5 rounded-[6px] hover:bg-[#8C0710] transition-colors font-medium whitespace-nowrap">Falar com a equipe</a>
+        <a href="index.html#contato" class="inline-flex items-center h-11 md:h-9 text-sm bg-[#AF0914] text-white px-4 rounded-[6px] hover:bg-[#8C0710] transition-colors font-medium whitespace-nowrap">Falar com a equipe</a>
       </div>
     </div>
     <!-- Mobile menu -->
@@ -90,7 +96,7 @@
   <main>
 
     <section class="bg-[#F7F7F7] border-b border-[#E8E8E8]">
-      <div class="max-w-3xl mx-auto px-4 md:px-8 pt-12 md:pt-20 pb-10 md:pb-14">
+      <div class="max-w-2xl mx-auto px-4 md:px-8 pt-12 md:pt-20 pb-10 md:pb-14">
         <p class="text-[11px] text-[#AF0914] font-semibold tracking-wide uppercase mb-3">Privacidade</p>
         <h1 class="text-[32px] sm:text-[40px] md:text-[48px] font-extrabold leading-[1.1] tracking-[-0.03em] text-[#111111] mb-6">Política de privacidade</h1>
         <p class="text-[15px] md:text-[16px] leading-[1.7] text-[#555555]">Como a Integra Moda trata dados pessoais neste site e na plataforma, em conformidade com a Lei Geral de Proteção de Dados (Lei 13.709/2018). Última atualização: 5 de outubro de 2026.</p>
@@ -98,7 +104,7 @@
     </section>
 
     <section id="quem-somos" class="py-12 md:py-16 border-b border-[#E5E5E5] scroll-mt-14">
-      <div class="max-w-3xl mx-auto px-4 md:px-8">
+      <div class="max-w-2xl mx-auto px-4 md:px-8">
         <p class="text-[11px] text-[#AF0914] font-semibold tracking-wide uppercase mb-3">Quem somos</p>
         <h2 class="text-[22px] md:text-[26px] font-bold leading-[1.25] tracking-tight text-[#111111] mb-5">Quem é responsável pelos seus dados</h2>
         <div class="text-[15px] leading-[1.8] text-[#555555] space-y-4">
@@ -108,7 +114,7 @@
       </div>
     </section>
     <section id="site" class="py-12 md:py-16 border-b border-[#E5E5E5] scroll-mt-14">
-      <div class="max-w-3xl mx-auto px-4 md:px-8">
+      <div class="max-w-2xl mx-auto px-4 md:px-8">
         <p class="text-[11px] text-[#AF0914] font-semibold tracking-wide uppercase mb-3">Este site</p>
         <h2 class="text-[22px] md:text-[26px] font-bold leading-[1.25] tracking-tight text-[#111111] mb-5">O que coletamos em integramoda.com.br</h2>
         <div class="text-[15px] leading-[1.8] text-[#555555] space-y-4">
@@ -119,18 +125,18 @@
       </div>
     </section>
     <section id="plataforma" class="py-12 md:py-16 border-b border-[#E5E5E5] scroll-mt-14">
-      <div class="max-w-3xl mx-auto px-4 md:px-8">
+      <div class="max-w-2xl mx-auto px-4 md:px-8">
         <p class="text-[11px] text-[#AF0914] font-semibold tracking-wide uppercase mb-3">Plataforma</p>
         <h2 class="text-[22px] md:text-[26px] font-bold leading-[1.25] tracking-tight text-[#111111] mb-5">O que tratamos na plataforma</h2>
         <div class="text-[15px] leading-[1.8] text-[#555555] space-y-4">
           <p>A plataforma é usada por empresas clientes e pela equipe da Setbox. Para cada usuário, tratamos:</p>
-          <ul class="space-y-2"><li class="flex gap-3"><span class="text-[#AF0914] flex-shrink-0 font-bold">→</span><span><strong class="text-[#111111] font-semibold">Dados de conta:</strong> e-mail, nome, telefone e WhatsApp, empresa e perfil de acesso. A senha é guardada apenas de forma cifrada (hash), nunca em texto.</span></li><li class="flex gap-3"><span class="text-[#AF0914] flex-shrink-0 font-bold">→</span><span><strong class="text-[#111111] font-semibold">Registro de acesso:</strong> data, hora e endereço IP de cada entrada na plataforma, inclusive quando a equipe da Setbox acessa a conta de um cliente para dar suporte.</span></li><li class="flex gap-3"><span class="text-[#AF0914] flex-shrink-0 font-bold">→</span><span><strong class="text-[#111111] font-semibold">Cookies estritamente necessários:</strong> o de sessão e o de "lembrar de mim", que mantém o acesso por até 14 dias. Sem eles não é possível entrar na plataforma.</span></li><li class="flex gap-3"><span class="text-[#AF0914] flex-shrink-0 font-bold">→</span><span><strong class="text-[#111111] font-semibold">Medição de uso:</strong> estatísticas agregadas de páginas visitadas, por uma ferramenta que não usa cookies e não identifica o usuário.</span></li></ul>
+          <ul class="space-y-2"><li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span><strong class="text-[#111111] font-semibold">Dados de conta:</strong> e-mail, nome, telefone e WhatsApp, empresa e perfil de acesso. A senha é guardada apenas de forma cifrada (hash), nunca em texto.</span></li><li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span><strong class="text-[#111111] font-semibold">Registro de acesso:</strong> data, hora e endereço IP de cada entrada na plataforma, inclusive quando a equipe da Setbox acessa a conta de um cliente para dar suporte.</span></li><li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span><strong class="text-[#111111] font-semibold">Cookies estritamente necessários:</strong> o de sessão e o de "lembrar de mim", que mantém o acesso por até 14 dias. Sem eles não é possível entrar na plataforma.</span></li><li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span><strong class="text-[#111111] font-semibold">Medição de uso:</strong> estatísticas agregadas de páginas visitadas, por uma ferramenta que não usa cookies e não identifica o usuário.</span></li></ul>
           <p>Esses dados servem para dar acesso à plataforma, prestar suporte, enviar avisos sobre a conta e as integrações, e manter a segurança e a trilha de auditoria. A base legal é a execução do contrato com a empresa cliente e o legítimo interesse em proteger a plataforma.</p>
         </div>
       </div>
     </section>
     <section id="integracoes" class="py-12 md:py-16 border-b border-[#E5E5E5] scroll-mt-14">
-      <div class="max-w-3xl mx-auto px-4 md:px-8">
+      <div class="max-w-2xl mx-auto px-4 md:px-8">
         <p class="text-[11px] text-[#AF0914] font-semibold tracking-wide uppercase mb-3">Dados das integrações</p>
         <h2 class="text-[22px] md:text-[26px] font-bold leading-[1.25] tracking-tight text-[#111111] mb-5">Os dados que passam pelas integrações</h2>
         <div class="text-[15px] leading-[1.8] text-[#555555] space-y-4">
@@ -141,18 +147,18 @@
       </div>
     </section>
     <section id="compartilhamento" class="py-12 md:py-16 border-b border-[#E5E5E5] scroll-mt-14">
-      <div class="max-w-3xl mx-auto px-4 md:px-8">
+      <div class="max-w-2xl mx-auto px-4 md:px-8">
         <p class="text-[11px] text-[#AF0914] font-semibold tracking-wide uppercase mb-3">Compartilhamento</p>
         <h2 class="text-[22px] md:text-[26px] font-bold leading-[1.25] tracking-tight text-[#111111] mb-5">Com quem os dados são compartilhados</h2>
         <div class="text-[15px] leading-[1.8] text-[#555555] space-y-4">
           <p>Não vendemos nem alugamos dados pessoais. Compartilhamos apenas com fornecedores necessários para operar o serviço, cada um limitado à sua função:</p>
-          <ul class="space-y-2"><li class="flex gap-3"><span class="text-[#AF0914] flex-shrink-0 font-bold">→</span><span>provedor de infraestrutura onde a plataforma e o banco de dados ficam hospedados;</span></li><li class="flex gap-3"><span class="text-[#AF0914] flex-shrink-0 font-bold">→</span><span>serviço de envio dos e-mails da plataforma;</span></li><li class="flex gap-3"><span class="text-[#AF0914] flex-shrink-0 font-bold">→</span><span>ferramenta de medição agregada de uso;</span></li><li class="flex gap-3"><span class="text-[#AF0914] flex-shrink-0 font-bold">→</span><span>os sistemas que o próprio cliente conecta à plataforma, como o PLM e o ERP.</span></li></ul>
+          <ul class="space-y-2"><li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>provedor de infraestrutura onde a plataforma e o banco de dados ficam hospedados;</span></li><li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>serviço de envio dos e-mails da plataforma;</span></li><li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>ferramenta de medição agregada de uso;</span></li><li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>os sistemas que o próprio cliente conecta à plataforma, como o PLM e o ERP.</span></li></ul>
           <p>Dados também podem ser fornecidos a autoridades quando houver obrigação legal ou ordem judicial.</p>
         </div>
       </div>
     </section>
     <section id="retencao" class="py-12 md:py-16 border-b border-[#E5E5E5] scroll-mt-14">
-      <div class="max-w-3xl mx-auto px-4 md:px-8">
+      <div class="max-w-2xl mx-auto px-4 md:px-8">
         <p class="text-[11px] text-[#AF0914] font-semibold tracking-wide uppercase mb-3">Retenção e segurança</p>
         <h2 class="text-[22px] md:text-[26px] font-bold leading-[1.25] tracking-tight text-[#111111] mb-5">Por quanto tempo guardamos e como protegemos</h2>
         <div class="text-[15px] leading-[1.8] text-[#555555] space-y-4">
@@ -162,7 +168,7 @@
       </div>
     </section>
     <section id="direitos" class="py-12 md:py-16 border-b border-[#E5E5E5] scroll-mt-14">
-      <div class="max-w-3xl mx-auto px-4 md:px-8">
+      <div class="max-w-2xl mx-auto px-4 md:px-8">
         <p class="text-[11px] text-[#AF0914] font-semibold tracking-wide uppercase mb-3">Seus direitos</p>
         <h2 class="text-[22px] md:text-[26px] font-bold leading-[1.25] tracking-tight text-[#111111] mb-5">Como exercer seus direitos</h2>
         <div class="text-[15px] leading-[1.8] text-[#555555] space-y-4">
@@ -173,7 +179,7 @@
       </div>
     </section>
     <section id="alteracoes" class="py-12 md:py-16 border-b border-[#E5E5E5] scroll-mt-14">
-      <div class="max-w-3xl mx-auto px-4 md:px-8">
+      <div class="max-w-2xl mx-auto px-4 md:px-8">
         <p class="text-[11px] text-[#AF0914] font-semibold tracking-wide uppercase mb-3">Alterações</p>
         <h2 class="text-[22px] md:text-[26px] font-bold leading-[1.25] tracking-tight text-[#111111] mb-5">Mudanças nesta política</h2>
         <div class="text-[15px] leading-[1.8] text-[#555555] space-y-4">
@@ -189,47 +195,60 @@
     <div class="max-w-5xl mx-auto px-4 md:px-8 py-10 md:py-14">
       <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
         <div class="col-span-2 md:col-span-1">
-          <a href="index.html"><img src="assets/logo-horizontal-dark.svg" alt="Integra Moda" class="h-11 w-auto"></a>
+          <a href="index.html"><img src="assets/logo-horizontal-dark.svg" alt="Integra Moda" width="2088" height="614" loading="lazy" class="h-11 w-auto"></a>
         </div>
         <div>
-          <p class="text-[12px] font-semibold text-white mb-4">Produto</p>
-          <ul class="space-y-2.5">
-            <li><a href="index.html#como-funciona" class="text-[12px] text-[#A8A8A8] hover:text-white transition-colors">Como funciona</a></li>
-            <li><a href="integracoes.html" class="text-[12px] text-[#A8A8A8] hover:text-white transition-colors">Integrações</a></li>
-            <li><a href="index.html#erps" class="text-[12px] text-[#A8A8A8] hover:text-white transition-colors">ERPs suportados</a></li>
-            <li><a href="index.html#precos" class="text-[12px] text-[#A8A8A8] hover:text-white transition-colors">Preços</a></li>
-            <li><a href="faq.html" class="text-[12px] text-[#A8A8A8] hover:text-white transition-colors">Perguntas frequentes</a></li>
+          <p class="text-[12px] font-semibold text-white mb-3">Produto</p>
+          <ul class="space-y-0.5">
+            <li><a href="index.html#como-funciona" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Como funciona</a></li>
+            <li><a href="integracoes.html" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Integrações</a></li>
+            <li><a href="index.html#erps" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">ERPs suportados</a></li>
+            <li><a href="index.html#precos" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Preços</a></li>
+            <li><a href="faq.html" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Perguntas frequentes</a></li>
           </ul>
         </div>
         <div>
-          <p class="text-[12px] font-semibold text-white mb-4">Clientes</p>
-          <ul class="space-y-2.5">
-            <li><a href="https://app.integramoda.com.br" class="text-[12px] text-[#A8A8A8] hover:text-white transition-colors">Entrar na plataforma</a></li>
-            <li><a href="mailto:contato@setbox.com.br" class="text-[12px] text-[#A8A8A8] hover:text-white transition-colors">Suporte</a></li>
+          <p class="text-[12px] font-semibold text-white mb-3">Clientes</p>
+          <ul class="space-y-0.5">
+            <li><a href="https://app.integramoda.com.br" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Entrar na plataforma</a></li>
+            <li><a href="mailto:contato@setbox.com.br" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Suporte</a></li>
           </ul>
         </div>
         <div>
-          <p class="text-[12px] font-semibold text-white mb-4">Empresa</p>
-          <ul class="space-y-2.5">
-            <li><a href="https://setbox.com.br" target="_blank" rel="noopener" class="text-[12px] text-[#A8A8A8] hover:text-white transition-colors">Setbox</a></li>
-            <li><a href="mailto:contato@setbox.com.br" class="text-[12px] text-[#A8A8A8] hover:text-white transition-colors">Contato</a></li>
-            <li><a href="privacidade.html" class="text-[12px] text-[#A8A8A8] hover:text-white transition-colors">Política de privacidade</a></li>
+          <p class="text-[12px] font-semibold text-white mb-3">Empresa</p>
+          <ul class="space-y-0.5">
+            <li><a href="https://setbox.com.br" target="_blank" rel="noopener" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Setbox</a></li>
+            <li><a href="mailto:contato@setbox.com.br" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Contato</a></li>
+            <li><a href="privacidade.html" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Política de privacidade</a></li>
           </ul>
         </div>
       </div>
       <div class="mt-10 pt-6 border-t border-[#2A2A2A] flex flex-col md:flex-row md:items-center md:justify-between gap-4">
-        <a href="https://setbox.com.br" target="_blank" rel="noopener" class="flex items-center gap-2.5 text-[12px] text-[#888888] hover:text-white transition-colors self-start md:self-auto">Um produto <img src="assets/setbox-lockup-escuro.svg" alt="Setbox" class="h-5 w-auto" width="1284" height="380"></a>
+        <a href="https://setbox.com.br" target="_blank" rel="noopener" class="flex items-center min-h-[44px] gap-2.5 text-[12px] text-[#888888] hover:text-white transition-colors self-start md:self-auto">Um produto <img src="assets/setbox-lockup-escuro.svg" alt="Setbox" class="h-5 w-auto" width="1284" height="380"></a>
         <p class="text-[12px] leading-[1.7] text-[#888888] md:text-right">© 2026 Setbox Serviços Digitais · SETBOX INFORMATICA LTDA · CNPJ 08.889.601/0001-09<br>Av. Carneiro Leão, 563 - Zona 01, Maringá / PR - 87014-010</p>
       </div>
     </div>
   </footer>
 
   <script>
-    document.getElementById('nav-toggle').addEventListener('click', function() {
+    (function() {
       var menu = document.getElementById('nav-menu');
-      menu.classList.toggle('hidden');
-      this.setAttribute('aria-expanded', String(!menu.classList.contains('hidden')));
-    });
+      var toggle = document.getElementById('nav-toggle');
+      function setMenu(open) {
+        menu.classList.toggle('hidden', !open);
+        toggle.setAttribute('aria-expanded', String(open));
+        toggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+      }
+      toggle.addEventListener('click', function() {
+        setMenu(menu.classList.contains('hidden'));
+      });
+      menu.addEventListener('click', function(e) {
+        if (e.target.closest('a')) setMenu(false);
+      });
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && !menu.classList.contains('hidden')) { setMenu(false); toggle.focus(); }
+      });
+    })();
   </script>
 </body>
 </html>

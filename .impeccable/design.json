@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T22:24:12+00:00",
+  "title": "Design System: Integra Moda",
+  "extensions": {
+    "colorMeta": {
+      "setbox-red": {
+        "role": "primary",
+        "displayName": "Setbox Red",
+        "canonical": "#AF0914",
+        "tonalRamp": [
+          "#350306",
+          "#60050B",
+          "#8C0710",
+          "#AF0914",
+          "#CB5F66",
+          "#DF9DA1",
+          "#EFCED0",
+          "#F9EBEC"
+        ]
+      },
+      "setbox-red-deep": {
+        "role": "primary",
+        "displayName": "Setbox Red Deep",
+        "canonical": "#8C0710",
+        "tonalRamp": [
+          "#2A0205",
+          "#4D0409",
+          "#70060D",
+          "#8C0710",
+          "#B45E64",
+          "#D19C9F",
+          "#E8CDCF",
+          "#F6EBEC"
+        ]
+      },
+      "hero-red": {
+        "role": "primary",
+        "displayName": "Hero Red",
+        "canonical": "#E10C19",
+        "tonalRamp": [
+          "#440408",
+          "#7C070E",
+          "#B40A14",
+          "#E10C19",
+          "#EC616A",
+          "#F39EA3",
+          "#F9CED1",
+          "#FDECED"
+        ]
+      },
+      "signal-red": {
+        "role": "primary",
+        "displayName": "Signal Red",
+        "canonical": "#FB0D1C",
+        "tonalRamp": [
+          "#4B0408",
+          "#8A070F",
+          "#C90A16",
+          "#FB0D1C",
+          "#FC626B",
+          "#FD9EA4",
+          "#FECFD2",
+          "#FFECED"
+        ]
+      },
+      "blush-tint": {
+        "role": "secondary",
+        "displayName": "Blush Tint",
+        "canonical": "#FEE7E8",
+        "tonalRamp": [
+          "#4C4546",
+          "#8C7F80",
+          "#CBB9BA",
+          "#FEE7E8",
+          "#FEEFF0",
+          "#FFF5F6",
+          "#FFFAFA",
+          "#FFFDFD"
+        ]
+      },
+      "dark-blush": {
+        "role": "secondary",
+        "displayName": "Dark Blush",
+        "canonical": "#FF8A91",
+        "tonalRamp": [
+          "#4C292C",
+          "#8C4C50",
+          "#CC6E74",
+          "#FF8A91",
+          "#FFB3B8",
+          "#FFD0D3",
+          "#FFE8E9",
+          "#FFF6F6"
+        ]
+      },
+      "success-green": {
+        "role": "secondary",
+        "displayName": "Success Green",
+        "canonical": "#16794A",
+        "tonalRamp": [
+          "#072416",
+          "#0C4329",
+          "#12613B",
+          "#16794A",
+          "#68A889",
+          "#A2C9B7",
+          "#D0E4DB",
+          "#ECF4F1"
+        ]
+      },
+      "graphite": {
+        "role": "neutral",
+        "displayName": "Graphite",
+        "canonical": "#111111",
+        "tonalRamp": [
+          "#050505",
+          "#090909",
+          "#0E0E0E",
+          "#111111",
+          "#646464",
+          "#A0A0A0",
+          "#CFCFCF",
+          "#ECECEC"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#FAFAFA",
+        "tonalRamp": [
+          "#4B4B4B",
+          "#8A8A8A",
+          "#C8C8C8",
+          "#FAFAFA",
+          "#FCFCFC",
+          "#FDFDFD",
+          "#FEFEFE",
+          "#FFFFFF"
+        ]
+      },
+      "quiet-surface": {
+        "role": "neutral",
+        "displayName": "Quiet Surface",
+        "canonical": "#F7F7F7",
+        "tonalRamp": [
+          "#4A4A4A",
+          "#888888",
+          "#C6C6C6",
+          "#F7F7F7",
+          "#FAFAFA",
+          "#FCFCFC",
+          "#FDFDFD",
+          "#FEFEFE"
+        ]
+      },
+      "ink-secondary": {
+        "role": "neutral",
+        "displayName": "Ink Secondary",
+        "canonical": "#555555",
+        "tonalRamp": [
+          "#1A1A1A",
+          "#2F2F2F",
+          "#444444",
+          "#555555",
+          "#909090",
+          "#BBBBBB",
+          "#DDDDDD",
+          "#F1F1F1"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Ink Muted",
+        "canonical": "#666666",
+        "tonalRamp": [
+          "#1F1F1F",
+          "#383838",
+          "#525252",
+          "#666666",
+          "#9C9C9C",
+          "#C2C2C2",
+          "#E0E0E0",
+          "#F3F3F3"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#E5E5E5",
+        "tonalRamp": [
+          "#454545",
+          "#7E7E7E",
+          "#B7B7B7",
+          "#E5E5E5",
+          "#EEEEEE",
+          "#F5F5F5",
+          "#FAFAFA",
+          "#FDFDFD"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Home hero headline only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings, balanced wrapping."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card, block and plan headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Paragraphs, capped near 62ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase section labels in Setbox red."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease-color",
+        "value": "150ms ease",
+        "purpose": "Color and border transitions on hover; nothing moves."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main call to action on light backgrounds.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">Agendar conversa por e-mail</a>",
+      "css": ".ds-btn-primary{font-family: Manrope, system-ui, -apple-system, sans-serif;display:inline-block;background:#AF0914;color:#fff;font-size:14px;font-weight:600;padding:12px 24px;border-radius:6px;text-decoration:none;transition:background-color .15s}.ds-btn-primary:hover{background:#8C0710}.ds-btn-primary:focus-visible{outline:2px solid #AF0914;outline-offset:3px}"
+    },
+    {
+      "name": "Hero Button",
+      "kind": "button",
+      "refersTo": "button-hero",
+      "description": "Call to action on the graphite hero and dark blocks.",
+      "html": "<div class=\"ds-dark\"><a class=\"ds-btn-hero\" href=\"#\">Agendar uma conversa →</a></div>",
+      "css": ".ds-dark{background:#111;padding:24px;border-radius:12px}.ds-btn-hero{font-family: Manrope, system-ui, -apple-system, sans-serif;display:inline-block;background:#E10C19;color:#fff;font-size:14px;font-weight:600;padding:12px 24px;border-radius:6px;text-decoration:none;transition:background-color .15s}.ds-btn-hero:hover{background:#AF0914}.ds-btn-hero:focus-visible{outline:2px solid #fff;outline-offset:3px}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Plan buttons other than the recommended one, WhatsApp option.",
+      "html": "<a class=\"ds-btn-secondary\" href=\"#\">Quero o Essencial</a>",
+      "css": ".ds-btn-secondary{font-family: Manrope, system-ui, -apple-system, sans-serif;display:inline-block;background:#fff;color:#111;border:1px solid #D4D4D4;font-size:14px;font-weight:600;padding:12px 16px;border-radius:6px;text-decoration:none;transition:border-color .15s}.ds-btn-secondary:hover{border-color:#111}.ds-btn-secondary:focus-visible{outline:2px solid #AF0914;outline-offset:3px}"
+    },
+    {
+      "name": "Feature Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Step card with numbered label, title and text; hover border in signal red.",
+      "html": "<div class=\"ds-card\"><span class=\"ds-card-num\">01</span><h3 class=\"ds-card-title\">A Coleção Moda avisa</h3><p class=\"ds-card-text\">Protótipos, produtos, materiais e coleções chegam à Integra Moda na hora, sem exportar arquivo.</p></div>",
+      "css": ".ds-card{font-family: Manrope, system-ui, -apple-system, sans-serif;background:#fff;border:1px solid #E5E5E5;border-radius:12px;padding:28px;max-width:320px;transition:border-color .15s}.ds-card:hover{border-color:#FB0D1C}.ds-card-num{font-size:13px;font-weight:700;color:#AF0914}.ds-card-title{font-size:15px;font-weight:600;color:#111;margin:12px 0 8px}.ds-card-text{font-size:14px;line-height:1.7;color:#555;margin:0}"
+    },
+    {
+      "name": "Check List",
+      "kind": "custom",
+      "description": "List with inline SVG check markers in Setbox red.",
+      "html": "<ul class=\"ds-list\"><li><svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"#AF0914\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 8.5l3 3 7-7\"/></svg><span>Tecidos, com composição, largura e gramatura</span></li><li><svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"#AF0914\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 8.5l3 3 7-7\"/></svg><span>Cartela de cores, tamanhos e grades</span></li></ul>",
+      "css": ".ds-list{font-family: Manrope, system-ui, -apple-system, sans-serif;list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;font-size:14px;line-height:1.5;color:#444}.ds-list li{display:flex;gap:10px}.ds-list svg{flex:none;margin-top:3px}"
+    },
+    {
+      "name": "Status Badges",
+      "kind": "chip",
+      "description": "Pill badges for availability and execution status.",
+      "html": "<span class=\"ds-badge ds-ok\">Disponível</span> <span class=\"ds-badge ds-fail\">Falha</span>",
+      "css": ".ds-badge{font-family: Manrope, system-ui, -apple-system, sans-serif;display:inline-block;font-size:11px;font-weight:600;padding:2px 8px;border-radius:9999px}.ds-ok{color:#16794A;background:#E3F4EA}.ds-fail{color:#AF0914;background:#FEE7E8}"
+    },
+    {
+      "name": "Inner Navigation",
+      "kind": "nav",
+      "description": "Sticky light nav of inner pages, active item in Setbox red.",
+      "html": "<nav class=\"ds-nav\"><strong class=\"ds-logo\">Integra <span>Moda</span></strong><a href=\"#\">Como funciona</a><a href=\"#\" class=\"ds-active\">Integrações</a><a href=\"#\">Preços</a><a href=\"#\" class=\"ds-muted\">Entrar</a><a href=\"#\" class=\"ds-nav-cta\">Falar com a equipe</a></nav>",
+      "css": ".ds-nav{font-family: Manrope, system-ui, -apple-system, sans-serif;display:flex;align-items:center;gap:24px;height:56px;padding:0 24px;background:#FAFAFA;border-bottom:1px solid #E5E5E5;font-size:14px}.ds-nav a{color:#111;text-decoration:none}.ds-nav a:hover{opacity:.5}.ds-logo{margin-right:auto;font-weight:700}.ds-logo span{color:#FB0D1C}.ds-active{color:#AF0914!important}.ds-muted{color:#666!important}.ds-nav-cta{background:#AF0914;color:#fff!important;padding:8px 16px;border-radius:6px}.ds-nav-cta:hover{opacity:1!important;background:#8C0710}"
+    }
+  ],
+  "narrative": {
+    "northStar": "A Ficha Técnica",
+    "overview": "The site reads like a well-made production document: everything measured, aligned and labeled, with nothing added for decoration. A technical sheet earns trust by being exact, and so does this page. Hierarchy comes from type weight, size and generous space; surfaces are flat, separated by hairlines; the Setbox red marks only what the reader should act on or notice.",
+    "keyCharacteristics": [
+      "Flat surfaces, hairline borders, no shadows anywhere.",
+      "One accent: Setbox red, used on calls to action, list markers, section labels and links.",
+      "Manrope throughout, extra bold and tightly tracked for headlines, regular for reading.",
+      "Real product evidence (screenshots of the app) instead of illustration.",
+      "Wide container, narrow measure: content sits in a 1024px column, running text stays near 62 characters per line."
+    ],
+    "rules": [
+      {
+        "name": "The One Voice Rule",
+        "body": "Setbox red is the only accent. Never introduce a second hue for emphasis; status colors appear only inside badges.",
+        "section": "colors"
+      },
+      {
+        "name": "The Muted Floor Rule",
+        "body": "On paper or white, no text lighter than Ink Muted (#666666). #888888 fails AA there and is allowed only on the graphite footer.",
+        "section": "colors"
+      },
+      {
+        "name": "The Measure Rule",
+        "body": "Running text never spans the full container: keep it near 62ch even when the column is wider.",
+        "section": "typography"
+      },
+      {
+        "name": "The No-Shadow Rule",
+        "body": "No box-shadow anywhere. Hover on cards changes the border to Signal Red; it never lifts the card.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep Setbox red as the single accent, on actions, markers, labels and links.",
+      "Do separate surfaces with 1px hairlines and tonal bands instead of shadows.",
+      "Do use 6px radius on controls and 12px on containers, nothing in between.",
+      "Do cap running text near 62ch and keep secondary text at #666666 or darker on light backgrounds.",
+      "Do show the real product (app screenshots) rather than illustrations or stock imagery.",
+      "Do give every image explicit width and height, and lazy-load anything below the fold."
+    ],
+    "donts": [
+      "Don't add shadows, glows or lifted hover states.",
+      "Don't use Signal Red for small text or as a button fill.",
+      "Don't use Unicode glyphs (→, ✓) as list markers or icons.",
+      "Don't use #888888 or lighter for text on paper or white.",
+      "Don't introduce a second typeface or a second accent color."
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-04T21:56:11.701Z",
+        "reason": "Claude: static scan does not run Tailwind CDN, so headings fall back to 16px; rendered check in Chrome measured h1 48-50px, h2 26-42px vs 15-16px body"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "faq.html"
+        ],
+        "createdAt": "2026-12-04T21:56:11.738Z",
+        "reason": "Claude: static scan does not run Tailwind CDN, so headings fall back to 16px; rendered check in Chrome measured h1 48-50px, h2 26-42px vs 15-16px body"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "integracoes.html"
+        ],
+        "createdAt": "2026-12-04T21:56:11.775Z",
+        "reason": "Claude: static scan does not run Tailwind CDN, so headings fall back to 16px; rendered check in Chrome measured h1 48-50px, h2 26-42px vs 15-16px body"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "privacidade.html"
+        ],
+        "createdAt": "2026-12-04T21:56:11.812Z",
+        "reason": "Claude: static scan does not run Tailwind CDN, so headings fall back to 16px; rendered check in Chrome measured h1 48-50px, h2 26-42px vs 15-16px body"
+      }
+    ]
+  }
+}
