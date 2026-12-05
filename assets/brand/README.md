@@ -56,7 +56,12 @@ Manrope Bold.
 ## Saída
 
 Em `assets/`: `icon.svg`, `logo-simbolo.svg/.png`, `logo-simbolo-invertido.svg/.png`,
-`logo-horizontal.svg/.png`, `logo-horizontal-dark.svg/.png`, `safari-pinned-tab.svg`.
+`logo-horizontal.svg/.png`, `logo-horizontal-dark.svg/.png`, `logo-horizontal-branco.svg`,
+`logo-horizontal-grafite.svg`, `safari-pinned-tab.svg`.
+
+O `gen_svg.py` também pode rodar sozinho para regerar só os lockups, mas ele grava o
+`logo-simbolo.svg` sem o recorte que o `gen_icons.py` aplica depois. Rode sempre o
+`gen_icons.py`, ou restaure o `logo-simbolo.svg` se rodar o `gen_svg.py` isolado.
 
 Em `assets/favicon/`: `favicon-16x16.png`, `favicon-32x32.png`, `favicon-48x48.png`,
 `android-chrome-192x192.png`, `android-chrome-512x512.png`,
@@ -83,6 +88,10 @@ browserconfig - e por isso mora em `assets/favicon/`. Se mudar de lugar, mude no
 ## Uso
 
 - Fundo claro: `logo-horizontal.svg`. Fundo escuro: `logo-horizontal-dark.svg`.
+- **Site, desde o redesenho de 04/12/2026:** logo neutro, numa cor só. `logo-horizontal-branco.svg`
+  (símbolo e nome em `#FFFFFF`) sobre fundo escuro, no menu e no rodapé; `logo-horizontal-grafite.svg`
+  (`#1F2430`) sobre fundo claro. A versão com o vermelho segue valendo para ícones, favicons e
+  material fora do site. O lockup "Um produto Setbox" continua com o vermelho da Setbox.
 - Contexto pequeno (≤32px) ou avatar: `icon.svg` ou `logo-simbolo-invertido.svg`.
 - O texto do lockup já está em curvas - não depende da Manrope instalada em lugar nenhum.
 - O lockup tem **uma linha só**. A assinatura `PLM · ERP` saiu da arte em 11/09/2026 - quando ela for necessária, entra como texto ao lado da marca, não dentro dela.

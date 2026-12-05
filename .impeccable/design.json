@@ -1,239 +1,311 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-04T22:24:12+00:00",
+  "generatedAt": "2026-12-05T01:01:49+00:00",
   "title": "Design System: Integra Moda",
   "extensions": {
     "colorMeta": {
-      "setbox-red": {
+      "signal-green": {
         "role": "primary",
-        "displayName": "Setbox Red",
-        "canonical": "#AF0914",
+        "displayName": "Signal Green",
+        "canonical": "#3FA110",
         "tonalRamp": [
-          "#350306",
-          "#60050B",
-          "#8C0710",
-          "#AF0914",
-          "#CB5F66",
-          "#DF9DA1",
-          "#EFCED0",
-          "#F9EBEC"
+          "#133005",
+          "#235909",
+          "#32810D",
+          "#3FA110",
+          "#82C264",
+          "#B2D99F",
+          "#D9ECCF",
+          "#F0F7EC"
         ]
       },
-      "setbox-red-deep": {
+      "signal-green-night": {
         "role": "primary",
-        "displayName": "Setbox Red Deep",
-        "canonical": "#8C0710",
+        "displayName": "Signal Green Night",
+        "canonical": "#6ECB3B",
         "tonalRamp": [
-          "#2A0205",
-          "#4D0409",
-          "#70060D",
-          "#8C0710",
-          "#B45E64",
-          "#D19C9F",
-          "#E8CDCF",
-          "#F6EBEC"
+          "#213D12",
+          "#3C7020",
+          "#58A22F",
+          "#6ECB3B",
+          "#A1DD80",
+          "#C5EAB1",
+          "#E2F5D8",
+          "#F3FBEF"
         ]
       },
-      "hero-red": {
+      "button-green": {
         "role": "primary",
-        "displayName": "Hero Red",
-        "canonical": "#E10C19",
+        "displayName": "Button Green",
+        "canonical": "#2A6E0B",
         "tonalRamp": [
-          "#440408",
-          "#7C070E",
-          "#B40A14",
-          "#E10C19",
-          "#EC616A",
-          "#F39EA3",
-          "#F9CED1",
-          "#FDECED"
+          "#0D2103",
+          "#173C06",
+          "#225809",
+          "#2A6E0B",
+          "#75A160",
+          "#AAC59D",
+          "#D4E2CE",
+          "#EEF3EB"
         ]
       },
-      "signal-red": {
+      "button-green-night": {
         "role": "primary",
-        "displayName": "Signal Red",
-        "canonical": "#FB0D1C",
+        "displayName": "Button Green Night",
+        "canonical": "#2E7A0C",
         "tonalRamp": [
-          "#4B0408",
-          "#8A070F",
-          "#C90A16",
-          "#FB0D1C",
-          "#FC626B",
-          "#FD9EA4",
-          "#FECFD2",
-          "#FFECED"
+          "#0E2504",
+          "#194307",
+          "#25620A",
+          "#2E7A0C",
+          "#77A961",
+          "#ABCA9E",
+          "#D5E4CE",
+          "#EEF4EC"
         ]
       },
-      "blush-tint": {
+      "green-tint": {
         "role": "secondary",
-        "displayName": "Blush Tint",
-        "canonical": "#FEE7E8",
+        "displayName": "Green Tint",
+        "canonical": "#EDF1EB",
         "tonalRamp": [
-          "#4C4546",
-          "#8C7F80",
-          "#CBB9BA",
-          "#FEE7E8",
-          "#FEEFF0",
-          "#FFF5F6",
-          "#FFFAFA",
-          "#FFFDFD"
+          "#474846",
+          "#828581",
+          "#BEC1BC",
+          "#EDF1EB",
+          "#F3F6F2",
+          "#F8F9F7",
+          "#FBFCFB",
+          "#FEFEFD"
         ]
       },
-      "dark-blush": {
-        "role": "secondary",
-        "displayName": "Dark Blush",
-        "canonical": "#FF8A91",
-        "tonalRamp": [
-          "#4C292C",
-          "#8C4C50",
-          "#CC6E74",
-          "#FF8A91",
-          "#FFB3B8",
-          "#FFD0D3",
-          "#FFE8E9",
-          "#FFF6F6"
-        ]
-      },
-      "success-green": {
-        "role": "secondary",
-        "displayName": "Success Green",
-        "canonical": "#16794A",
-        "tonalRamp": [
-          "#072416",
-          "#0C4329",
-          "#12613B",
-          "#16794A",
-          "#68A889",
-          "#A2C9B7",
-          "#D0E4DB",
-          "#ECF4F1"
-        ]
-      },
-      "graphite": {
+      "ink": {
         "role": "neutral",
-        "displayName": "Graphite",
-        "canonical": "#111111",
+        "displayName": "Ink",
+        "canonical": "#1F2430",
         "tonalRamp": [
-          "#050505",
-          "#090909",
-          "#0E0E0E",
-          "#111111",
-          "#646464",
-          "#A0A0A0",
-          "#CFCFCF",
-          "#ECECEC"
-        ]
-      },
-      "paper": {
-        "role": "neutral",
-        "displayName": "Paper",
-        "canonical": "#FAFAFA",
-        "tonalRamp": [
-          "#4B4B4B",
-          "#8A8A8A",
-          "#C8C8C8",
-          "#FAFAFA",
-          "#FCFCFC",
-          "#FDFDFD",
-          "#FEFEFE",
-          "#FFFFFF"
-        ]
-      },
-      "quiet-surface": {
-        "role": "neutral",
-        "displayName": "Quiet Surface",
-        "canonical": "#F7F7F7",
-        "tonalRamp": [
-          "#4A4A4A",
-          "#888888",
-          "#C6C6C6",
-          "#F7F7F7",
-          "#FAFAFA",
-          "#FCFCFC",
-          "#FDFDFD",
-          "#FEFEFE"
+          "#090B0E",
+          "#11141A",
+          "#191D26",
+          "#1F2430",
+          "#6D7178",
+          "#A5A7AC",
+          "#D2D3D6",
+          "#EDEDEE"
         ]
       },
       "ink-secondary": {
         "role": "neutral",
         "displayName": "Ink Secondary",
-        "canonical": "#555555",
+        "canonical": "#5B6472",
         "tonalRamp": [
-          "#1A1A1A",
-          "#2F2F2F",
-          "#444444",
-          "#555555",
-          "#909090",
-          "#BBBBBB",
-          "#DDDDDD",
-          "#F1F1F1"
+          "#1B1E22",
+          "#32373F",
+          "#49505B",
+          "#5B6472",
+          "#949AA3",
+          "#BDC1C7",
+          "#DEE0E3",
+          "#F2F3F4"
         ]
       },
-      "ink-muted": {
+      "outline": {
         "role": "neutral",
-        "displayName": "Ink Muted",
-        "canonical": "#666666",
+        "displayName": "Outline",
+        "canonical": "#87908A",
         "tonalRamp": [
-          "#1F1F1F",
-          "#383838",
-          "#525252",
-          "#666666",
-          "#9C9C9C",
-          "#C2C2C2",
-          "#E0E0E0",
-          "#F3F3F3"
+          "#282B29",
+          "#4A4F4C",
+          "#6C736E",
+          "#87908A",
+          "#B1B7B3",
+          "#CFD3D0",
+          "#E7E9E8",
+          "#F5F6F6"
         ]
       },
-      "hairline": {
+      "divider": {
         "role": "neutral",
-        "displayName": "Hairline",
-        "canonical": "#E5E5E5",
+        "displayName": "Divider",
+        "canonical": "#E2E6E0",
         "tonalRamp": [
-          "#454545",
-          "#7E7E7E",
-          "#B7B7B7",
-          "#E5E5E5",
-          "#EEEEEE",
-          "#F5F5F5",
-          "#FAFAFA",
+          "#444543",
+          "#7C7E7B",
+          "#B5B8B3",
+          "#E2E6E0",
+          "#ECEFEB",
+          "#F3F5F3",
+          "#F9FAF9",
           "#FDFDFD"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface",
+        "canonical": "#F5F7F4",
+        "tonalRamp": [
+          "#4A4A49",
+          "#878886",
+          "#C4C6C3",
+          "#F5F7F4",
+          "#F8FAF8",
+          "#FBFCFB",
+          "#FDFDFD",
+          "#FEFEFE"
+        ]
+      },
+      "night": {
+        "role": "neutral",
+        "displayName": "Night",
+        "canonical": "#12161C",
+        "tonalRamp": [
+          "#050708",
+          "#0A0C0F",
+          "#0E1216",
+          "#12161C",
+          "#65686B",
+          "#A0A2A4",
+          "#D0D0D2",
+          "#ECECED"
+        ]
+      },
+      "night-surface": {
+        "role": "neutral",
+        "displayName": "Night Surface",
+        "canonical": "#171C24",
+        "tonalRamp": [
+          "#07080B",
+          "#0D0F14",
+          "#12161D",
+          "#171C24",
+          "#686B71",
+          "#A2A4A7",
+          "#D1D2D3",
+          "#ECEDED"
+        ]
+      },
+      "night-divider": {
+        "role": "neutral",
+        "displayName": "Night Divider",
+        "canonical": "#2A313B",
+        "tonalRamp": [
+          "#0D0F12",
+          "#171B20",
+          "#22272F",
+          "#2A313B",
+          "#757980",
+          "#AAADB1",
+          "#D4D6D8",
+          "#EEEFEF"
+        ]
+      },
+      "night-ink": {
+        "role": "neutral",
+        "displayName": "Night Ink",
+        "canonical": "#E8EBE6",
+        "tonalRamp": [
+          "#464645",
+          "#80817E",
+          "#BABCB8",
+          "#E8EBE6",
+          "#F0F2EF",
+          "#F6F7F5",
+          "#FAFBFA",
+          "#FDFDFD"
+        ]
+      },
+      "night-ink-secondary": {
+        "role": "neutral",
+        "displayName": "Night Ink Secondary",
+        "canonical": "#9BA3AE",
+        "tonalRamp": [
+          "#2E3134",
+          "#555A60",
+          "#7C828B",
+          "#9BA3AE",
+          "#BEC3CA",
+          "#D7DADF",
+          "#EBEDEF",
+          "#F7F8F9"
+        ]
+      },
+      "footer": {
+        "role": "neutral",
+        "displayName": "Footer",
+        "canonical": "#0E1116",
+        "tonalRamp": [
+          "#040507",
+          "#08090C",
+          "#0B0E12",
+          "#0E1116",
+          "#626468",
+          "#9FA0A2",
+          "#CFCFD0",
+          "#ECECEC"
+        ]
+      },
+      "success-ink": {
+        "role": "secondary",
+        "displayName": "Success Ink",
+        "canonical": "#145F3B",
+        "tonalRamp": [
+          "#061C12",
+          "#0B3420",
+          "#104C2F",
+          "#145F3B",
+          "#669780",
+          "#A1BFB1",
+          "#D0DFD8",
+          "#ECF2EF"
         ]
       }
     },
     "typographyMeta": {
       "display": {
         "displayName": "Display",
-        "purpose": "Home hero headline only."
+        "purpose": "Home hero headline."
+      },
+      "page-title": {
+        "displayName": "Page title",
+        "purpose": "Inner page h1."
       },
       "headline": {
         "displayName": "Headline",
-        "purpose": "Section headings, balanced wrapping."
+        "purpose": "Section headings."
       },
       "title": {
         "displayName": "Title",
-        "purpose": "Card, block and plan headings."
+        "purpose": "Card, plan and block headings."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Cover subtitles."
       },
       "body": {
         "displayName": "Body",
         "purpose": "Paragraphs, capped near 62ch."
       },
-      "label": {
-        "displayName": "Label",
-        "purpose": "Uppercase section labels in Setbox red."
+      "code": {
+        "displayName": "Code",
+        "purpose": "Ficha labels, item codes, measures."
+      },
+      "price": {
+        "displayName": "Price",
+        "purpose": "Plan prices."
       }
     },
     "shadows": [],
     "motion": [
       {
-        "name": "ease-color",
-        "value": "150ms ease",
-        "purpose": "Color and border transitions on hover; nothing moves."
+        "name": "nav-flip",
+        "value": "180ms ease-out",
+        "purpose": "Header text, logo and layer cross-fade when the cover scrolls away."
       }
     ],
     "breakpoints": [
       {
         "name": "sm",
-        "value": "640px"
+        "value": "480px"
       },
       {
         "name": "md",
@@ -250,102 +322,108 @@
       "name": "Primary Button",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "Main call to action on light backgrounds.",
-      "html": "<a class=\"ds-btn-primary\" href=\"#\">Agendar conversa por e-mail</a>",
-      "css": ".ds-btn-primary{font-family: Manrope, system-ui, -apple-system, sans-serif;display:inline-block;background:#AF0914;color:#fff;font-size:14px;font-weight:600;padding:12px 24px;border-radius:6px;text-decoration:none;transition:background-color .15s}.ds-btn-primary:hover{background:#8C0710}.ds-btn-primary:focus-visible{outline:2px solid #AF0914;outline-offset:3px}"
-    },
-    {
-      "name": "Hero Button",
-      "kind": "button",
-      "refersTo": "button-hero",
-      "description": "Call to action on the graphite hero and dark blocks.",
-      "html": "<div class=\"ds-dark\"><a class=\"ds-btn-hero\" href=\"#\">Agendar uma conversa →</a></div>",
-      "css": ".ds-dark{background:#111;padding:24px;border-radius:12px}.ds-btn-hero{font-family: Manrope, system-ui, -apple-system, sans-serif;display:inline-block;background:#E10C19;color:#fff;font-size:14px;font-weight:600;padding:12px 24px;border-radius:6px;text-decoration:none;transition:background-color .15s}.ds-btn-hero:hover{background:#AF0914}.ds-btn-hero:focus-visible{outline:2px solid #fff;outline-offset:3px}"
+      "description": "Main action on light backgrounds.",
+      "html": "<a class=\"ds-b1\" href=\"#\">Falar com a equipe</a>",
+      "css": "@font-face{font-family:'Exo 2';src:url(/assets/fonts/exo2.woff2) format('woff2');font-weight:100 900}@font-face{font-family:Nunito;src:url(/assets/fonts/nunito.woff2) format('woff2');font-weight:200 1000}@font-face{font-family:'IBM Plex Mono';src:url(/assets/fonts/plex-mono-400.woff2) format('woff2');font-weight:400}.ds-b1{font-family:Nunito,system-ui,sans-serif;display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:6px;background:#2A6E0B;color:#fff;font-weight:700;font-size:16px;text-decoration:none;transition:background-color .15s}.ds-b1:hover{background:#1F2430}.ds-b1:focus-visible{outline:2px solid #3FA110;outline-offset:2px}"
     },
     {
       "name": "Secondary Button",
       "kind": "button",
       "refersTo": "button-secondary",
-      "description": "Plan buttons other than the recommended one, WhatsApp option.",
-      "html": "<a class=\"ds-btn-secondary\" href=\"#\">Quero o Essencial</a>",
-      "css": ".ds-btn-secondary{font-family: Manrope, system-ui, -apple-system, sans-serif;display:inline-block;background:#fff;color:#111;border:1px solid #D4D4D4;font-size:14px;font-weight:600;padding:12px 16px;border-radius:6px;text-decoration:none;transition:border-color .15s}.ds-btn-secondary:hover{border-color:#111}.ds-btn-secondary:focus-visible{outline:2px solid #AF0914;outline-offset:3px}"
+      "description": "Second action, outlined.",
+      "html": "<a class=\"ds-b2\" href=\"#\">Ver como funciona</a>",
+      "css": "@font-face{font-family:'Exo 2';src:url(/assets/fonts/exo2.woff2) format('woff2');font-weight:100 900}@font-face{font-family:Nunito;src:url(/assets/fonts/nunito.woff2) format('woff2');font-weight:200 1000}@font-face{font-family:'IBM Plex Mono';src:url(/assets/fonts/plex-mono-400.woff2) format('woff2');font-weight:400}.ds-b2{font-family:Nunito,system-ui,sans-serif;display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:6px;border:1px solid #87908A;background:#fff;color:#1F2430;font-weight:700;font-size:16px;text-decoration:none}.ds-b2:hover{border-color:#1F2430}.ds-b2:focus-visible{outline:2px solid #3FA110;outline-offset:2px}"
     },
     {
-      "name": "Feature Card",
+      "name": "Ficha Label + Heading",
+      "kind": "custom",
+      "description": "Mono section label with a 40px rule, before the h2.",
+      "html": "<div class=\"ds-fl\" aria-hidden=\"true\">Ficha 02 · Como funciona</div><h2 class=\"ds-h\">Da ficha técnica ao ERP, sem ninguém redigitar.</h2>",
+      "css": "@font-face{font-family:'Exo 2';src:url(/assets/fonts/exo2.woff2) format('woff2');font-weight:100 900}@font-face{font-family:Nunito;src:url(/assets/fonts/nunito.woff2) format('woff2');font-weight:200 1000}@font-face{font-family:'IBM Plex Mono';src:url(/assets/fonts/plex-mono-400.woff2) format('woff2');font-weight:400}.ds-fl{font-family:'IBM Plex Mono',monospace;font-size:13px;color:#5B6472;display:flex;gap:10px;align-items:center;margin-bottom:16px}.ds-fl::after{content:'';flex:0 0 40px;height:1px;background:#87908A}.ds-h{font-family:'Exo 2',sans-serif;font-weight:600;letter-spacing:-.02em;font-size:40px;line-height:1.1;color:#1F2430;margin:0;max-width:18ch}"
+    },
+    {
+      "name": "Night Cover",
+      "kind": "custom",
+      "description": "Dark grid cover that opens every page.",
+      "html": "<section class=\"ds-cover\"><h1>Cada marca integra de um jeito.</h1><p>Integrar a Coleção Moda ao seu ERP é o começo.</p></section>",
+      "css": "@font-face{font-family:'Exo 2';src:url(/assets/fonts/exo2.woff2) format('woff2');font-weight:100 900}@font-face{font-family:Nunito;src:url(/assets/fonts/nunito.woff2) format('woff2');font-weight:200 1000}@font-face{font-family:'IBM Plex Mono';src:url(/assets/fonts/plex-mono-400.woff2) format('woff2');font-weight:400}.ds-cover{padding:48px 32px;border-radius:8px;background-color:#12161C;background-image:linear-gradient(#1E252E 1px,transparent 1px),linear-gradient(90deg,#1E252E 1px,transparent 1px);background-size:32px 32px;color:#E8EBE6}.ds-cover h1{font-family:'Exo 2',sans-serif;font-weight:600;letter-spacing:-.025em;font-size:48px;line-height:1.02;margin:0 0 16px}.ds-cover p{font-family:Nunito,system-ui,sans-serif;color:#B7BEC7;font-size:18px;margin:0}"
+    },
+    {
+      "name": "Plan Card (recommended)",
       "kind": "card",
       "refersTo": "card",
-      "description": "Step card with numbered label, title and text; hover border in signal red.",
-      "html": "<div class=\"ds-card\"><span class=\"ds-card-num\">01</span><h3 class=\"ds-card-title\">A Coleção Moda avisa</h3><p class=\"ds-card-text\">Protótipos, produtos, materiais e coleções chegam à Integra Moda na hora, sem exportar arquivo.</p></div>",
-      "css": ".ds-card{font-family: Manrope, system-ui, -apple-system, sans-serif;background:#fff;border:1px solid #E5E5E5;border-radius:12px;padding:28px;max-width:320px;transition:border-color .15s}.ds-card:hover{border-color:#FB0D1C}.ds-card-num{font-size:13px;font-weight:700;color:#AF0914}.ds-card-title{font-size:15px;font-weight:600;color:#111;margin:12px 0 8px}.ds-card-text{font-size:14px;line-height:1.7;color:#555;margin:0}"
+      "description": "Plan card with green top border and mono price.",
+      "html": "<article class=\"ds-plan\"><span class=\"ds-seal\">Recomendado</span><p class=\"ds-size\">Tamanho G</p><h3>Avançado</h3><p class=\"ds-price\">R$ 690<span>/mês</span></p><a href=\"#\">Quero o Avançado</a></article>",
+      "css": "@font-face{font-family:'Exo 2';src:url(/assets/fonts/exo2.woff2) format('woff2');font-weight:100 900}@font-face{font-family:Nunito;src:url(/assets/fonts/nunito.woff2) format('woff2');font-weight:200 1000}@font-face{font-family:'IBM Plex Mono';src:url(/assets/fonts/plex-mono-400.woff2) format('woff2');font-weight:400}.ds-plan{font-family:Nunito,system-ui,sans-serif;background:#fff;border:1px solid #E2E6E0;border-top:4px solid #3FA110;border-radius:8px;padding:28px;max-width:300px;color:#1F2430}.ds-seal{display:inline-block;font-size:12px;font-weight:700;color:#145F3B;background:#E7F3EC;padding:3px 10px;border-radius:9999px}.ds-size{font-family:'IBM Plex Mono',monospace;font-size:13px;color:#5B6472;margin:14px 0 2px}.ds-plan h3{font-family:'Exo 2',sans-serif;font-weight:600;font-size:24px;margin:0}.ds-price{font-family:'IBM Plex Mono',monospace;font-variant-numeric:tabular-nums;font-size:36px;font-weight:600;margin:12px 0}.ds-price span{font-size:15px;color:#5B6472;font-weight:400}.ds-plan a{display:flex;justify-content:center;align-items:center;min-height:48px;border-radius:6px;background:#2A6E0B;color:#fff;font-weight:700;text-decoration:none}.ds-plan a:hover{background:#1F2430}"
     },
     {
-      "name": "Check List",
-      "kind": "custom",
-      "description": "List with inline SVG check markers in Setbox red.",
-      "html": "<ul class=\"ds-list\"><li><svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"#AF0914\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 8.5l3 3 7-7\"/></svg><span>Tecidos, com composição, largura e gramatura</span></li><li><svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"#AF0914\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 8.5l3 3 7-7\"/></svg><span>Cartela de cores, tamanhos e grades</span></li></ul>",
-      "css": ".ds-list{font-family: Manrope, system-ui, -apple-system, sans-serif;list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;font-size:14px;line-height:1.5;color:#444}.ds-list li{display:flex;gap:10px}.ds-list svg{flex:none;margin-top:3px}"
-    },
-    {
-      "name": "Status Badges",
+      "name": "Success Badge",
       "kind": "chip",
-      "description": "Pill badges for availability and execution status.",
-      "html": "<span class=\"ds-badge ds-ok\">Disponível</span> <span class=\"ds-badge ds-fail\">Falha</span>",
-      "css": ".ds-badge{font-family: Manrope, system-ui, -apple-system, sans-serif;display:inline-block;font-size:11px;font-weight:600;padding:2px 8px;border-radius:9999px}.ds-ok{color:#16794A;background:#E3F4EA}.ds-fail{color:#AF0914;background:#FEE7E8}"
+      "refersTo": "badge-success",
+      "description": "Pill with status dot.",
+      "html": "<span class=\"ds-ok\">Disponível</span>",
+      "css": "@font-face{font-family:'Exo 2';src:url(/assets/fonts/exo2.woff2) format('woff2');font-weight:100 900}@font-face{font-family:Nunito;src:url(/assets/fonts/nunito.woff2) format('woff2');font-weight:200 1000}@font-face{font-family:'IBM Plex Mono';src:url(/assets/fonts/plex-mono-400.woff2) format('woff2');font-weight:400}.ds-ok{font-family:Nunito,system-ui,sans-serif;display:inline-flex;align-items:center;gap:8px;padding:3px 10px;border-radius:9999px;font-size:13px;font-weight:700;background:#E7F3EC;color:#145F3B}.ds-ok::before{content:'';width:7px;height:7px;border-radius:50%;background:#16794A}"
     },
     {
-      "name": "Inner Navigation",
-      "kind": "nav",
-      "description": "Sticky light nav of inner pages, active item in Setbox red.",
-      "html": "<nav class=\"ds-nav\"><strong class=\"ds-logo\">Integra <span>Moda</span></strong><a href=\"#\">Como funciona</a><a href=\"#\" class=\"ds-active\">Integrações</a><a href=\"#\">Preços</a><a href=\"#\" class=\"ds-muted\">Entrar</a><a href=\"#\" class=\"ds-nav-cta\">Falar com a equipe</a></nav>",
-      "css": ".ds-nav{font-family: Manrope, system-ui, -apple-system, sans-serif;display:flex;align-items:center;gap:24px;height:56px;padding:0 24px;background:#FAFAFA;border-bottom:1px solid #E5E5E5;font-size:14px}.ds-nav a{color:#111;text-decoration:none}.ds-nav a:hover{opacity:.5}.ds-logo{margin-right:auto;font-weight:700}.ds-logo span{color:#FB0D1C}.ds-active{color:#AF0914!important}.ds-muted{color:#666!important}.ds-nav-cta{background:#AF0914;color:#fff!important;padding:8px 16px;border-radius:6px}.ds-nav-cta:hover{opacity:1!important;background:#8C0710}"
+      "name": "Catalog Row",
+      "kind": "custom",
+      "description": "Code / item / description row of the integration catalog.",
+      "html": "<table class=\"ds-cat\"><tr><td class=\"c\">E01</td><td class=\"i\">Materiais</td><td class=\"d\">Tecidos e matérias-primas cadastrados no ERP aparecem no PLM.</td></tr></table>",
+      "css": "@font-face{font-family:'Exo 2';src:url(/assets/fonts/exo2.woff2) format('woff2');font-weight:100 900}@font-face{font-family:Nunito;src:url(/assets/fonts/nunito.woff2) format('woff2');font-weight:200 1000}@font-face{font-family:'IBM Plex Mono';src:url(/assets/fonts/plex-mono-400.woff2) format('woff2');font-weight:400}.ds-cat{font-family:Nunito,system-ui,sans-serif;border-collapse:collapse;border:1px solid #E2E6E0;border-radius:8px;font-size:15px;color:#1F2430}.ds-cat td{padding:14px 20px;vertical-align:top}.ds-cat .c{font-family:'IBM Plex Mono',monospace;font-size:13px;color:#2A6E0B}.ds-cat .i{font-weight:700}.ds-cat .d{color:#5B6472;max-width:48ch}"
+    },
+    {
+      "name": "Carimbo",
+      "kind": "custom",
+      "description": "Four-cell document stamp in the footer.",
+      "html": "<dl class=\"ds-car\"><div><dt>Projeto</dt><dd>Integra Moda</dd></div><div><dt>Documento</dt><dd>Ficha B · Perguntas frequentes</dd></div><div><dt>Integra</dt><dd>Coleção Moda · ERP</dd></div><div><dt>Responsável</dt><dd>Setbox · Maringá / PR</dd></div></dl>",
+      "css": "@font-face{font-family:'Exo 2';src:url(/assets/fonts/exo2.woff2) format('woff2');font-weight:100 900}@font-face{font-family:Nunito;src:url(/assets/fonts/nunito.woff2) format('woff2');font-weight:200 1000}@font-face{font-family:'IBM Plex Mono';src:url(/assets/fonts/plex-mono-400.woff2) format('woff2');font-weight:400}.ds-car{font-family:Nunito,system-ui,sans-serif;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#2A313B;border:1px solid #2A313B;border-radius:8px;overflow:hidden;font-size:14px}.ds-car>div{background:#0E1116;padding:12px 16px}.ds-car dt{font-size:12px;font-weight:600;color:#9BA3AE}.ds-car dd{margin:0;color:#E8EBE6;font-weight:700}"
     }
   ],
   "narrative": {
     "northStar": "A Ficha Técnica",
-    "overview": "The site reads like a well-made production document: everything measured, aligned and labeled, with nothing added for decoration. A technical sheet earns trust by being exact, and so does this page. Hierarchy comes from type weight, size and generous space; surfaces are flat, separated by hairlines; the Setbox red marks only what the reader should act on or notice.",
+    "overview": "The site is drawn like a production document from a fashion studio, built on the Planta stylebook. Dark covers on a fine 32px grid open every page like the cover of a technical drawing; inside, light paper carries the content, and the technical-sheet vocabulary does the ornament: mono labels that number each section, dimension lines with arrowheads, item codes beside every catalog row, a stamp (\"carimbo\") that signs the footer. Nothing is decoration for its own sake: each mark says where you are or what an item is.\n\nThe home hero shows the product instead of a screenshot: an interactive technical sheet (REF. 1007, vestido midi, with its BOM and the steps Aprovada, Convertida, No ERP, Código de volta) that flips between \"Para o ERP\" and \"Do ERP\". Its values are illustrative and say so.\n\nSince 2026-12-04 this system replaced the previous Setbox-red look (Manrope, red accent, grafite hero with a 3D screenshot). Integra Moda stays an endorsed Setbox product: \"Um produto Setbox\" keeps the red Setbox lockup.",
     "keyCharacteristics": [
-      "Flat surfaces, hairline borders, no shadows anywhere.",
-      "One accent: Setbox red, used on calls to action, list markers, section labels and links.",
-      "Manrope throughout, extra bold and tightly tracked for headlines, regular for reading.",
-      "Real product evidence (screenshots of the app) instead of illustration.",
-      "Wide container, narrow measure: content sits in a 1024px column, running text stays near 62 characters per line."
+      "Dark grid covers, light paper content, one dark block per page at most besides the cover and footer.",
+      "Green as signal, never as decoration: the dashed strip, progress bars, the recommended plan's top border, the current nav item.",
+      "Exo 2 for headings, Nunito for reading, IBM Plex Mono for every code, number and label.",
+      "Technical-sheet marks: section labels, dimension lines, item codes, the footer stamp.",
+      "Flat: hairlines and tonal surfaces, no shadows."
     ],
     "rules": [
       {
-        "name": "The One Voice Rule",
-        "body": "Setbox red is the only accent. Never introduce a second hue for emphasis; status colors appear only inside badges.",
+        "name": "The One Green Rule",
+        "body": "One strong green per screen. If two green elements compete, one of them becomes Ink.",
         "section": "colors"
       },
       {
-        "name": "The Muted Floor Rule",
-        "body": "On paper or white, no text lighter than Ink Muted (#666666). #888888 fails AA there and is allowed only on the graphite footer.",
+        "name": "The Night Floor Rule",
+        "body": "Text on Night never goes below Night Ink Secondary; text on white never below Ink Secondary.",
         "section": "colors"
       },
       {
-        "name": "The Measure Rule",
-        "body": "Running text never spans the full container: keep it near 62ch even when the column is wider.",
+        "name": "The Mono Means Data Rule",
+        "body": "Plex Mono is for codes, numbers, measures and the ficha labels. Never for prose or buttons.",
         "section": "typography"
       },
       {
         "name": "The No-Shadow Rule",
-        "body": "No box-shadow anywhere. Hover on cards changes the border to Signal Red; it never lifts the card.",
+        "body": "No `box-shadow`. Emphasis is a border, a tint or a green rule, never a lift.",
         "section": "elevation"
       }
     ],
     "dos": [
-      "Do keep Setbox red as the single accent, on actions, markers, labels and links.",
-      "Do separate surfaces with 1px hairlines and tonal bands instead of shadows.",
-      "Do use 6px radius on controls and 12px on containers, nothing in between.",
-      "Do cap running text near 62ch and keep secondary text at #666666 or darker on light backgrounds.",
-      "Do show the real product (app screenshots) rather than illustrations or stock imagery.",
-      "Do give every image explicit width and height, and lazy-load anything below the fold."
+      "Do open every page with the dark grid cover and close it with the carimbo.",
+      "Do number sections with ficha labels and give catalog items their codes.",
+      "Do keep one strong green per screen and use it to point, not to decorate.",
+      "Do write codes, numbers and prices in Plex Mono with tabular figures.",
+      "Do keep AA contrast in every header state and 44px touch targets on mobile."
     ],
     "donts": [
-      "Don't add shadows, glows or lifted hover states.",
-      "Don't use Signal Red for small text or as a button fill.",
-      "Don't use Unicode glyphs (→, ✓) as list markers or icons.",
-      "Don't use #888888 or lighter for text on paper or white.",
-      "Don't introduce a second typeface or a second accent color."
+      "Don't add shadows or lifted hover states.",
+      "Don't put an uppercase kicker above a heading; the ficha label is the only line above it.",
+      "Don't use Signal Green or Outline for text on white.",
+      "Don't reintroduce the red accent or Manrope; red belongs only to the Setbox lockup and the icons.",
+      "Don't use Unicode glyphs (→, ✓) as icons; draw them as inline SVG."
     ]
   }
 }

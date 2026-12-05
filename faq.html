@@ -31,868 +31,401 @@
   <link rel="manifest" href="/site.webmanifest">
   <meta name="msapplication-TileColor" content="#FB0D1C">
   <meta name="msapplication-config" content="/browserconfig.xml">
-  <meta name="theme-color" content="#FB0D1C">
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Manrope', 'system-ui', '-apple-system', 'sans-serif'],
-          }
-        }
-      }
-    }
-  </script>
+  <meta name="theme-color" content="#12161C">
+  <link rel="preload" href="assets/fonts/exo2.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
   <style>
-    p { text-wrap: pretty; }
-    h1, h2, h3 { text-wrap: balance; }
-    [aria-current="true"] { color: #AF0914 !important; }
-    ::selection { background-color: #FEE7E8; color: #111111; }
-    a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid #AF0914; outline-offset: 3px; border-radius: 4px; }
-    body { background-color: #FAFAFA; color: #111111; }
-    details > summary { list-style: none; cursor: pointer; }
-    details > summary::-webkit-details-marker { display: none; }
-    details[open] .faq-icon { transform: rotate(45deg); }
-    details p, details li { max-width: 62ch; }
-    .faq-icon { transition: transform 0.2s; }
+@font-face{font-family:'Exo 2';src:url(assets/fonts/exo2.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:Nunito;src:url(assets/fonts/nunito.woff2) format('woff2');font-weight:200 1000;font-display:swap}
+@font-face{font-family:'IBM Plex Mono';src:url(assets/fonts/plex-mono-400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'IBM Plex Mono';src:url(assets/fonts/plex-mono-600.woff2) format('woff2');font-weight:600;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none !important}}
+body{margin:0;background:#FFF;color:#1F2430;font-family:Nunito,system-ui,-apple-system,sans-serif;font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+p,li,figcaption,dd{text-wrap:pretty}
+h1,h2,h3{text-wrap:balance}
+::selection{background:#E7F3EC;color:#1F2430}
+[id]{scroll-margin-top:88px}
+.t{font-family:'Exo 2',sans-serif;font-weight:600;letter-spacing:-0.02em;margin:0}
+.m{font-family:'IBM Plex Mono',ui-monospace,monospace;font-variant-numeric:tabular-nums}
+.w{max-width:1200px;margin:0 auto;padding:0 24px}
+.grade-noite{background-color:#12161C;background-image:linear-gradient(#1E252E 1px,transparent 1px),linear-gradient(90deg,#1E252E 1px,transparent 1px);background-size:32px 32px;color:#E8EBE6}
+.grade-clara{background-color:#FFF;background-image:linear-gradient(#EEF1EC 1px,transparent 1px),linear-gradient(90deg,#EEF1EC 1px,transparent 1px);background-size:16px 16px}
+.faixa{display:block;width:168px;max-width:100%;height:4px;border-radius:1px;background:repeating-linear-gradient(90deg,#3FA110 0 28px,transparent 28px 56px)}
+.fl2{font-family:'IBM Plex Mono',monospace;font-size:13px;color:#5B6472;display:flex;gap:10px;align-items:center;margin:0 0 14px}
+.fl2::after{content:"";flex:0 0 40px;height:1px;background:#87908A}
+.fl2n{color:#9BA3AE}.fl2n::after{background:#69737F}
+a{color:#2A6E0B;text-underline-offset:2px}
+a:hover{color:#1F2430}
+.grade-noite p a,.escuro p a{color:#6ECB3B}
+.grade-noite p a:hover,.escuro p a:hover{color:#FFF}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #3FA110;outline-offset:2px;border-radius:4px}
+.b1,.b2{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:6px;font-weight:700;font-size:16px;line-height:1.25;text-decoration:none;text-align:center;transition:background-color .15s,border-color .15s,color .15s}
+.b1{background:#2A6E0B;color:#FFF}
+.b1:hover{background:#1F2430;color:#FFF}
+.bn{background:#2E7A0C}
+.bn:hover{background:#1F2430;color:#FFF}
+.b2{border:1px solid #87908A;color:#1F2430;background:#FFF}
+.b2:hover{border-color:#1F2430;color:#1F2430}
+.b2n{border-color:#69737F;color:#E8EBE6;background:transparent}
+.b2n:hover{border-color:#E8EBE6;color:#FFF}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+/* nav (igual a index.html) */
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+#site-nav{--nav-p:1;--nav-t:1;--nav-fg:#1F2430;position:fixed;top:0;left:0;right:0;z-index:50;isolation:isolate;color:var(--nav-fg);border-bottom:1px solid rgba(226,230,224,var(--nav-p));-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+#site-nav .nav-camada-vidro,#site-nav .nav-camada-solida{position:absolute;inset:0;z-index:-1;pointer-events:none}
+#site-nav .nav-camada-vidro{background-color:rgba(18,22,28,0.35);opacity:calc(1 - var(--nav-p))}
+#site-nav .nav-camada-solida{background-color:rgba(255,255,255,0.92);opacity:var(--nav-p)}
+#site-nav,#site-nav .burger{transition:color .18s ease-out}
+#site-nav .logo-claro,#site-nav .logo-escuro,#site-nav .nav-camada-vidro,#site-nav .nav-camada-solida{transition:opacity .18s ease-out}
+#site-nav .logo-claro{opacity:calc(1 - var(--nav-t))}
+#site-nav .logo-escuro{position:absolute;left:0;top:50%;transform:translateY(-50%);opacity:var(--nav-t)}
+#nav-menu[hidden]{display:none}
+.hdr{display:flex;align-items:center;gap:8px 28px;min-height:72px}
+.hdr-logo{position:relative;display:inline-flex;align-items:center;min-height:44px}
+.hdr-logo img{width:140px;height:auto;display:block}
+.nl{margin-left:auto;display:flex;align-items:center;gap:0 24px;font-weight:600;font-size:15px}
+#site-nav .nl a{color:inherit;text-decoration:none;text-underline-offset:4px;display:inline-flex;align-items:center;min-height:44px}
+#site-nav .nl a:hover{color:inherit;text-decoration:underline}
+#site-nav .nl a[aria-current="page"]{box-shadow:inset 0 -2px 0 #3FA110}
+.hdr-cta.b1{min-height:40px;padding:0 16px;font-size:15px;white-space:nowrap}
+.burger{display:none;width:44px;height:44px;margin-left:auto;margin-right:-10px;padding:0;border:0;border-radius:6px;background:transparent;color:inherit;cursor:pointer;place-items:center}
+.burger svg{display:block}
+.burger .x{display:none}
+.burger[aria-expanded="true"] .x{display:block}
+.burger[aria-expanded="true"] .l{display:none}
+#nav-menu{background:#FFFFFF;border-top:1px solid #E2E6E0}
+#nav-menu .wrap{display:flex;flex-direction:column;padding-top:4px;padding-bottom:16px}
+#nav-menu a:not(.b1){display:flex;align-items:center;min-height:48px;border-bottom:1px solid #E2E6E0;color:#1F2430;font-weight:600;text-decoration:none}
+#nav-menu a:not(.b1):hover{text-decoration:underline}
+#nav-menu a[aria-current="page"]{color:#2A6E0B;box-shadow:inset 3px 0 0 #3FA110;padding-left:12px}
+#nav-menu .b1{margin-top:16px}
+@media (min-width: 768px){#nav-menu{display:none}}
+@media (max-width: 767px){.nl,.hdr-cta{display:none !important}.burger{display:inline-grid}}
+/* capa */
+.capa{padding-top:73px}
+.capa-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:48px 72px;align-items:center;padding-top:72px;padding-bottom:88px}
+.capa-txt{display:flex;flex-direction:column;gap:22px;min-width:0}
+.capa h1{font-size:clamp(36px,4.6vw,58px);line-height:1.05;letter-spacing:-0.025em;max-width:14em}
+.capa .intro{margin:0;font-size:18px;line-height:1.65;color:#B7BEC7;max-width:62ch}
+.indice{background:#171C24;border:1px solid #2A313B;border-radius:8px;overflow:hidden;min-width:0}
+.indice-h{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:14px 20px;border-bottom:1px solid #2A313B;font-size:13px;font-weight:600;color:#9BA3AE}
+.indice-h .m{font-weight:400}
+.grade-noite .indice a{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:12px;align-items:center;min-height:52px;padding:4px 20px;border-bottom:1px dashed #2A313B;color:#E8EBE6;text-decoration:none;font-size:15px}
+.grade-noite .indice a:last-child{border-bottom:0}
+.grade-noite .indice a:hover{background:#12161C;color:#FFF}
+.indice .c{font-size:13px;color:#6ECB3B}
+.indice .n{font-size:13px;color:#9BA3AE}
+@media (max-width: 479px){.capa-g{padding-top:48px;padding-bottom:64px}.grade-noite .indice a{grid-template-columns:44px minmax(0,1fr);padding:8px 16px}.indice .n{grid-column:2}.indice-h{padding:14px 16px;flex-wrap:wrap}}
+/* blocos comuns */
+.sec{padding:104px 0}
+.sec-cinza{background:#F5F7F4}
+.pilha{display:flex;flex-direction:column;gap:40px}
+.cab{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px 72px;align-items:end}
+.h2{font-size:clamp(30px,3.4vw,44px);line-height:1.1;max-width:18em}
+.lead{margin:0;font-size:18px;line-height:1.65;color:#5B6472;max-width:62ch}
+.escuro .lead{color:#B7BEC7}
+.card{background:#FFF;border:1px solid #E2E6E0;border-radius:8px;padding:26px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.card h3{margin:0}
+.card p{margin:0;font-size:15px;line-height:1.65;color:#5B6472}
+.cod{font-size:13px;font-weight:600;color:#2A6E0B}
+.grade3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.final{background:#12161C;color:#E8EBE6}
+.final-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:32px 72px;align-items:center}
+.final-card{display:flex;flex-direction:column;gap:12px;background:#171C24;border:1px solid #2A313B;border-radius:8px;padding:28px}
+.contatos{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:#2A313B;border:1px solid #2A313B;border-radius:6px;overflow:hidden;margin:6px 0 0}
+.contatos div{background:#12161C;padding:12px 14px}
+.contatos dt{font-size:13px;font-weight:600;color:#9BA3AE}
+.contatos dd{margin:0}
+.final .contatos a{color:#E8EBE6;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.final .contatos a:hover{color:#FFF;text-decoration:underline}
+@media (max-width: 767px){.sec{padding:72px 0}}
+@media (max-width: 479px){.final-card{padding:20px}.card{padding:20px}}
+/* rodapé (igual a index.html) */
+.rodape{background:#0E1116;color:#9BA3AE;padding:56px 0 32px;font-size:15px}
+.rodape .pilha{gap:40px}
+.rod-top{display:flex;flex-wrap:wrap;gap:32px 64px}
+.rod-logo{align-self:flex-start;display:inline-flex;align-items:center;min-height:44px}
+.rod-logo img{width:150px;height:auto;display:block}
+.rod-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:24px;flex:1 1 520px}
+.rod-cols p{margin:0 0 4px;font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#E8EBE6}
+.rod-cols ul{list-style:none;margin:0;padding:0}
+.rod-cols a{color:#9BA3AE;text-decoration:none;display:flex;align-items:center;min-height:44px}
+.rod-cols a:hover{color:#FFFFFF;text-decoration:underline}
+.carimbo{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1px;background:#2A313B;border:1px solid #2A313B;border-radius:8px;overflow:hidden;font-size:14px}
+.carimbo > div{background:#0E1116;padding:12px 16px}
+.carimbo dt{font-size:12px;font-weight:600}
+.carimbo dd{margin:0;color:#E8EBE6;font-weight:700}
+.rod-base{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 32px;padding-top:24px;border-top:1px solid #2A313B;font-size:13px}
+.produto{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;min-height:44px;font-size:13px;text-decoration:none}
+.produto img{height:20px;width:auto;display:block}
+.rodape .produto{color:#9BA3AE}
+.rodape .produto:hover{color:#FFFFFF}
+.rod-legal{margin:0;line-height:1.7}
+@media (min-width: 768px){.rod-legal{text-align:right}}
+
+.qa{border-bottom:1px solid #E2E6E0}
+.qa summary{display:flex;align-items:flex-start;gap:14px;min-height:44px;padding:18px 0;font-weight:700;font-size:17px;line-height:1.45;cursor:pointer;list-style:none}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary:hover .q{color:#2A6E0B}
+.qa summary .m{font-size:13px;font-weight:600;color:#2A6E0B;padding-top:3px;flex:none;width:28px}
+.qa summary .q{flex:1;min-width:0}
+.chev{flex:none;margin-top:3px;transition:transform .2s}
+.qa[open] .chev{transform:rotate(180deg)}
+.ans{padding:0 0 22px 42px;color:#5B6472;font-size:16px;line-height:1.7}
+.ans > *{max-width:62ch}
+.ans p{margin:0 0 10px}
+.ans strong{color:#1F2430;font-weight:700}
+.ans ul{margin:0 0 12px;padding:0;list-style:none}
+.ans li{position:relative;padding:4px 0 4px 18px}
+.ans li::before{content:"";position:absolute;left:2px;top:17px;width:7px;height:1px;background:#2A6E0B}
+.tbl{overflow-x:auto;margin:4px 0 14px;border:1px solid #E2E6E0;border-radius:8px;max-width:none !important}
+.tbl table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.55}
+.tbl th,.tbl td{text-align:left;vertical-align:top;padding:10px 14px;border-bottom:1px solid #E2E6E0}
+.tbl thead th{font-size:12px;font-weight:600;color:#5B6472;background:#F5F7F4;border-bottom:1px solid #1F2430}
+.tbl tbody tr:last-child td{border-bottom:0}
+.tbl td:first-child{color:#1F2430;font-weight:700}
+.grp{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:24px 72px;align-items:start}
+.side{position:sticky;top:96px}
+.side h2{font-size:clamp(28px,3vw,38px);line-height:1.12}
+.side p.nome{margin:12px 0 0;font-size:15px;color:#5B6472}
+.perguntas{border-top:1px solid #1F2430;min-width:0}
+@media (max-width: 900px){.grp{grid-template-columns:minmax(0,1fr)}.side{position:static}.ans{padding-left:0}}
+@media (max-width: 767px){.faq-sec{padding:64px 0 !important}}
+
   </style>
 </head>
-<body class="font-sans antialiased">
-
-  <!-- Nav -->
-  <nav class="sticky top-0 z-50 bg-[#FAFAFA] border-b border-[#E5E5E5]">
-    <div class="max-w-5xl mx-auto px-4 md:px-8 h-14 flex items-center justify-between">
-      <a href="index.html" class="flex items-center gap-2.5">
-        <img src="assets/logo-horizontal.svg" alt="Integra Moda" width="2088" height="614" class="h-11 w-auto">
+<body>
+  <nav id="site-nav" aria-label="Principal" data-nav-sobre-hero style="--nav-p: 0; --nav-t: 0; --nav-fg: rgb(232, 235, 230)">
+    <div class="nav-camada-vidro" aria-hidden="true"></div>
+    <div class="nav-camada-solida" aria-hidden="true"></div>
+    <div class="wrap hdr">
+      <a href="index.html" class="hdr-logo">
+        <img class="logo-claro" src="assets/logo-horizontal-branco.svg" alt="Integra Moda" width="2088" height="614">
+        <img class="logo-escuro" src="assets/logo-horizontal-grafite.svg" alt="" aria-hidden="true" width="2088" height="614">
       </a>
-      <div class="flex items-center gap-3 md:gap-4 lg:gap-7">
-        <a href="index.html#como-funciona" class="hidden md:block text-sm text-[#111111] hover:opacity-50 transition-opacity">Como funciona</a>
-        <a href="integracoes.html" class="hidden md:block text-sm text-[#111111] hover:opacity-50 transition-opacity">Integrações</a>
-        <a href="index.html#precos" class="hidden md:block text-sm text-[#111111] hover:opacity-50 transition-opacity">Preços</a>
-        <a href="faq.html" class="hidden md:block text-sm text-[#AF0914] font-medium transition-opacity">FAQ</a>
-        <a href="https://app.integramoda.com.br" class="hidden md:block text-sm text-[#666666] hover:text-[#111111] transition-colors font-medium whitespace-nowrap">Entrar</a>
-        <button id="nav-toggle" class="md:hidden w-11 h-11 -mr-2 flex items-center justify-center" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
-          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect y="3" width="20" height="2" rx="1" fill="#111111"/>
-            <rect y="9" width="20" height="2" rx="1" fill="#111111"/>
-            <rect y="15" width="20" height="2" rx="1" fill="#111111"/>
-          </svg>
-        </button>
-        <a href="index.html#contato" class="inline-flex items-center h-11 md:h-9 text-sm bg-[#AF0914] text-white px-4 rounded-[6px] hover:bg-[#8C0710] transition-colors font-medium whitespace-nowrap">Falar com a equipe</a>
+      <div class="nl">
+        <a href="index.html#como-funciona">Como funciona</a>
+        <a href="integracoes.html">Integrações</a>
+        <a href="index.html#precos">Preços</a>
+        <a href="faq.html" aria-current="page">FAQ</a>
+        <a href="https://app.integramoda.com.br">Entrar</a>
       </div>
+      <a class="b1 hdr-cta" href="index.html#contato">Falar com a equipe</a>
+      <button type="button" class="burger" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
+        <svg class="l" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg>
+        <svg class="x" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg>
+      </button>
     </div>
-    <!-- Mobile menu -->
-    <div id="nav-menu" class="hidden md:hidden border-t border-[#E5E5E5] bg-[#FAFAFA]">
-      <div class="max-w-5xl mx-auto px-4 py-3 flex flex-col">
-        <a href="index.html#como-funciona" class="text-sm text-[#111111] py-2.5 border-b border-[#F0F0F0] hover:opacity-50 transition-opacity">Como funciona</a>
-        <a href="integracoes.html" class="text-sm text-[#111111] py-2.5 border-b border-[#F0F0F0] hover:opacity-50 transition-opacity">Integrações</a>
-        <a href="index.html#precos" class="text-sm text-[#111111] py-2.5 border-b border-[#F0F0F0] hover:opacity-50 transition-opacity">Preços</a>
-        <a href="faq.html" class="text-sm text-[#AF0914] font-medium py-2.5 border-b border-[#F0F0F0]">FAQ</a>
-        <a href="https://app.integramoda.com.br" class="text-sm text-[#111111] py-2.5 hover:opacity-50 transition-opacity">Entrar na plataforma</a>
+    <div id="nav-menu" hidden>
+      <div class="wrap">
+        <a href="index.html#como-funciona">Como funciona</a>
+        <a href="integracoes.html">Integrações</a>
+        <a href="index.html#precos">Preços</a>
+        <a href="faq.html" aria-current="page">FAQ</a>
+        <a href="https://app.integramoda.com.br">Entrar na plataforma</a>
+        <a class="b1" href="index.html#contato">Falar com a equipe</a>
       </div>
     </div>
   </nav>
-
-  <main>
-
-    <!-- HERO -->
-    <section class="bg-[#F7F7F7] border-b border-[#E8E8E8]">
-      <div class="max-w-3xl mx-auto px-4 md:px-8 pt-12 md:pt-20 pb-10 md:pb-16 text-center">
-        <p class="text-[11px] text-[#AF0914] font-semibold tracking-wide uppercase mb-3">Perguntas frequentes</p>
-        <h1 class="text-[32px] sm:text-[40px] md:text-[48px] font-extrabold leading-[1.1] tracking-[-0.03em] text-[#111111] mb-6">
-          As perguntas que sempre<br class="hidden sm:block"> aparecem na primeira reunião.
-        </h1>
-        <p class="text-[15px] md:text-[16px] leading-[1.7] text-[#555555] max-w-xl mx-auto">
-          Escopo, compatibilidade de ERP, o que sua equipe precisa disponibilizar, o que acontece quando uma integração falha e como funciona a cobrança. Se sua dúvida não estiver aqui, fale com a equipe.
-        </p>
-      </div>
-    </section>
-
-    <!-- ÍNDICE -->
-    <section class="border-b border-[#E5E5E5] bg-[#FAFAFA]">
-      <div class="max-w-3xl mx-auto px-4 md:px-8 py-3">
-        <div class="flex flex-wrap gap-x-6 justify-center">
-          <a href="#escopo" class="inline-block py-3 whitespace-nowrap text-[13px] text-[#666666] hover:text-[#AF0914] transition-colors">Escopo das integrações</a>
-          <a href="#compatibilidade" class="inline-block py-3 whitespace-nowrap text-[13px] text-[#666666] hover:text-[#AF0914] transition-colors">Compatibilidade</a>
-          <a href="#implantacao" class="inline-block py-3 whitespace-nowrap text-[13px] text-[#666666] hover:text-[#AF0914] transition-colors">Implantação</a>
-          <a href="#operacao" class="inline-block py-3 whitespace-nowrap text-[13px] text-[#666666] hover:text-[#AF0914] transition-colors">Operação e falhas</a>
-          <a href="#comercial" class="inline-block py-3 whitespace-nowrap text-[13px] text-[#666666] hover:text-[#AF0914] transition-colors">Comercial</a>
-          <a href="integracoes.html" class="inline-block py-3 whitespace-nowrap text-[13px] text-[#AF0914] hover:opacity-70 transition-opacity font-medium">Possibilidades de integração <svg aria-hidden="true" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="inline-block align-[-2px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+<main id="conteudo">
+<section class="grade-noite capa" data-nav-hero aria-labelledby="titulo">
+ <div class="w capa-g">
+  <div class="capa-txt">
+    <span class="faixa" aria-hidden="true"></span>
+    <div><p class="fl2 fl2n" aria-hidden="true">Ficha B.00 · Perguntas frequentes</p><h1 class="t" id="titulo">As perguntas que sempre aparecem na primeira reunião.</h1></div>
+    <p class="intro">Escopo, compatibilidade de ERP, o que sua equipe precisa disponibilizar, o que acontece quando uma integração falha e como funciona a cobrança. Se sua dúvida não estiver aqui, <a href="index.html#contato">fale com a equipe</a>.</p>
+    
+  </div>
+  <nav class="indice" aria-label="Índice da página">
+    <div class="indice-h"><span>Índice da ficha · folha 01/01</span><span class="m">37 perguntas</span></div>
+    <a href="#escopo"><span class="m c">B.01</span><span>Escopo das integrações</span><span class="m n">8 perguntas</span></a><a href="#compatibilidade"><span class="m c">B.02</span><span>Compatibilidade</span><span class="m n">4 perguntas</span></a><a href="#implantacao"><span class="m c">B.03</span><span>Implantação</span><span class="m n">8 perguntas</span></a><a href="#operacao"><span class="m c">B.04</span><span>Operação e falhas</span><span class="m n">6 perguntas</span></a><a href="#comercial"><span class="m c">B.05</span><span>Comercial</span><span class="m n">11 perguntas</span></a>
+  </nav>
+ </div>
+</section>
+<section id="escopo" class="faq-sec" style="padding: 88px 0" aria-labelledby="escopo-t"><div class="w grp">
+<div class="side"><p class="fl2" aria-hidden="true">Ficha B.01 · 8 perguntas</p><h2 class="t" id="escopo-t">O que dá para integrar.</h2><p class="nome">Escopo das integrações</p></div>
+<div class="perguntas">
+<details class="qa" open><summary><span class="m">01</span><span class="q">O que é possível integrar entre o PLM e o ERP?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Cadastros e dados de desenvolvimento, nas duas direções. O que segue é o catálogo de possibilidades, não uma lista pronta: o que se aplica ao seu caso é definido no levantamento.</p> <p><strong>Do ERP para o PLM:</strong> insumos (materiais e aviamentos), preços de insumo, fornecedores, imagens de insumo, estoque, coleções, cores, estampas, grades de tamanho, listas e opções de campos, preços de produto, reservas de insumo e consumo por produto.</p> <p><strong>Do PLM para o ERP:</strong> produto, tabela de medidas, ficha técnica e estrutura, geração de código e SKU, cores da coleção, imagens do produto, custo e pré-custo, preço, ciclo de vida do produto, pré-cadastro de insumo, insumos do produto, documentos e histórico de aprovações.</p> <p>O conjunto exato depende do que o seu ERP disponibiliza. Itens fora dessa lista são avaliados caso a caso.</p> <p>A lista completa, com o que cada uma faz na prática, está em <a href="integracoes.html">Possibilidades de integração</a>.</p></div></details>
+<details class="qa"><summary><span class="m">02</span><span class="q">A integração é de mão dupla? Os dois sistemas não vão brigar pelo mesmo dado?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Sim, é bilateral. Alguns dados aparecem nas duas listas: preço, cor e consumo, por exemplo, podem tanto vir do ERP quanto sair do PLM.</p> <p>Isso não significa que vão nos dois sentidos ao mesmo tempo. No levantamento definimos, dado a dado, qual sistema é a fonte oficial e qual apenas recebe. Assim nenhuma informação é sobrescrita por engano.</p></div></details>
+<details class="qa"><summary><span class="m">03</span><span class="q">O que está incluído no meu contrato?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Vale separar duas coisas que costumam ser confundidas.</p> <p><strong>O que a plataforma suporta</strong> é tudo o que está no catálogo de <a href="integracoes.html">possibilidades de integração</a>: fluxos nas duas direções, automações internas e integrações com sistemas de terceiros.</p> <p><strong>O que o seu contrato cobre</strong> é o conjunto de fluxos definido no levantamento do seu projeto. Pode ser só uma direção, pode ser um punhado de fluxos, e isso é normal: quase nenhuma empresa contrata o catálogo inteiro.</p> <p>Quem define a fronteira é o documento de mapeamento aprovado ao final da primeira etapa. Ele diz exatamente o que será integrado, em qual direção e com quais regras. Fluxos que não estiverem nele são cotados separadamente, e é justamente isso que evita discussão de escopo no meio do projeto.</p></div></details>
+<details class="qa"><summary><span class="m">04</span><span class="q">A troca acontece por arquivo, planilha ou PDF?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Não. As integrações trocam dados estruturados com o ERP, campo a campo, via API. Nenhuma integração envia ou recebe PDF, CSV ou XLSX, em nenhuma das duas direções.</p> <p>A única exceção são imagens: a imagem cadastrada no ERP é anexada ao insumo no PLM, e a imagem aprovada do produto pode ser enviada ao ERP. Documentos em PDF gerados a partir da ficha técnica são produzidos pelo próprio PLM Coleção Moda.</p></div></details>
+<details class="qa"><summary><span class="m">05</span><span class="q">Dá para automatizar rotinas dentro do PLM, sem envolver o ERP?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Sim. O mesmo mecanismo que conversa com o ERP também automatiza rotinas internas do PLM:</p> <ul> <li>Iniciar fluxos de trabalho automaticamente quando as condições definidas pela sua empresa são atendidas</li> <li>Disparar um novo fluxo quando o produto entra em uma etapa específica</li> <li>Executar calculadoras de custo, preço, quantidade e consumo conforme a regra da empresa</li> <li>Preencher e validar campos do produto, como geração de código interno</li> <li>Dividir um fluxo conforme a característica do produto, direcionando cada caminho para a área correta</li> </ul></div></details>
+<details class="qa"><summary><span class="m">06</span><span class="q">A plataforma conversa apenas com o ERP?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Não. O ERP é o destino mais comum, mas não é o único.</p> <p><strong>API do próprio fornecedor de material.</strong> Com a referência do fornecedor preenchida no material, a plataforma consulta o sistema dele, converte os valores retornados para o padrão da sua empresa e grava nos campos técnicos do insumo. O resultado fica registrado junto ao item, e o campo de fornecedor é travado para não ser alterado depois, preservando a origem do dado. Esse fluxo não passa pelo ERP.</p> <p><strong>Outros sistemas indicados pela sua empresa.</strong> Eventos do PLM, como criação e alteração de produto, podem ser enviados em tempo real para um sistema externo, além do ERP. Quais eventos são enviados fica definido na configuração.</p> <p>Os três fluxos que não passam pelo ERP estão detalhados no bloco <a href="integracoes.html#terceiros">Além do ERP</a>.</p></div></details>
+<details class="qa"><summary><span class="m">07</span><span class="q">Quando cada integração acontece?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Depende do tipo de dado. Cada integração é configurada para um momento, definido junto com a sua equipe no <a href="integracoes.html#momentos">catálogo de possibilidades</a>:</p> <div class="tbl"> <table> <thead> <tr> <th>Momento</th> <th>Uso típico</th> </tr> </thead> <tbody> <tr> <td>Em intervalos programados</td> <td>Sincronização periódica de cadastros do ERP: insumos, preços, fornecedores, grades e estoque</td> </tr> <tr> <td>Ao avançar uma etapa</td> <td>Envio do produto e dos dados relacionados ao ERP no momento certo do desenvolvimento</td> </tr> <tr> <td>A cada alteração</td> <td>Reação imediata à criação ou alteração de produto, cor, variante ou insumo</td> </tr> <tr> <td>Sob demanda</td> <td>Reprocessamento e sincronização manual, quando a equipe precisa forçar uma atualização</td> </tr> <tr> <td>A partir de uma solicitação</td> <td>Integrações disparadas quando uma solicitação é enviada a um fornecedor ou parceiro</td> </tr> </tbody> </table> </div></div></details>
+<details class="qa"><summary><span class="m">08</span><span class="q">Só o que mudou é sincronizado, ou tudo de novo toda vez?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Nas integrações de cadastro, é possível trazer apenas o que mudou no ERP desde a última sincronização. Isso permite atualizações frequentes sem sobrecarregar o sistema de gestão.</p> <p>Também é possível consultar o ERP pontualmente: a partir do código do produto, a Integra Moda lê uma referência já cadastrada no ERP e preenche os campos correspondentes na ficha do PLM, conforme o mapeamento definido na configuração, sem que ninguém precise abrir o outro sistema.</p></div></details>
+</div>
+</div></section>
+<section id="compatibilidade" class="faq-sec sec-cinza" style="padding: 88px 0" aria-labelledby="compatibilidade-t"><div class="w grp">
+<div class="side"><p class="fl2" aria-hidden="true">Ficha B.02 · 4 perguntas</p><h2 class="t" id="compatibilidade-t">Funciona com o meu ERP?</h2><p class="nome">Compatibilidade</p></div>
+<div class="perguntas">
+<details class="qa"><summary><span class="m">09</span><span class="q">Quais ERPs já têm conector pronto?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>TOTVS Moda, Sisplan, Linx, Senior Sistemas, Adsomos, Consistem, Excia, Systextil, Virtual Age, Vexta, Organiza Têxtil e Produtec.</p> <p>Todos os conectores são desenvolvidos e mantidos pela equipe da Integra Moda. A lista completa e atualizada está em <a href="index.html#erps">ERPs suportados</a>.</p></div></details>
+<details class="qa"><summary><span class="m">10</span><span class="q">E se o meu ERP não estiver na lista?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Novos ERPs são avaliados sob consulta. O requisito é que exista alguma forma de troca de dados disponível, e a lista é mais ampla do que se imagina:</p> <ul> <li>API REST</li> <li>Web service SOAP ou XML, comum em ERPs têxteis mais antigos</li> <li>Acesso direto à base de dados, liberado pelo fornecedor do ERP</li> <li>Em último caso, quando o ERP não expõe nada programático, troca por arquivo estruturado em pasta ou FTP</li> </ul> <p>Ou seja: seu ERP não precisa ter uma API moderna. Na avaliação verificamos quais informações ele disponibiliza e em qual formato, antes de qualquer compromisso de escopo.</p></div></details>
+<details class="qa"><summary><span class="m">11</span><span class="q">Meu ERP tem muita customização. Isso é problema?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Customização é a regra, não a exceção, nas empresas de moda. Por isso o mapeamento de campos é configurável: cada campo do PLM é ligado ao campo correspondente do seu ERP, com formatos, obrigatoriedades e validações aplicados automaticamente.</p> <p>O que muda de cliente para cliente não é o conector, é o mapeamento. Ele é levantado e validado com a sua equipe na etapa de levantamento e mapeamento.</p></div></details>
+<details class="qa"><summary><span class="m">12</span><span class="q">Tenho várias marcas, ou mais de uma empresa. Preciso de um contrato para cada uma?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Depende de qual das duas coisas. A distinção é importante:</p> <p><strong>Marcas: sem limite.</strong> Quantas marcas a sua empresa tiver, todas entram no mesmo contrato, sem custo adicional por marca. Todas as marcas e integrações são gerenciadas em um único painel, com o histórico separado por fluxo.</p> <p><strong>Empresas: um contrato por CNPJ.</strong> Cada empresa tem contrato próprio, com plano e mensalidade próprios. O motivo é prático: a implantação é feita para o ERP, os acessos e as regras daquela empresa, e o mapeamento de campos vale para aquele cenário, não para o do grupo inteiro.</p> <p>Na prática: um grupo com cinco marcas dentro de um CNPJ tem um contrato. O mesmo grupo com três CNPJs tem três.</p></div></details>
+</div>
+</div></section>
+<section id="implantacao" class="faq-sec" style="padding: 88px 0" aria-labelledby="implantacao-t"><div class="w grp">
+<div class="side"><p class="fl2" aria-hidden="true">Ficha B.03 · 8 perguntas</p><h2 class="t" id="implantacao-t">O que a minha equipe precisa fazer.</h2><p class="nome">Implantação</p></div>
+<div class="perguntas">
+<details class="qa"><summary><span class="m">13</span><span class="q">O que preciso disponibilizar para a integração acontecer?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>A integração liga dois sistemas, e as duas pontas precisam exatamente da mesma coisa. Não basta liberar o ERP: sem acesso equivalente na Coleção Moda, a integração não sai do lugar.</p> <p>Em cada um dos dois lados, ERP e Coleção Moda</p> <ul> <li>Credenciais de acesso ativas e validadas. Na Coleção Moda, o token de integração liberado para a sua empresa. No ERP, endpoint e credenciais liberados pela sua equipe ou pelo fornecedor do sistema</li> <li>Acesso às rotas necessárias, de leitura e de escrita, conforme os fluxos escolhidos. Acesso só de leitura não sustenta integração nas duas direções</li> <li>Ambiente de homologação do ERP, se houver. Na ausência, os testes são feitos em produção, com registros fictícios criados pela sua equipe</li> <li>Um contato técnico de referência, seu ou do fornecedor, para resolver dúvida de acesso e de comportamento da API</li> <li>Documentação técnica dos serviços disponíveis</li> </ul> <p>Da sua equipe</p> <ul> <li>Um contato de TI para intermediar liberações de acesso e rede nos dois lados</li> <li>Um responsável de negócio para validar o mapeamento de campos, ou seja, qual campo do PLM corresponde a qual campo do ERP</li> <li>Os cadastros de referência usados pelas fichas técnicas, como insumos, cores e grades, existindo no sistema de destino antes da homologação, seja por integração contratada ou por cadastro manual</li> </ul> <p>Sobre os cadastros de referência: uma integração de saída só grava o que o sistema de destino já reconhece. Uma estrutura de produto que aponta para um insumo inexistente no ERP não é aceita. Esses cadastros podem chegar lá por integração ou por digitação, e a escolha é sua: depende de quantos insumos novos entram a cada coleção. O que não dá é entrar em homologação antes de eles existirem.</p> <p>Também pedimos os limites de requisição das APIs do seu ERP e da Coleção Moda, informados pelos respectivos fornecedores, para dimensionar a frequência das sincronizações.</p> <p>O token da Coleção Moda é solicitado pela sua empresa diretamente à Coleção Moda. A Integra Moda não emite nem libera esse acesso.</p> <p>O responsável de negócio é o ponto mais importante. É quem conhece a regra da casa e evita que a integração leve o dado certo para o campo errado. Na prática, os dois itens que mais atrasam projeto são o ambiente de homologação e a liberação das credenciais, por isso o prazo de execução só começa a contar depois que os acessos estão validados.</p></div></details>
+<details class="qa"><summary><span class="m">14</span><span class="q">Vocês migram os dados que já existem?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>A implantação cobre a carga inicial dos cadastros ativos das integrações contratadas e tudo o que passar a ocorrer a partir da entrada em produção.</p> <p><strong>Carga em massa de histórico não faz parte do escopo:</strong> registros inativos ou descontinuados, produtos de coleções anteriores, estruturas antigas e histórico de custo ou preço.</p> <p>Se a sua empresa precisar levar esse histórico de um sistema para o outro, avaliamos separadamente. É um trabalho com escopo, prazo e riscos próprios, contratado como Sob Medida, junto com qualquer plano e com orçamento próprio.</p> <p>Na prática, a maior parte das empresas não precisa: o que interessa integrar é a coleção que está em desenvolvimento agora, e o histórico segue consultável onde sempre esteve.</p></div></details>
+<details class="qa"><summary><span class="m">15</span><span class="q">Como é o processo de implantação?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Em três etapas, todas incluídas no plano, sem custo de implantação:</p> <div class="tbl"> <table> <thead> <tr> <th>Etapa</th> <th>O que acontece</th> </tr> </thead> <tbody> <tr> <td>Levantamento e mapeamento</td> <td>Levantamento de campos, construção do mapeamento, configuração de credenciais e estruturação do ambiente</td> </tr> <tr> <td>Desenvolvimento</td> <td>Autenticação com a API do ERP e sincronização de protótipos, produtos, coleções, materiais, grades, preços e imagens</td> </tr> <tr> <td>Testes e homologação</td> <td>Validação completa, correções e aceite final, com documentação técnica incluída</td> </tr> </tbody> </table> </div> <p>Antes disso, no levantamento, definimos quais dados vão do ERP para o PLM, quais voltam do PLM para o ERP e com que frequência cada sincronização acontece.</p></div></details>
+<details class="qa" id="parametrizar"><summary><span class="m">16</span><span class="q">As APIs já existem e o motor de mapeamento é pronto. Não é só parametrizar?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Parte da pergunta está certa, e vale reconhecer o que de fato já existe: a plataforma. Recepção de eventos, execução, tentativas em caso de falha, auditoria e os conectores de comunicação com cada ERP estão prontos. É exatamente por isso que não cobramos o desenvolvimento de um middleware do zero, e isso já está refletido no preço.</p> <p><strong>O que não existe pronto é a sua integração.</strong> Quais campos saem do PLM e para onde vão no seu ERP. Em qual formato. Com quais regras de obrigatoriedade. O que fazer quando o dado chega incompleto. Como a sua empresa nomeia coleção, linha e grupo, e como isso se traduz no cadastro do ERP.</p> <p>Nada disso é configuração de tela. É levantamento, mapeamento, desenvolvimento, teste e homologação com a sua equipe, até o aceite.</p> <p>A prova disso é simples: dois clientes com o mesmo ERP têm integrações diferentes, porque não usam o ERP do mesmo jeito.</p></div></details>
+<details class="qa"><summary><span class="m">17</span><span class="q">Se o conector do meu ERP já existe, a implantação não é rápida?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>O conector pronto evita construir uma camada de integração do zero, e isso já está refletido no preço. Mas ele não elimina o trabalho que é específico da sua empresa, que é justamente onde a implantação consome esforço:</p> <ul> <li>O mapeamento campo a campo entre PLM e ERP, com formatos e conversões</li> <li>As regras de negócio, obrigatoriedades e validações da sua operação</li> <li>O comportamento esperado quando o ERP recusa um cadastro</li> <li>Os testes e a homologação com a sua equipe, até o aceite</li> </ul> <p>Cada cenário é avaliado caso a caso, e na maioria das empresas de moda essa camada é mais complexa do que parece na primeira conversa, porque quase nenhuma usa o ERP exatamente como ele veio.</p> <p>O escopo é delimitado por um documento formal de mapeamento, aprovado ao final da primeira etapa. Ele define exatamente o que entra. Inclusões pedidas depois dessa aprovação são cotadas à parte, e é isso que evita discussão de escopo no meio do projeto.</p></div></details>
+<details class="qa"><summary><span class="m">18</span><span class="q">Quanto tempo leva a implantação?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Até 15 dias úteis, em qualquer plano, contados a partir da entrega dos acessos.</p> <p>A contagem começa na confirmação de que todos os acessos técnicos foram recebidos, testados e estão funcionando. Indisponibilidade ou expiração desses acessos suspende a contagem enquanto durar.</p></div></details>
+<details class="qa"><summary><span class="m">19</span><span class="q">Preciso parar a operação durante a implantação?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Não. A integração só entra em produção depois da etapa de testes e homologação, com aceite da sua equipe. Até lá, o processo atual continua rodando normalmente.</p> <p>As integrações também podem ser ligadas por partes, uma de cada vez, começando pelas que dão retorno mais rápido.</p></div></details>
+<details class="qa"><summary><span class="m">20</span><span class="q">Minha equipe precisa de treinamento?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>O plano inclui um treinamento virtual de 1 hora. Ele cobre o uso do painel: acompanhar execuções, ler o histórico e reprocessar manualmente quando necessário.</p> <p>As equipes de criação, modelagem e desenvolvimento seguem trabalhando dentro do PLM Coleção Moda, sem mudança de ferramenta.</p></div></details>
+</div>
+</div></section>
+<section id="operacao" class="faq-sec sec-cinza" style="padding: 88px 0" aria-labelledby="operacao-t"><div class="w grp">
+<div class="side"><p class="fl2" aria-hidden="true">Ficha B.04 · 6 perguntas</p><h2 class="t" id="operacao-t">E quando alguma coisa dá errado?</h2><p class="nome">Operação e falhas</p></div>
+<div class="perguntas">
+<details class="qa"><summary><span class="m">21</span><span class="q">O que acontece se uma integração falhar?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>A falha é tratada em quatro camadas:</p> <ul> <li>Reprocessamento automático, com cada tentativa registrada</li> <li>Status de falha visível no painel em tempo real, sem precisar abrir chamado</li> <li>Notificação automática por e-mail, com destinatários e frequência configuráveis</li> <li>Reprocessamento manual a partir do histórico, quando a causa já foi resolvida</li> </ul> <p>Nenhum dado é descartado. Tudo permanece no histórico de execuções.</p></div></details>
+<details class="qa"><summary><span class="m">22</span><span class="q">Como eu sei que o dado realmente chegou no ERP?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Cada execução gera um registro completo, consultável no painel:</p> <div class="tbl"> <table> <tbody> <tr> <td>Integração</td> <td>Fluxo executado, por exemplo Coleção Moda → TOTVS</td> </tr> <tr> <td>Recebido em</td> <td>Data e hora do evento na origem</td> </tr> <tr> <td>Duração</td> <td>Tempo total de processamento</td> </tr> <tr> <td>Tentativas</td> <td>Reprocessamentos automáticos em caso de falha</td> </tr> <tr> <td>Dados enviados</td> <td>O conteúdo exato transformado e enviado ao destino</td> </tr> <tr> <td>Resposta do destino</td> <td>Retorno do ERP, sucesso ou detalhe do erro</td> </tr> </tbody> </table> </div> <p>Quando o ERP recusa um cadastro, a mensagem de erro dele aparece no registro. Isso encurta a conversa entre a sua TI, o fornecedor do ERP e a nossa equipe.</p></div></details>
+<details class="qa"><summary><span class="m">23</span><span class="q">Por quanto tempo o histórico fica disponível?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>90 dias, com o conteúdo completo de cada execução: o que foi recebido da origem, o que foi enviado ao destino e o que o ERP respondeu. Dentro desse período, qualquer execução pode ser reprocessada manualmente.</p></div></details>
+<details class="qa"><summary><span class="m">24</span><span class="q">Por que uma plataforma, e não um desenvolvimento avulso?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Porque integração não é um projeto que termina. Ela roda todo dia, e todo dia alguma coisa pode dar errado do outro lado: o ERP fora do ar, uma credencial que expira, um campo obrigatório que mudou, uma coleção com volume três vezes maior que o normal.</p> <p>Um desenvolvimento sob encomenda resolve o dia da entrega. Depois disso, quando algo falha, é preciso encontrar quem escreveu aquilo e esperar disponibilidade.</p> <p>Com a plataforma, o que continua depois da entrega é o que está incluso na mensalidade: execução contínua, painel com o status de cada sincronização, histórico de 90 dias com o que foi enviado e o que o ERP respondeu, reprocessamento automático e manual, alertas de falha e suporte.</p> <p><strong>Na prática, isso significa que a integração não depende de uma pessoa específica.</strong> Nem da sua equipe, que muda, nem da nossa. Ela é um serviço em operação, não um entregável que alguém deixou na sua empresa.</p></div></details>
+<details class="qa"><summary><span class="m">25</span><span class="q">Quem monitora a integração no dia a dia?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>A infraestrutura é gerenciada pela equipe da Integra Moda, com a plataforma disponível 24 horas por dia, 7 dias por semana.</p> <p>Do lado do cliente, cada plano inclui usuários com acesso ao painel de monitoramento, que também recebem os alertas de falha por e-mail: 1 no Essencial, 3 no Padrão e 9 no Avançado. Usuário adicional custa R$ 49 por mês. A ideia é que a sua equipe descubra um problema pelo alerta, não pela reclamação de quem estava esperando o cadastro.</p></div></details>
+<details class="qa"><summary><span class="m">26</span><span class="q">Como os dados da minha empresa são tratados?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Os dados em trânsito são transmitidos sob conexão segura (HTTPS/TLS), com credenciais próprias de cada cliente. A plataforma trata apenas os dados estritamente necessários para executar as integrações contratadas, e o conteúdo de cada execução fica retido por 90 dias.</p> <p>Os dados trafegados são de desenvolvimento de produto: insumos, fichas técnicas, custos e cadastros.</p> <p>Uma distinção importante: a Integra Moda é responsável pelos dados que trafegam pela plataforma. Os dados que ficam armazenados dentro do seu PLM e do seu ERP seguem as políticas de privacidade e segurança dos respectivos fornecedores desses sistemas.</p></div></details>
+</div>
+</div></section>
+<section id="comercial" class="faq-sec" style="padding: 88px 0" aria-labelledby="comercial-t"><div class="w grp">
+<div class="side"><p class="fl2" aria-hidden="true">Ficha B.05 · 11 perguntas</p><h2 class="t" id="comercial-t">Como funciona a cobrança.</h2><p class="nome">Comercial</p></div>
+<div class="perguntas">
+<details class="qa"><summary><span class="m">27</span><span class="q">Quanto custa?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Depende do plano. São três, com mensalidade fixa e sem custo de implantação:</p> <ul> <li><strong>Essencial, R$ 390 por mês:</strong> os cadastros do ERP chegam à Coleção Moda. 1 usuário e 2.000 requisições por mês</li> <li><strong>Padrão, R$ 590 por mês:</strong> os dois sentidos, com a peça aprovada indo para o ERP e o código voltando para a Coleção Moda. 3 usuários e 5.000 requisições por mês</li> <li><strong>Avançado, R$ 690 por mês:</strong> o cadastro completo da peça no ERP, com acesso por MCP. 9 usuários e 10.000 requisições por mês</li> </ul> <p>Todos incluem a implantação, plataforma 24h, histórico de 90 dias, alertas de falha por e-mail, marcas ilimitadas e suporte de segunda a sexta. A mensalidade começa a contar na assinatura, e o contrato mínimo é de 24 meses.</p> <p>O que fica fora dos três planos entra como Sob Medida, contratado junto com qualquer plano e com orçamento próprio para o seu escopo.</p> <p>Usuário adicional: R$ 49 por mês, em qualquer plano. Detalhes em <a href="index.html#precos">Preços</a>.</p> <p>Esses valores são por empresa. Marcas são ilimitadas dentro do mesmo CNPJ, mas cada CNPJ tem contrato, plano e mensalidade próprios.</p></div></details>
+<details class="qa"><summary><span class="m">28</span><span class="q">A mensalidade da Integra Moda cobre o PLM Coleção Moda?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Não. São contratos separados, com empresas diferentes.</p> <p>A Integra Moda é a camada de integração entre o PLM Coleção Moda e o seu ERP. O PLM Coleção Moda é um produto de outra empresa, com mensalidades, taxas e condições próprias, definidas por ela. Somos parceiros comerciais, e não temos ingerência sobre a política de preços deles.</p> <p>O mesmo vale para o seu ERP: licenças e módulos são contratados diretamente com o fornecedor do sistema.</p> <p>Ou seja, para operar a integração a sua empresa precisa ter contrato ativo com a Coleção Moda, com o seu ERP e com a Integra Moda. O que cobramos cobre apenas a nossa parte.</p></div></details>
+<details class="qa"><summary><span class="m">29</span><span class="q">Vocês cobram por hora?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Não. A implantação está incluída na mensalidade do plano, e o que fica fora dos planos é orçado por escopo, como Sob Medida.</p> <p>O que a sua empresa contrata é um resultado em produção: a integração funcionando, com prazo, testes, homologação, aceite e garantia. O risco de o trabalho render mais ou menos horas do que o previsto é nosso, não seu.</p> <p>A tarifa de hora técnica existe, mas se aplica apenas a serviços adicionais depois da implantação: ajustes pontuais, atendimentos fora do escopo contratado e alterações pedidas após a aprovação do documento de mapeamento. Sempre com aprovação prévia da sua empresa, nunca como surpresa na fatura.</p></div></details>
+<details class="qa"><summary><span class="m">30</span><span class="q">Existe custo de implantação?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Não. A implantação está incluída em todos os planos: levantamento, mapeamento de campos, desenvolvimento, testes, homologação e a documentação técnica entregue no aceite.</p> <p>Você paga só a mensalidade do plano escolhido, a partir da assinatura.</p></div></details>
+<details class="qa"><summary><span class="m">31</span><span class="q">Posso começar com poucas integrações e ampliar depois?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Sim. Muitas empresas começam pelo Essencial, que traz os cadastros do ERP para a Coleção Moda, e sobem para o Padrão ou o Avançado quando querem enviar a peça para o ERP. Você pode subir de plano a qualquer momento, e o valor novo vale a partir da mensalidade seguinte. Mudar para um plano menor é possível depois dos 24 meses de contrato, sem multa, com aviso de 30 dias.</p> <p>O que for pedido fora do plano e do mapeamento aprovado é tratado conforme o tamanho:</p> <ul> <li>Ajuste pontual, como incluir um campo: hora técnica vigente, sempre com aprovação prévia da sua empresa</li> <li>Fluxo que não está em nenhum plano, como ordem de produção, pedido ou estoque: Sob Medida, com orçamento próprio</li> </ul></div></details>
+<details class="qa" id="requisicoes"><summary><span class="m">32</span><span class="q">O que conta como uma requisição no limite do plano?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Cada plano tem um limite mensal de requisições: 2.000 no Essencial, 5.000 no Padrão e 10.000 no Avançado. Até 20% acima do limite, você recebe só um aviso por e-mail. Acima de 20%, o excedente inteiro é cobrado a R$ 49 a cada 1.000 requisições, no mês seguinte. A regra é a mesma nos três planos.</p> <p>Uma requisição é uma execução completa de integração: um evento recebido do PLM, ou uma ida ao ERP para buscar dados.</p> <p>Quantas chamadas técnicas acontecem dentro dessa execução não importa para a contagem. Um produto que precisa de dezenas de chamadas ao ERP para ser cadastrado, com grade, cores e estrutura, continua sendo uma requisição.</p> <p><strong>Reprocessamento não consome requisição</strong>, nem o automático nem o manual. Se o ERP estiver fora do ar e a integração precisar tentar várias vezes, isso não entra na sua conta. Você não paga pela falha da plataforma nem pela indisponibilidade de terceiros.</p></div></details>
+<details class="qa"><summary><span class="m">33</span><span class="q">E se eu passar do limite de requisições?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Nada para de funcionar. A integração continua rodando normalmente.</p> <ul> <li>Até 20% acima do limite do plano: só um aviso por e-mail, sem cobrança</li> <li>Acima de 20%: R$ 49 a cada 1.000 requisições, calculado sobre todo o excedente e cobrado no mês seguinte</li> <li>Acima de 20% por dois meses seguidos: sugerimos o plano seguinte, sem obrigação de trocar</li> </ul> <p>O painel mostra o consumo, então não existe surpresa no fechamento da fatura.</p></div></details>
+<details class="qa"><summary><span class="m">34</span><span class="q">A integração tem garantia?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Sim, enquanto o contrato estiver ativo. A correção de defeitos da integração está incluída na mensalidade, sem prazo de garantia separado.</p> <p>Não há limite de ciclos de correção: enquanto houver defeito, ele é corrigido. Considera-se defeito o comportamento divergente do documento de mapeamento aprovado no levantamento.</p> <p>Se a Coleção Moda ou o fornecedor do seu ERP mudar a API, a adaptação da integração está incluída na mensalidade. Já a troca de ERP é uma integração nova, contratada como Sob Medida.</p></div></details>
+<details class="qa"><summary><span class="m">35</span><span class="q">Existe prazo mínimo de contrato?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Sim. O contrato mínimo é de 24 meses, contados da assinatura. É o que permite incluir a implantação na mensalidade, sem cobrar por ela à parte.</p> <p>Se a sua empresa decidir sair antes, há multa de 20% sobre as mensalidades que faltam até o fim do prazo. A multa não se aplica quando a saída decorre da descontinuação da API da Coleção Moda ou do seu ERP pelos respectivos fornecedores.</p> <p>Depois dos 24 meses, a sua empresa pode cancelar ou mudar para um plano menor quando quiser, sem multa, com aviso de 30 dias.</p> <p>Subir de plano pode ser feito a qualquer momento, e o valor novo passa a valer a partir da mensalidade seguinte.</p> <p>Vale considerar o efeito prático: sem o plano ativo, as integrações deixam de ser executadas e os cadastros voltam a ser feitos manualmente nos dois sistemas.</p></div></details>
+<details class="qa"><summary><span class="m">36</span><span class="q">O que acontece se a mensalidade atrasar?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>A parcela em atraso fica sujeita a multa de 2%, juros de 1% ao mês e correção monetária pelo IGP-M/FGV.</p> <p>A partir daí existem dois marcos, e eles são bem diferentes entre si:</p> <div class="tbl"> <table> <tbody> <tr> <td>Após 10 dias</td> <td>As integrações são suspensas. Nenhuma sincronização é executada até a regularização. O acesso à plataforma continua: a sua equipe entra normalmente e consulta o histórico do que já foi processado.</td> </tr> <tr> <td>Após 90 dias</td> <td>O contrato é rescindido automaticamente, todos os acessos são bloqueados e todos os dados da sua empresa mantidos na plataforma Integra Moda são removidos em definitivo.</td> </tr> </tbody> </table> </div> <p><strong>O marco de 90 dias é um ponto sem retorno.</strong> A remoção é definitiva e irrecuperável, e alcança o histórico de execuções, os registros de workflows, os logs e os payloads processados. Não existe reativação: voltar a operar significa nova contratação, com novo mapeamento e nova implantação. Se houver qualquer dado que a sua empresa queira preservar, ele precisa ser extraído antes desse prazo.</p> <p>Uma delimitação importante: isso vale apenas para os dados que estão sob responsabilidade da Integra Moda. Os cadastros e o conteúdo que ficam dentro do PLM Coleção Moda e do seu ERP não são afetados, porque não estão na nossa plataforma e seguem as políticas dos respectivos fornecedores.</p> <p>Vale entender o efeito prático da suspensão dos 10 dias antes que ela aconteça: com as integrações paradas, os dados deixam de fluir entre o PLM e o seu ERP, e os cadastros voltam a ser feitos manualmente nos dois sistemas. Como isso costuma cair no meio do desenvolvimento de uma coleção, a interrupção pesa mais do que o valor da parcela.</p> <p>O vencimento é todo dia 10, e o pagamento pode ser feito por depósito bancário, PIX ou boleto.</p></div></details>
+<details class="qa"><summary><span class="m">37</span><span class="q">Como funciona o suporte?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Suporte técnico incluso no plano, por e-mail ou telefone, de segunda a sexta, das 08:00 às 12:00 e das 14:00 às 18:00.</p> <p><strong>A primeira resposta técnica acontece em até 1 dia útil</strong>, contada a partir do registro do chamado dentro desse horário. Chamado aberto fora dele começa a contar no primeiro dia útil seguinte.</p> <p>Não há prazo fixo de resolução, porque cada problema tem natureza e complexidade diferentes. Depois do diagnóstico inicial, informamos o andamento e o prazo estimado.</p> <p>Vale notar a diferença entre as duas coisas: a plataforma processa integrações 24 horas por dia, 7 dias por semana. O atendimento humano é que é de segunda a sexta, em horário comercial.</p> <p>Boa parte das dúvidas de operação é respondida pelo próprio painel, que mostra o que foi enviado e o que o ERP respondeu, sem precisar abrir chamado.</p></div></details>
+</div>
+</div></section>
+<section class="sec final escuro" aria-labelledby="final-t"><div class="w final-g">
+<div><p class="fl2 fl2n" aria-hidden="true">Ficha B.06 · Próximo passo</p><h2 class="t h2" id="final-t">Ficou alguma dúvida?</h2><p class="lead" style="margin-top: 18px">O conjunto exato de possibilidades depende do que o seu ERP disponibiliza. Em uma conversa, levantamos o seu cenário e dizemos com clareza o que é possível.</p></div>
+<div class="final-card">
+<a class="b1 bn" href="mailto:contato@setbox.com.br">Falar com a equipe por e-mail</a><a class="b2 b2n" href="integracoes.html">Ver as possibilidades de integração</a>
+<dl class="contatos">
+<div><dt>E-mail</dt><dd><a class="m" href="mailto:contato@setbox.com.br">contato@setbox.com.br</a></dd></div>
+<div><dt>WhatsApp</dt><dd><a class="m" href="https://wa.me/5541999073688" target="_blank" rel="noopener">(41) 99907-3688</a></dd></div>
+</dl>
+</div>
+</div></section>
+</main>
+  <footer class="rodape">
+    <div class="wrap pilha">
+      <div class="rod-top">
+        <a href="index.html" class="rod-logo"><img src="assets/logo-horizontal-branco.svg" alt="Integra Moda" width="2088" height="614" loading="lazy"></a>
+        <div class="rod-cols">
+          <div>
+            <p>Produto</p>
+            <ul>
+              <li><a href="index.html#como-funciona">Como funciona</a></li>
+              <li><a href="integracoes.html">Integrações</a></li>
+              <li><a href="index.html#erps">ERPs suportados</a></li>
+              <li><a href="index.html#precos">Preços</a></li>
+              <li><a href="faq.html">Perguntas frequentes</a></li>
+            </ul>
+          </div>
+          <div>
+            <p>Clientes</p>
+            <ul>
+              <li><a href="https://app.integramoda.com.br">Entrar na plataforma</a></li>
+              <li><a href="mailto:contato@setbox.com.br?subject=Integra%20Moda%20-%20Suporte">Suporte</a></li>
+            </ul>
+          </div>
+          <div>
+            <p>Empresa</p>
+            <ul>
+              <li><a href="https://setbox.com.br" target="_blank" rel="noopener">Setbox</a></li>
+              <li><a href="index.html#contato">Contato</a></li>
+              <li><a href="privacidade.html">Política de privacidade</a></li>
+            </ul>
+          </div>
         </div>
       </div>
-    </section>
-
-    <!-- ESCOPO -->
-    <section id="escopo" class="py-14 md:py-20 border-b border-[#E5E5E5]">
-      <div class="max-w-3xl mx-auto px-4 md:px-8">
-        <p class="text-[11px] text-[#AF0914] font-semibold tracking-wide uppercase mb-3">Escopo das integrações</p>
-        <h2 class="text-[24px] md:text-[30px] font-bold leading-[1.2] tracking-tight text-[#111111] mb-8">
-          O que dá para integrar.
-        </h2>
-
-        <div class="space-y-0 border-t border-[#E5E5E5]">
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">O que é possível integrar entre o PLM e o ERP?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>Cadastros e dados de desenvolvimento, nas duas direções. O que segue é o catálogo de possibilidades, não uma lista pronta: o que se aplica ao seu caso é definido no levantamento.</p>
-              <p><strong class="text-[#111111] font-semibold">Do ERP para o PLM:</strong> insumos (materiais e aviamentos), preços de insumo, fornecedores, imagens de insumo, estoque, coleções, cores, estampas, grades de tamanho, listas e opções de campos, preços de produto, reservas de insumo e consumo por produto.</p>
-              <p><strong class="text-[#111111] font-semibold">Do PLM para o ERP:</strong> produto, tabela de medidas, ficha técnica e estrutura, geração de código e SKU, cores da coleção, imagens do produto, custo e pré-custo, preço, ciclo de vida do produto, pré-cadastro de insumo, insumos do produto, documentos e histórico de aprovações.</p>
-              <p>O conjunto exato depende do que o seu ERP disponibiliza. Itens fora dessa lista são avaliados caso a caso.</p>
-              <p>A lista completa, com o que cada uma faz na prática, está em <a href="integracoes.html" class="text-[#AF0914] font-medium">Possibilidades de integração</a>.</p>
-            </div>
-          </details>
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">A integração é de mão dupla? Os dois sistemas não vão brigar pelo mesmo dado?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>Sim, é bilateral. Alguns dados aparecem nas duas listas: preço, cor e consumo, por exemplo, podem tanto vir do ERP quanto sair do PLM.</p>
-              <p>Isso não significa que vão nos dois sentidos ao mesmo tempo. No levantamento definimos, dado a dado, qual sistema é a fonte oficial e qual apenas recebe. Assim nenhuma informação é sobrescrita por engano.</p>
-            </div>
-          </details>
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">O que está incluído no meu contrato?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>Vale separar duas coisas que costumam ser confundidas.</p>
-              <p><strong class="text-[#111111] font-semibold">O que a plataforma suporta</strong> é tudo o que está no catálogo de <a href="integracoes.html" class="text-[#AF0914] font-medium">possibilidades de integração</a>: fluxos nas duas direções, automações internas e integrações com sistemas de terceiros.</p>
-              <p><strong class="text-[#111111] font-semibold">O que o seu contrato cobre</strong> é o conjunto de fluxos definido no levantamento do seu projeto. Pode ser só uma direção, pode ser um punhado de fluxos, e isso é normal: quase nenhuma empresa contrata o catálogo inteiro.</p>
-              <p>Quem define a fronteira é o documento de mapeamento aprovado ao final da primeira etapa. Ele diz exatamente o que será integrado, em qual direção e com quais regras. Fluxos que não estiverem nele são cotados separadamente, e é justamente isso que evita discussão de escopo no meio do projeto.</p>
-            </div>
-          </details>
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">A troca acontece por arquivo, planilha ou PDF?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>Não. As integrações trocam dados estruturados com o ERP, campo a campo, via API. Nenhuma integração envia ou recebe PDF, CSV ou XLSX, em nenhuma das duas direções.</p>
-              <p>A única exceção são imagens: a imagem cadastrada no ERP é anexada ao insumo no PLM, e a imagem aprovada do produto pode ser enviada ao ERP. Documentos em PDF gerados a partir da ficha técnica são produzidos pelo próprio PLM Coleção Moda.</p>
-            </div>
-          </details>
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">Dá para automatizar rotinas dentro do PLM, sem envolver o ERP?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>Sim. O mesmo mecanismo que conversa com o ERP também automatiza rotinas internas do PLM:</p>
-              <ul class="space-y-2">
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>Iniciar fluxos de trabalho automaticamente quando as condições definidas pela sua empresa são atendidas</span></li>
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>Disparar um novo fluxo quando o produto entra em uma etapa específica</span></li>
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>Executar calculadoras de custo, preço, quantidade e consumo conforme a regra da empresa</span></li>
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>Preencher e validar campos do produto, como geração de código interno</span></li>
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>Dividir um fluxo conforme a característica do produto, direcionando cada caminho para a área correta</span></li>
-              </ul>
-            </div>
-          </details>
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">A plataforma conversa apenas com o ERP?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>Não. O ERP é o destino mais comum, mas não é o único.</p>
-              <p><strong class="text-[#111111] font-semibold">API do próprio fornecedor de material.</strong> Com a referência do fornecedor preenchida no material, a plataforma consulta o sistema dele, converte os valores retornados para o padrão da sua empresa e grava nos campos técnicos do insumo. O resultado fica registrado junto ao item, e o campo de fornecedor é travado para não ser alterado depois, preservando a origem do dado. Esse fluxo não passa pelo ERP.</p>
-              <p><strong class="text-[#111111] font-semibold">Outros sistemas indicados pela sua empresa.</strong> Eventos do PLM, como criação e alteração de produto, podem ser enviados em tempo real para um sistema externo, além do ERP. Quais eventos são enviados fica definido na configuração.</p>
-              <p>Os três fluxos que não passam pelo ERP estão detalhados no bloco <a href="integracoes.html#terceiros" class="text-[#AF0914] font-medium">Além do ERP</a>.</p>
-            </div>
-          </details>
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">Quando cada integração acontece?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>Depende do tipo de dado. Cada integração é configurada para um momento, definido junto com a sua equipe no <a href="integracoes.html#momentos" class="text-[#AF0914] font-medium">catálogo de possibilidades</a>:</p>
-              <div class="overflow-x-auto">
-                <table class="w-full text-[13px] mt-1">
-                  <thead>
-                    <tr class="border-b border-[#E5E5E5]">
-                      <th class="text-left text-[#666666] font-medium pb-2 pr-4 whitespace-nowrap">Momento</th>
-                      <th class="text-left text-[#666666] font-medium pb-2">Uso típico</th>
-                    </tr>
-                  </thead>
-                  <tbody class="text-[#555555]">
-                    <tr class="border-b border-[#F5F5F5]">
-                      <td class="py-2.5 pr-4 font-medium text-[#111111] align-top whitespace-nowrap">Em intervalos programados</td>
-                      <td class="py-2.5">Sincronização periódica de cadastros do ERP: insumos, preços, fornecedores, grades e estoque</td>
-                    </tr>
-                    <tr class="border-b border-[#F5F5F5]">
-                      <td class="py-2.5 pr-4 font-medium text-[#111111] align-top whitespace-nowrap">Ao avançar uma etapa</td>
-                      <td class="py-2.5">Envio do produto e dos dados relacionados ao ERP no momento certo do desenvolvimento</td>
-                    </tr>
-                    <tr class="border-b border-[#F5F5F5]">
-                      <td class="py-2.5 pr-4 font-medium text-[#111111] align-top whitespace-nowrap">A cada alteração</td>
-                      <td class="py-2.5">Reação imediata à criação ou alteração de produto, cor, variante ou insumo</td>
-                    </tr>
-                    <tr class="border-b border-[#F5F5F5]">
-                      <td class="py-2.5 pr-4 font-medium text-[#111111] align-top whitespace-nowrap">Sob demanda</td>
-                      <td class="py-2.5">Reprocessamento e sincronização manual, quando a equipe precisa forçar uma atualização</td>
-                    </tr>
-                    <tr>
-                      <td class="py-2.5 pr-4 font-medium text-[#111111] align-top whitespace-nowrap">A partir de uma solicitação</td>
-                      <td class="py-2.5">Integrações disparadas quando uma solicitação é enviada a um fornecedor ou parceiro</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-            </div>
-          </details>
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">Só o que mudou é sincronizado, ou tudo de novo toda vez?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>Nas integrações de cadastro, é possível trazer apenas o que mudou no ERP desde a última sincronização. Isso permite atualizações frequentes sem sobrecarregar o sistema de gestão.</p>
-              <p>Também é possível consultar o ERP pontualmente: a partir do código do produto, a Integra Moda lê uma referência já cadastrada no ERP e preenche os campos correspondentes na ficha do PLM, conforme o mapeamento definido na configuração, sem que ninguém precise abrir o outro sistema.</p>
-            </div>
-          </details>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- COMPATIBILIDADE -->
-    <section id="compatibilidade" class="py-14 md:py-20 border-b border-[#E5E5E5] bg-[#F7F7F7]">
-      <div class="max-w-3xl mx-auto px-4 md:px-8">
-        <p class="text-[11px] text-[#AF0914] font-semibold tracking-wide uppercase mb-3">Compatibilidade</p>
-        <h2 class="text-[24px] md:text-[30px] font-bold leading-[1.2] tracking-tight text-[#111111] mb-8">
-          Funciona com o meu ERP?
-        </h2>
-
-        <div class="space-y-0 border-t border-[#E5E5E5]">
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">Quais ERPs já têm conector pronto?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>TOTVS Moda, Sisplan, Linx, Senior Sistemas, Adsomos, Consistem, Excia, Systextil, Virtual Age, Vexta, Organiza Têxtil e Produtec.</p>
-              <p>Todos os conectores são desenvolvidos e mantidos pela equipe da Integra Moda. A lista completa e atualizada está em <a href="index.html#erps" class="text-[#AF0914] font-medium">ERPs suportados</a>.</p>
-            </div>
-          </details>
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">E se o meu ERP não estiver na lista?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>Novos ERPs são avaliados sob consulta. O requisito é que exista alguma forma de troca de dados disponível, e a lista é mais ampla do que se imagina:</p>
-              <ul class="space-y-2">
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>API REST</span></li>
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>Web service SOAP ou XML, comum em ERPs têxteis mais antigos</span></li>
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>Acesso direto à base de dados, liberado pelo fornecedor do ERP</span></li>
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>Em último caso, quando o ERP não expõe nada programático, troca por arquivo estruturado em pasta ou FTP</span></li>
-              </ul>
-              <p>Ou seja: seu ERP não precisa ter uma API moderna. Na avaliação verificamos quais informações ele disponibiliza e em qual formato, antes de qualquer compromisso de escopo.</p>
-            </div>
-          </details>
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">Meu ERP tem muita customização. Isso é problema?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>Customização é a regra, não a exceção, nas empresas de moda. Por isso o mapeamento de campos é configurável: cada campo do PLM é ligado ao campo correspondente do seu ERP, com formatos, obrigatoriedades e validações aplicados automaticamente.</p>
-              <p>O que muda de cliente para cliente não é o conector, é o mapeamento. Ele é levantado e validado com a sua equipe na etapa de levantamento e mapeamento.</p>
-            </div>
-          </details>
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">Tenho várias marcas, ou mais de uma empresa. Preciso de um contrato para cada uma?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>Depende de qual das duas coisas. A distinção é importante:</p>
-              <p><strong class="text-[#111111] font-semibold">Marcas: sem limite.</strong> Quantas marcas a sua empresa tiver, todas entram no mesmo contrato, sem custo adicional por marca. Todas as marcas e integrações são gerenciadas em um único painel, com o histórico separado por fluxo.</p>
-              <p><strong class="text-[#111111] font-semibold">Empresas: um contrato por CNPJ.</strong> Cada empresa tem contrato próprio, com plano e mensalidade próprios. O motivo é prático: a implantação é feita para o ERP, os acessos e as regras daquela empresa, e o mapeamento de campos vale para aquele cenário, não para o do grupo inteiro.</p>
-              <p>Na prática: um grupo com cinco marcas dentro de um CNPJ tem um contrato. O mesmo grupo com três CNPJs tem três.</p>
-            </div>
-          </details>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- IMPLANTAÇÃO -->
-    <section id="implantacao" class="py-14 md:py-20 border-b border-[#E5E5E5]">
-      <div class="max-w-3xl mx-auto px-4 md:px-8">
-        <p class="text-[11px] text-[#AF0914] font-semibold tracking-wide uppercase mb-3">Implantação</p>
-        <h2 class="text-[24px] md:text-[30px] font-bold leading-[1.2] tracking-tight text-[#111111] mb-8">
-          O que a minha equipe precisa fazer.
-        </h2>
-
-        <div class="space-y-0 border-t border-[#E5E5E5]">
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">O que preciso disponibilizar para a integração acontecer?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>A integração liga dois sistemas, e as duas pontas precisam exatamente da mesma coisa. Não basta liberar o ERP: sem acesso equivalente na Coleção Moda, a integração não sai do lugar.</p>
-              <p class="text-[13px] font-semibold text-[#111111] pt-1">Em cada um dos dois lados, ERP e Coleção Moda</p>
-              <ul class="space-y-2">
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>Credenciais de acesso ativas e validadas. Na Coleção Moda, o token de integração liberado para a sua empresa. No ERP, endpoint e credenciais liberados pela sua equipe ou pelo fornecedor do sistema</span></li>
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>Acesso às rotas necessárias, de leitura e de escrita, conforme os fluxos escolhidos. Acesso só de leitura não sustenta integração nas duas direções</span></li>
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>Ambiente de homologação do ERP, se houver. Na ausência, os testes são feitos em produção, com registros fictícios criados pela sua equipe</span></li>
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>Um contato técnico de referência, seu ou do fornecedor, para resolver dúvida de acesso e de comportamento da API</span></li>
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>Documentação técnica dos serviços disponíveis</span></li>
-              </ul>
-              <p class="text-[13px] font-semibold text-[#111111] pt-2">Da sua equipe</p>
-              <ul class="space-y-2">
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>Um contato de TI para intermediar liberações de acesso e rede nos dois lados</span></li>
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>Um responsável de negócio para validar o mapeamento de campos, ou seja, qual campo do PLM corresponde a qual campo do ERP</span></li>
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>Os cadastros de referência usados pelas fichas técnicas, como insumos, cores e grades, existindo no sistema de destino antes da homologação, seja por integração contratada ou por cadastro manual</span></li>
-              </ul>
-              <p>Sobre os cadastros de referência: uma integração de saída só grava o que o sistema de destino já reconhece. Uma estrutura de produto que aponta para um insumo inexistente no ERP não é aceita. Esses cadastros podem chegar lá por integração ou por digitação, e a escolha é sua: depende de quantos insumos novos entram a cada coleção. O que não dá é entrar em homologação antes de eles existirem.</p>
-              <p>Também pedimos os limites de requisição das APIs do seu ERP e da Coleção Moda, informados pelos respectivos fornecedores, para dimensionar a frequência das sincronizações.</p>
-              <p>O token da Coleção Moda é solicitado pela sua empresa diretamente à Coleção Moda. A Integra Moda não emite nem libera esse acesso.</p>
-              <p>O responsável de negócio é o ponto mais importante. É quem conhece a regra da casa e evita que a integração leve o dado certo para o campo errado. Na prática, os dois itens que mais atrasam projeto são o ambiente de homologação e a liberação das credenciais, por isso o prazo de execução só começa a contar depois que os acessos estão validados.</p>
-            </div>
-          </details>
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">Vocês migram os dados que já existem?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>A implantação cobre a carga inicial dos cadastros ativos das integrações contratadas e tudo o que passar a ocorrer a partir da entrada em produção.</p>
-              <p><strong class="text-[#111111] font-semibold">Carga em massa de histórico não faz parte do escopo:</strong> registros inativos ou descontinuados, produtos de coleções anteriores, estruturas antigas e histórico de custo ou preço.</p>
-              <p>Se a sua empresa precisar levar esse histórico de um sistema para o outro, avaliamos separadamente. É um trabalho com escopo, prazo e riscos próprios, contratado como Sob Medida, junto com qualquer plano e com orçamento próprio.</p>
-              <p>Na prática, a maior parte das empresas não precisa: o que interessa integrar é a coleção que está em desenvolvimento agora, e o histórico segue consultável onde sempre esteve.</p>
-            </div>
-          </details>
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">Como é o processo de implantação?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>Em três etapas, todas incluídas no plano, sem custo de implantação:</p>
-              <div class="overflow-x-auto">
-                <table class="w-full text-[13px] mt-1">
-                  <thead>
-                    <tr class="border-b border-[#E5E5E5]">
-                      <th class="text-left text-[#666666] font-medium pb-2 pr-4 whitespace-nowrap">Etapa</th>
-                      <th class="text-left text-[#666666] font-medium pb-2">O que acontece</th>
-                    </tr>
-                  </thead>
-                  <tbody class="text-[#555555]">
-                    <tr class="border-b border-[#F5F5F5]">
-                      <td class="py-2.5 pr-4 font-medium text-[#111111] align-top whitespace-nowrap">Levantamento e mapeamento</td>
-                      <td class="py-2.5">Levantamento de campos, construção do mapeamento, configuração de credenciais e estruturação do ambiente</td>
-                    </tr>
-                    <tr class="border-b border-[#F5F5F5]">
-                      <td class="py-2.5 pr-4 font-medium text-[#111111] align-top whitespace-nowrap">Desenvolvimento</td>
-                      <td class="py-2.5">Autenticação com a API do ERP e sincronização de protótipos, produtos, coleções, materiais, grades, preços e imagens</td>
-                    </tr>
-                    <tr>
-                      <td class="py-2.5 pr-4 font-medium text-[#111111] align-top whitespace-nowrap">Testes e homologação</td>
-                      <td class="py-2.5">Validação completa, correções e aceite final, com documentação técnica incluída</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-              <p>Antes disso, no levantamento, definimos quais dados vão do ERP para o PLM, quais voltam do PLM para o ERP e com que frequência cada sincronização acontece.</p>
-            </div>
-          </details>
-
-          <details id="parametrizar" class="border-b border-[#E5E5E5] group scroll-mt-28">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">As APIs já existem e o motor de mapeamento é pronto. Não é só parametrizar?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>Parte da pergunta está certa, e vale reconhecer o que de fato já existe: a plataforma. Recepção de eventos, execução, tentativas em caso de falha, auditoria e os conectores de comunicação com cada ERP estão prontos. É exatamente por isso que não cobramos o desenvolvimento de um middleware do zero, e isso já está refletido no preço.</p>
-              <p><strong class="text-[#111111] font-semibold">O que não existe pronto é a sua integração.</strong> Quais campos saem do PLM e para onde vão no seu ERP. Em qual formato. Com quais regras de obrigatoriedade. O que fazer quando o dado chega incompleto. Como a sua empresa nomeia coleção, linha e grupo, e como isso se traduz no cadastro do ERP.</p>
-              <p>Nada disso é configuração de tela. É levantamento, mapeamento, desenvolvimento, teste e homologação com a sua equipe, até o aceite.</p>
-              <p>A prova disso é simples: dois clientes com o mesmo ERP têm integrações diferentes, porque não usam o ERP do mesmo jeito.</p>
-            </div>
-          </details>
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">Se o conector do meu ERP já existe, a implantação não é rápida?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>O conector pronto evita construir uma camada de integração do zero, e isso já está refletido no preço. Mas ele não elimina o trabalho que é específico da sua empresa, que é justamente onde a implantação consome esforço:</p>
-              <ul class="space-y-2">
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>O mapeamento campo a campo entre PLM e ERP, com formatos e conversões</span></li>
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>As regras de negócio, obrigatoriedades e validações da sua operação</span></li>
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>O comportamento esperado quando o ERP recusa um cadastro</span></li>
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>Os testes e a homologação com a sua equipe, até o aceite</span></li>
-              </ul>
-              <p>Cada cenário é avaliado caso a caso, e na maioria das empresas de moda essa camada é mais complexa do que parece na primeira conversa, porque quase nenhuma usa o ERP exatamente como ele veio.</p>
-              <p>O escopo é delimitado por um documento formal de mapeamento, aprovado ao final da primeira etapa. Ele define exatamente o que entra. Inclusões pedidas depois dessa aprovação são cotadas à parte, e é isso que evita discussão de escopo no meio do projeto.</p>
-            </div>
-          </details>
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">Quanto tempo leva a implantação?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>Até 15 dias úteis, em qualquer plano, contados a partir da entrega dos acessos.</p>
-              <p>A contagem começa na confirmação de que todos os acessos técnicos foram recebidos, testados e estão funcionando. Indisponibilidade ou expiração desses acessos suspende a contagem enquanto durar.</p>
-            </div>
-          </details>
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">Preciso parar a operação durante a implantação?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>Não. A integração só entra em produção depois da etapa de testes e homologação, com aceite da sua equipe. Até lá, o processo atual continua rodando normalmente.</p>
-              <p>As integrações também podem ser ligadas por partes, uma de cada vez, começando pelas que dão retorno mais rápido.</p>
-            </div>
-          </details>
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">Minha equipe precisa de treinamento?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>O plano inclui um treinamento virtual de 1 hora. Ele cobre o uso do painel: acompanhar execuções, ler o histórico e reprocessar manualmente quando necessário.</p>
-              <p>As equipes de criação, modelagem e desenvolvimento seguem trabalhando dentro do PLM Coleção Moda, sem mudança de ferramenta.</p>
-            </div>
-          </details>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- OPERAÇÃO -->
-    <section id="operacao" class="py-14 md:py-20 border-b border-[#E5E5E5] bg-[#F7F7F7]">
-      <div class="max-w-3xl mx-auto px-4 md:px-8">
-        <p class="text-[11px] text-[#AF0914] font-semibold tracking-wide uppercase mb-3">Operação e falhas</p>
-        <h2 class="text-[24px] md:text-[30px] font-bold leading-[1.2] tracking-tight text-[#111111] mb-8">
-          E quando alguma coisa dá errado?
-        </h2>
-
-        <div class="space-y-0 border-t border-[#E5E5E5]">
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">O que acontece se uma integração falhar?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>A falha é tratada em quatro camadas:</p>
-              <ul class="space-y-2">
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>Reprocessamento automático, com cada tentativa registrada</span></li>
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>Status de falha visível no painel em tempo real, sem precisar abrir chamado</span></li>
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>Notificação automática por e-mail, com destinatários e frequência configuráveis</span></li>
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>Reprocessamento manual a partir do histórico, quando a causa já foi resolvida</span></li>
-              </ul>
-              <p>Nenhum dado é descartado. Tudo permanece no histórico de execuções.</p>
-            </div>
-          </details>
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">Como eu sei que o dado realmente chegou no ERP?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>Cada execução gera um registro completo, consultável no painel:</p>
-              <div class="overflow-x-auto">
-                <table class="w-full text-[13px] mt-1">
-                  <tbody class="text-[#555555]">
-                    <tr class="border-b border-[#F5F5F5]">
-                      <td class="py-2.5 pr-4 font-medium text-[#111111] align-top whitespace-nowrap">Integração</td>
-                      <td class="py-2.5">Fluxo executado, por exemplo Coleção Moda → TOTVS</td>
-                    </tr>
-                    <tr class="border-b border-[#F5F5F5]">
-                      <td class="py-2.5 pr-4 font-medium text-[#111111] align-top whitespace-nowrap">Recebido em</td>
-                      <td class="py-2.5">Data e hora do evento na origem</td>
-                    </tr>
-                    <tr class="border-b border-[#F5F5F5]">
-                      <td class="py-2.5 pr-4 font-medium text-[#111111] align-top whitespace-nowrap">Duração</td>
-                      <td class="py-2.5">Tempo total de processamento</td>
-                    </tr>
-                    <tr class="border-b border-[#F5F5F5]">
-                      <td class="py-2.5 pr-4 font-medium text-[#111111] align-top whitespace-nowrap">Tentativas</td>
-                      <td class="py-2.5">Reprocessamentos automáticos em caso de falha</td>
-                    </tr>
-                    <tr class="border-b border-[#F5F5F5]">
-                      <td class="py-2.5 pr-4 font-medium text-[#111111] align-top whitespace-nowrap">Dados enviados</td>
-                      <td class="py-2.5">O conteúdo exato transformado e enviado ao destino</td>
-                    </tr>
-                    <tr>
-                      <td class="py-2.5 pr-4 font-medium text-[#111111] align-top whitespace-nowrap">Resposta do destino</td>
-                      <td class="py-2.5">Retorno do ERP, sucesso ou detalhe do erro</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-              <p>Quando o ERP recusa um cadastro, a mensagem de erro dele aparece no registro. Isso encurta a conversa entre a sua TI, o fornecedor do ERP e a nossa equipe.</p>
-            </div>
-          </details>
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">Por quanto tempo o histórico fica disponível?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>90 dias, com o conteúdo completo de cada execução: o que foi recebido da origem, o que foi enviado ao destino e o que o ERP respondeu. Dentro desse período, qualquer execução pode ser reprocessada manualmente.</p>
-            </div>
-          </details>
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">Por que uma plataforma, e não um desenvolvimento avulso?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>Porque integração não é um projeto que termina. Ela roda todo dia, e todo dia alguma coisa pode dar errado do outro lado: o ERP fora do ar, uma credencial que expira, um campo obrigatório que mudou, uma coleção com volume três vezes maior que o normal.</p>
-              <p>Um desenvolvimento sob encomenda resolve o dia da entrega. Depois disso, quando algo falha, é preciso encontrar quem escreveu aquilo e esperar disponibilidade.</p>
-              <p>Com a plataforma, o que continua depois da entrega é o que está incluso na mensalidade: execução contínua, painel com o status de cada sincronização, histórico de 90 dias com o que foi enviado e o que o ERP respondeu, reprocessamento automático e manual, alertas de falha e suporte.</p>
-              <p><strong class="text-[#111111] font-semibold">Na prática, isso significa que a integração não depende de uma pessoa específica.</strong> Nem da sua equipe, que muda, nem da nossa. Ela é um serviço em operação, não um entregável que alguém deixou na sua empresa.</p>
-            </div>
-          </details>
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">Quem monitora a integração no dia a dia?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>A infraestrutura é gerenciada pela equipe da Integra Moda, com a plataforma disponível 24 horas por dia, 7 dias por semana.</p>
-              <p>Do lado do cliente, cada plano inclui usuários com acesso ao painel de monitoramento, que também recebem os alertas de falha por e-mail: 1 no Essencial, 3 no Padrão e 9 no Avançado. Usuário adicional custa R$ 49 por mês. A ideia é que a sua equipe descubra um problema pelo alerta, não pela reclamação de quem estava esperando o cadastro.</p>
-            </div>
-          </details>
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">Como os dados da minha empresa são tratados?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>Os dados em trânsito são transmitidos sob conexão segura (HTTPS/TLS), com credenciais próprias de cada cliente. A plataforma trata apenas os dados estritamente necessários para executar as integrações contratadas, e o conteúdo de cada execução fica retido por 90 dias.</p>
-              <p>Os dados trafegados são de desenvolvimento de produto: insumos, fichas técnicas, custos e cadastros.</p>
-              <p>Uma distinção importante: a Integra Moda é responsável pelos dados que trafegam pela plataforma. Os dados que ficam armazenados dentro do seu PLM e do seu ERP seguem as políticas de privacidade e segurança dos respectivos fornecedores desses sistemas.</p>
-            </div>
-          </details>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- COMERCIAL -->
-    <section id="comercial" class="py-14 md:py-20 border-b border-[#E5E5E5]">
-      <div class="max-w-3xl mx-auto px-4 md:px-8">
-        <p class="text-[11px] text-[#AF0914] font-semibold tracking-wide uppercase mb-3">Comercial</p>
-        <h2 class="text-[24px] md:text-[30px] font-bold leading-[1.2] tracking-tight text-[#111111] mb-8">
-          Como funciona a cobrança.
-        </h2>
-
-        <div class="space-y-0 border-t border-[#E5E5E5]">
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">Quanto custa?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>Depende do plano. São três, com mensalidade fixa e sem custo de implantação:</p>
-              <ul class="space-y-2">
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span><strong class="text-[#111111] font-semibold">Essencial, R$ 390 por mês:</strong> os cadastros do ERP chegam à Coleção Moda. 1 usuário e 2.000 requisições por mês</span></li>
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span><strong class="text-[#111111] font-semibold">Padrão, R$ 590 por mês:</strong> os dois sentidos, com a peça aprovada indo para o ERP e o código voltando para a Coleção Moda. 3 usuários e 5.000 requisições por mês</span></li>
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span><strong class="text-[#111111] font-semibold">Avançado, R$ 690 por mês:</strong> o cadastro completo da peça no ERP, com acesso por MCP. 9 usuários e 10.000 requisições por mês</span></li>
-              </ul>
-              <p>Todos incluem a implantação, plataforma 24h, histórico de 90 dias, alertas de falha por e-mail, marcas ilimitadas e suporte de segunda a sexta. A mensalidade começa a contar na assinatura, e o contrato mínimo é de 24 meses.</p>
-              <p>O que fica fora dos três planos entra como Sob Medida, contratado junto com qualquer plano e com orçamento próprio para o seu escopo.</p>
-              <p>Usuário adicional: R$ 49 por mês, em qualquer plano. Detalhes em <a href="index.html#precos" class="text-[#AF0914] font-medium">Preços</a>.</p>
-              <p>Esses valores são por empresa. Marcas são ilimitadas dentro do mesmo CNPJ, mas cada CNPJ tem contrato, plano e mensalidade próprios.</p>
-            </div>
-          </details>
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">A mensalidade da Integra Moda cobre o PLM Coleção Moda?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>Não. São contratos separados, com empresas diferentes.</p>
-              <p>A Integra Moda é a camada de integração entre o PLM Coleção Moda e o seu ERP. O PLM Coleção Moda é um produto de outra empresa, com mensalidades, taxas e condições próprias, definidas por ela. Somos parceiros comerciais, e não temos ingerência sobre a política de preços deles.</p>
-              <p>O mesmo vale para o seu ERP: licenças e módulos são contratados diretamente com o fornecedor do sistema.</p>
-              <p>Ou seja, para operar a integração a sua empresa precisa ter contrato ativo com a Coleção Moda, com o seu ERP e com a Integra Moda. O que cobramos cobre apenas a nossa parte.</p>
-            </div>
-          </details>
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">Vocês cobram por hora?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>Não. A implantação está incluída na mensalidade do plano, e o que fica fora dos planos é orçado por escopo, como Sob Medida.</p>
-              <p>O que a sua empresa contrata é um resultado em produção: a integração funcionando, com prazo, testes, homologação, aceite e garantia. O risco de o trabalho render mais ou menos horas do que o previsto é nosso, não seu.</p>
-              <p>A tarifa de hora técnica existe, mas se aplica apenas a serviços adicionais depois da implantação: ajustes pontuais, atendimentos fora do escopo contratado e alterações pedidas após a aprovação do documento de mapeamento. Sempre com aprovação prévia da sua empresa, nunca como surpresa na fatura.</p>
-            </div>
-          </details>
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">Existe custo de implantação?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>Não. A implantação está incluída em todos os planos: levantamento, mapeamento de campos, desenvolvimento, testes, homologação e a documentação técnica entregue no aceite.</p>
-              <p>Você paga só a mensalidade do plano escolhido, a partir da assinatura.</p>
-            </div>
-          </details>
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">Posso começar com poucas integrações e ampliar depois?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>Sim. Muitas empresas começam pelo Essencial, que traz os cadastros do ERP para a Coleção Moda, e sobem para o Padrão ou o Avançado quando querem enviar a peça para o ERP. Você pode subir de plano a qualquer momento, e o valor novo vale a partir da mensalidade seguinte. Mudar para um plano menor é possível depois dos 24 meses de contrato, sem multa, com aviso de 30 dias.</p>
-              <p>O que for pedido fora do plano e do mapeamento aprovado é tratado conforme o tamanho:</p>
-              <ul class="space-y-2">
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>Ajuste pontual, como incluir um campo: hora técnica vigente, sempre com aprovação prévia da sua empresa</span></li>
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>Fluxo que não está em nenhum plano, como ordem de produção, pedido ou estoque: Sob Medida, com orçamento próprio</span></li>
-              </ul>
-            </div>
-          </details>
-
-          <details id="requisicoes" class="border-b border-[#E5E5E5] group scroll-mt-28">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">O que conta como uma requisição no limite do plano?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>Cada plano tem um limite mensal de requisições: 2.000 no Essencial, 5.000 no Padrão e 10.000 no Avançado. Até 20% acima do limite, você recebe só um aviso por e-mail. Acima de 20%, o excedente inteiro é cobrado a R$ 49 a cada 1.000 requisições, no mês seguinte. A regra é a mesma nos três planos.</p>
-              <p>Uma requisição é uma execução completa de integração: um evento recebido do PLM, ou uma ida ao ERP para buscar dados.</p>
-              <p>Quantas chamadas técnicas acontecem dentro dessa execução não importa para a contagem. Um produto que precisa de dezenas de chamadas ao ERP para ser cadastrado, com grade, cores e estrutura, continua sendo uma requisição.</p>
-              <p><strong class="text-[#111111] font-semibold">Reprocessamento não consome requisição</strong>, nem o automático nem o manual. Se o ERP estiver fora do ar e a integração precisar tentar várias vezes, isso não entra na sua conta. Você não paga pela falha da plataforma nem pela indisponibilidade de terceiros.</p>
-            </div>
-          </details>
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">E se eu passar do limite de requisições?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>Nada para de funcionar. A integração continua rodando normalmente.</p>
-              <ul class="space-y-2">
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>Até 20% acima do limite do plano: só um aviso por e-mail, sem cobrança</span></li>
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>Acima de 20%: R$ 49 a cada 1.000 requisições, calculado sobre todo o excedente e cobrado no mês seguinte</span></li>
-                <li class="flex gap-3"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#AF0914" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-none mt-[4px]"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span>Acima de 20% por dois meses seguidos: sugerimos o plano seguinte, sem obrigação de trocar</span></li>
-              </ul>
-              <p>O painel mostra o consumo, então não existe surpresa no fechamento da fatura.</p>
-            </div>
-          </details>
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">A integração tem garantia?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>Sim, enquanto o contrato estiver ativo. A correção de defeitos da integração está incluída na mensalidade, sem prazo de garantia separado.</p>
-              <p>Não há limite de ciclos de correção: enquanto houver defeito, ele é corrigido. Considera-se defeito o comportamento divergente do documento de mapeamento aprovado no levantamento.</p>
-              <p>Se a Coleção Moda ou o fornecedor do seu ERP mudar a API, a adaptação da integração está incluída na mensalidade. Já a troca de ERP é uma integração nova, contratada como Sob Medida.</p>
-            </div>
-          </details>
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">Existe prazo mínimo de contrato?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>Sim. O contrato mínimo é de 24 meses, contados da assinatura. É o que permite incluir a implantação na mensalidade, sem cobrar por ela à parte.</p>
-              <p>Se a sua empresa decidir sair antes, há multa de 20% sobre as mensalidades que faltam até o fim do prazo. A multa não se aplica quando a saída decorre da descontinuação da API da Coleção Moda ou do seu ERP pelos respectivos fornecedores.</p>
-              <p>Depois dos 24 meses, a sua empresa pode cancelar ou mudar para um plano menor quando quiser, sem multa, com aviso de 30 dias.</p>
-              <p>Subir de plano pode ser feito a qualquer momento, e o valor novo passa a valer a partir da mensalidade seguinte.</p>
-              <p>Vale considerar o efeito prático: sem o plano ativo, as integrações deixam de ser executadas e os cadastros voltam a ser feitos manualmente nos dois sistemas.</p>
-            </div>
-          </details>
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">O que acontece se a mensalidade atrasar?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>A parcela em atraso fica sujeita a multa de 2%, juros de 1% ao mês e correção monetária pelo IGP-M/FGV.</p>
-              <p>A partir daí existem dois marcos, e eles são bem diferentes entre si:</p>
-              <div class="overflow-x-auto">
-                <table class="w-full text-[13px] mt-1">
-                  <tbody class="text-[#555555]">
-                    <tr class="border-b border-[#F0F0F0]">
-                      <td class="py-3 pr-4 font-semibold text-[#111111] align-top whitespace-nowrap">Após 10 dias</td>
-                      <td class="py-3 leading-[1.7]">As integrações são suspensas. Nenhuma sincronização é executada até a regularização. O acesso à plataforma continua: a sua equipe entra normalmente e consulta o histórico do que já foi processado.</td>
-                    </tr>
-                    <tr>
-                      <td class="py-3 pr-4 font-semibold text-[#111111] align-top whitespace-nowrap">Após 90 dias</td>
-                      <td class="py-3 leading-[1.7]">O contrato é rescindido automaticamente, todos os acessos são bloqueados e todos os dados da sua empresa mantidos na plataforma Integra Moda são removidos em definitivo.</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-              <p><strong class="text-[#111111] font-semibold">O marco de 90 dias é um ponto sem retorno.</strong> A remoção é definitiva e irrecuperável, e alcança o histórico de execuções, os registros de workflows, os logs e os payloads processados. Não existe reativação: voltar a operar significa nova contratação, com novo mapeamento e nova implantação. Se houver qualquer dado que a sua empresa queira preservar, ele precisa ser extraído antes desse prazo.</p>
-              <p>Uma delimitação importante: isso vale apenas para os dados que estão sob responsabilidade da Integra Moda. Os cadastros e o conteúdo que ficam dentro do PLM Coleção Moda e do seu ERP não são afetados, porque não estão na nossa plataforma e seguem as políticas dos respectivos fornecedores.</p>
-              <p>Vale entender o efeito prático da suspensão dos 10 dias antes que ela aconteça: com as integrações paradas, os dados deixam de fluir entre o PLM e o seu ERP, e os cadastros voltam a ser feitos manualmente nos dois sistemas. Como isso costuma cair no meio do desenvolvimento de uma coleção, a interrupção pesa mais do que o valor da parcela.</p>
-              <p>O vencimento é todo dia 10, e o pagamento pode ser feito por depósito bancário, PIX ou boleto.</p>
-            </div>
-          </details>
-
-          <details class="border-b border-[#E5E5E5] group">
-            <summary class="flex items-start justify-between gap-4 py-5">
-              <span class="text-[15px] font-medium text-[#111111] leading-snug">Como funciona o suporte?</span>
-              <span class="faq-icon inline-flex text-[#AF0914] flex-shrink-0 mt-[3px]" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3v10M3 8h10"/></svg></span>
-            </summary>
-            <div class="pb-6 text-[14px] leading-[1.8] text-[#555555] space-y-3">
-              <p>Suporte técnico incluso no plano, por e-mail ou telefone, de segunda a sexta, das 08:00 às 12:00 e das 14:00 às 18:00.</p>
-              <p><strong class="text-[#111111] font-semibold">A primeira resposta técnica acontece em até 1 dia útil</strong>, contada a partir do registro do chamado dentro desse horário. Chamado aberto fora dele começa a contar no primeiro dia útil seguinte.</p>
-              <p>Não há prazo fixo de resolução, porque cada problema tem natureza e complexidade diferentes. Depois do diagnóstico inicial, informamos o andamento e o prazo estimado.</p>
-              <p>Vale notar a diferença entre as duas coisas: a plataforma processa integrações 24 horas por dia, 7 dias por semana. O atendimento humano é que é de segunda a sexta, em horário comercial.</p>
-              <p>Boa parte das dúvidas de operação é respondida pelo próprio painel, que mostra o que foi enviado e o que o ERP respondeu, sem precisar abrir chamado.</p>
-            </div>
-          </details>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- CTA FINAL -->
-    <section class="py-16 md:py-24 bg-[#F7F7F7] border-b border-[#E5E5E5]">
-      <div class="max-w-3xl mx-auto px-4 md:px-8 text-center">
-        <h2 class="text-[28px] md:text-[38px] font-bold leading-[1.15] tracking-tight text-[#111111] mb-6">
-          Ficou alguma dúvida?
-        </h2>
-        <p class="text-[15px] md:text-[16px] leading-[1.75] text-[#666666] mb-10 max-w-xl mx-auto">
-          O conjunto exato de possibilidades depende do que o seu ERP disponibiliza. Em uma conversa, levantamos o seu cenário e dizemos com clareza o que é possível.
-        </p>
-        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-10">
-          <a href="mailto:contato@setbox.com.br" class="w-full sm:w-auto text-[14px] bg-[#AF0914] text-white px-6 py-3 rounded-[6px] hover:bg-[#8C0710] transition-colors font-semibold">
-            Falar com a equipe por e-mail
-          </a>
-          <a href="integracoes.html" class="inline-block py-3 text-[14px] text-[#666666] hover:text-[#111111] transition-colors font-medium">
-            Ver as possibilidades de integração
-          </a>
-        </div>
-        <div class="flex flex-wrap items-center justify-center gap-3 md:gap-6 text-[13px] text-[#666666]">
-          <a href="mailto:contato@setbox.com.br" class="inline-block py-3 hover:text-[#AF0914] transition-colors">contato@setbox.com.br</a>
-          <span class="hidden sm:inline">·</span>
-          <a href="https://wa.me/5541999073688" target="_blank" rel="noopener" class="inline-block py-3 hover:text-[#111111] transition-colors">(41) 99907-3688</a>
-          <span class="hidden sm:inline">·</span>
-          <span>integramoda.com.br</span>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- Footer -->
-  <footer class="bg-[#111111]">
-    <div class="max-w-5xl mx-auto px-4 md:px-8 py-10 md:py-14">
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
-        <div class="col-span-2 md:col-span-1">
-          <a href="index.html"><img src="assets/logo-horizontal-dark.svg" alt="Integra Moda" width="2088" height="614" loading="lazy" class="h-11 w-auto"></a>
-        </div>
-        <div>
-          <p class="text-[12px] font-semibold text-white mb-3">Produto</p>
-          <ul class="space-y-0.5">
-            <li><a href="index.html#como-funciona" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Como funciona</a></li>
-            <li><a href="integracoes.html" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Integrações</a></li>
-            <li><a href="index.html#erps" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">ERPs suportados</a></li>
-            <li><a href="index.html#precos" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Preços</a></li>
-            <li><a href="faq.html" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Perguntas frequentes</a></li>
-          </ul>
-        </div>
-        <div>
-          <p class="text-[12px] font-semibold text-white mb-3">Clientes</p>
-          <ul class="space-y-0.5">
-            <li><a href="https://app.integramoda.com.br" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Entrar na plataforma</a></li>
-            <li><a href="mailto:contato@setbox.com.br" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Suporte</a></li>
-          </ul>
-        </div>
-        <div>
-          <p class="text-[12px] font-semibold text-white mb-3">Empresa</p>
-          <ul class="space-y-0.5">
-            <li><a href="https://setbox.com.br" target="_blank" rel="noopener" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Setbox</a></li>
-            <li><a href="mailto:contato@setbox.com.br" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Contato</a></li>
-            <li><a href="privacidade.html" class="inline-flex items-center min-h-[44px] md:min-h-0 md:py-1.5 text-[13px] text-[#A8A8A8] hover:text-white transition-colors">Política de privacidade</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="mt-10 pt-6 border-t border-[#2A2A2A] flex flex-col md:flex-row md:items-center md:justify-between gap-4">
-        <a href="https://setbox.com.br" target="_blank" rel="noopener" class="flex items-center min-h-[44px] gap-2.5 text-[12px] text-[#888888] hover:text-white transition-colors self-start md:self-auto">Um produto <img src="assets/setbox-lockup-escuro.svg" alt="Setbox" class="h-5 w-auto" width="1284" height="380"></a>
-        <p class="text-[12px] leading-[1.7] text-[#888888] md:text-right">© 2026 Setbox Serviços Digitais · SETBOX INFORMATICA LTDA · CNPJ 08.889.601/0001-09<br>Av. Carneiro Leão, 563 - Zona 01, Maringá / PR - 87014-010</p>
+      <dl class="carimbo">
+        <div><dt>Projeto</dt><dd>Integra Moda</dd></div>
+        <div><dt>Documento</dt><dd>Ficha B · Perguntas frequentes</dd></div>
+        <div><dt>Integra</dt><dd>Coleção Moda · ERP</dd></div>
+        <div><dt>Responsável</dt><dd>Setbox · Maringá / PR</dd></div>
+      </dl>
+      <div class="rod-base">
+        <a class="produto" href="https://setbox.com.br" target="_blank" rel="noopener">Um produto <img src="assets/setbox-lockup-escuro.svg" alt="Setbox" width="1284" height="380" loading="lazy"></a>
+        <p class="rod-legal">© 2026 Setbox Serviços Digitais · SETBOX INFORMATICA LTDA · CNPJ <span class="m">08.889.601/0001-09</span><br>Av. Carneiro Leão, 563 - Zona 01, Maringá / PR - 87014-010</p>
       </div>
     </div>
   </footer>
-
   <script>
-    function abrirPerguntaDoLink() {
-      if (!location.hash) return;
-      var alvo = document.getElementById(location.hash.slice(1));
-      if (alvo && alvo.tagName === 'DETAILS') {
-        alvo.open = true;
-        alvo.scrollIntoView({ block: 'start' });
-      }
-    }
-    window.addEventListener('hashchange', abrirPerguntaDoLink);
-    abrirPerguntaDoLink();
-  </script>
-
-  <script>
-    (function() {
+    (function () {
+      var nav = document.getElementById('site-nav');
       var menu = document.getElementById('nav-menu');
       var toggle = document.getElementById('nav-toggle');
-      function setMenu(open) {
-        menu.classList.toggle('hidden', !open);
-        toggle.setAttribute('aria-expanded', String(open));
-        toggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+      var hero = nav.hasAttribute('data-nav-sobre-hero') ? document.querySelector('[data-nav-hero]') : null;
+      var faixa = 160, claro = [232, 235, 230], escuro = [31, 36, 48];
+      function limitar(v) { return Math.min(Math.max(v, 0), 1); }
+      function atualizar() {
+        var p = 1;
+        if (hero) p = limitar((window.scrollY - (hero.offsetHeight - nav.offsetHeight - faixa)) / faixa);
+        if (!menu.hidden) p = 1;
+        var t = p >= 0.5 ? 1 : 0;
+        var cor = claro.map(function (c, i) { return Math.round(c + (escuro[i] - c) * t); });
+        // The layers skip the mid-grey band at the moment the text flips, so the links
+        // never sit on a background where neither text color reaches AA.
+        var camada = p < 0.5 ? p * 0.7 : 0.6 + (p - 0.5) * 0.8;
+        nav.style.setProperty('--nav-p', camada.toFixed(3));
+        nav.style.setProperty('--nav-t', t.toFixed(3));
+        nav.style.setProperty('--nav-fg', 'rgb(' + cor.join(', ') + ')');
       }
-      toggle.addEventListener('click', function() {
-        setMenu(menu.classList.contains('hidden'));
+      var pedido = false;
+      function agendar() {
+        if (pedido) return;
+        pedido = true;
+        requestAnimationFrame(function () { pedido = false; atualizar(); });
+      }
+      function abrirMenu(aberto) {
+        menu.hidden = !aberto;
+        toggle.setAttribute('aria-expanded', String(aberto));
+        toggle.setAttribute('aria-label', aberto ? 'Fechar menu' : 'Abrir menu');
+        if (aberto) menu.querySelector('a').focus();
+        atualizar();
+      }
+      toggle.addEventListener('click', function () { abrirMenu(menu.hidden); });
+      menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { abrirMenu(false); }); });
+      document.addEventListener('keydown', function (e) {
+        if (e.key !== 'Escape' || menu.hidden) return;
+        abrirMenu(false);
+        toggle.focus();
       });
-      menu.addEventListener('click', function(e) {
-        if (e.target.closest('a')) setMenu(false);
+      document.addEventListener('click', function (e) {
+        if (!menu.hidden && !nav.contains(e.target)) abrirMenu(false);
       });
-      document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape' && !menu.classList.contains('hidden')) { setMenu(false); toggle.focus(); }
+      window.addEventListener('scroll', agendar, { passive: true });
+      window.addEventListener('resize', function () {
+        if (window.innerWidth >= 768 && !menu.hidden) abrirMenu(false);
+        agendar();
       });
+      atualizar();
     })();
   </script>
+<script>
+  function abrirPerguntaDoLink() {
+    if (!location.hash) return;
+    var alvo = document.getElementById(location.hash.slice(1));
+    if (alvo && alvo.tagName === 'DETAILS') {
+      alvo.open = true;
+      alvo.scrollIntoView({ block: 'start', behavior: 'instant' });
+    }
+  }
+  window.addEventListener('hashchange', abrirPerguntaDoLink);
+  abrirPerguntaDoLink();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(abrirPerguntaDoLink);
+</script>
 </body>
 </html>

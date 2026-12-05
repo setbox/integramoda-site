@@ -2,147 +2,223 @@
 name: Integra Moda
 description: Integração entre a Coleção Moda e o seu ERP, um produto Setbox.
 colors:
-  setbox-red: "#AF0914"
-  setbox-red-deep: "#8C0710"
-  signal-red: "#FB0D1C"
-  hero-red: "#E10C19"
-  blush-tint: "#FEE7E8"
-  blush-line: "#FEC3C6"
-  dark-blush: "#FF8A91"
-  success-green: "#16794A"
-  success-tint: "#E3F4EA"
-  graphite: "#111111"
-  paper: "#FAFAFA"
-  surface: "#FFFFFF"
-  quiet-surface: "#F7F7F7"
-  ink-secondary: "#555555"
-  ink-muted: "#666666"
-  ink-on-dark: "#A8A8A8"
-  hairline: "#E5E5E5"
-  hairline-soft: "#F0F0F0"
-  control-border: "#D4D4D4"
+  signal-green: "#3FA110"
+  signal-green-night: "#6ECB3B"
+  button-green: "#2A6E0B"
+  button-green-night: "#2E7A0C"
+  green-tint: "#EDF1EB"
+  ink: "#1F2430"
+  ink-secondary: "#5B6472"
+  outline: "#87908A"
+  divider: "#E2E6E0"
+  surface: "#F5F7F4"
+  light-grid: "#EEF1EC"
+  paper: "#FFFFFF"
+  night: "#12161C"
+  night-grid: "#1E252E"
+  night-surface: "#171C24"
+  night-divider: "#2A313B"
+  night-outline: "#69737F"
+  night-ink: "#E8EBE6"
+  night-ink-secondary: "#9BA3AE"
+  night-lead: "#B7BEC7"
+  footer: "#0E1116"
+  success-tint: "#E7F3EC"
+  success-ink: "#145F3B"
+  success-dot: "#16794A"
+  success-tint-night: "#12291F"
+  success-ink-night: "#5ED196"
+  success-dot-night: "#4FC285"
 typography:
   display:
-    fontFamily: "Manrope, system-ui, -apple-system, sans-serif"
-    fontSize: "50px"
-    fontWeight: 800
-    lineHeight: 1.08
-    letterSpacing: "-0.03em"
-  headline:
-    fontFamily: "Manrope, system-ui, -apple-system, sans-serif"
-    fontSize: "38px"
-    fontWeight: 700
-    lineHeight: 1.15
-    letterSpacing: "-0.025em"
-  display-sm:
-    fontFamily: "Manrope, system-ui, -apple-system, sans-serif"
-    fontSize: "38px"
-    fontWeight: 800
-    lineHeight: 1.08
-    letterSpacing: "-0.03em"
-  page-title:
-    fontFamily: "Manrope, system-ui, -apple-system, sans-serif"
-    fontSize: "48px"
-    fontWeight: 800
-    lineHeight: 1.1
-    letterSpacing: "-0.03em"
-  headline-sm:
-    fontFamily: "Manrope, system-ui, -apple-system, sans-serif"
-    fontSize: "26px"
-    fontWeight: 700
-    lineHeight: 1.2
-    letterSpacing: "-0.025em"
-  price:
-    fontFamily: "Manrope, system-ui, -apple-system, sans-serif"
-    fontSize: "40px"
-    fontWeight: 800
-    lineHeight: 1.1
-    letterSpacing: "-0.025em"
-  title-lg:
-    fontFamily: "Manrope, system-ui, -apple-system, sans-serif"
-    fontSize: "20px"
-    fontWeight: 700
-    lineHeight: 1.3
-  title:
-    fontFamily: "Manrope, system-ui, -apple-system, sans-serif"
-    fontSize: "15px"
+    fontFamily: "'Exo 2', sans-serif"
+    fontSize: "72px"
     fontWeight: 600
-    lineHeight: 1.4
+    lineHeight: 1.02
+    letterSpacing: "-0.025em"
+  page-title:
+    fontFamily: "'Exo 2', sans-serif"
+    fontSize: "58px"
+    fontWeight: 600
+    lineHeight: 1.05
+    letterSpacing: "-0.02em"
+  headline:
+    fontFamily: "'Exo 2', sans-serif"
+    fontSize: "44px"
+    fontWeight: 600
+    lineHeight: 1.1
+    letterSpacing: "-0.02em"
+  title:
+    fontFamily: "'Exo 2', sans-serif"
+    fontSize: "22px"
+    fontWeight: 600
+    lineHeight: 1.25
+    letterSpacing: "-0.02em"
+  display-min:
+    fontFamily: "'Exo 2', sans-serif"
+    fontSize: "42px"
+    fontWeight: 600
+    lineHeight: 1.02
+    letterSpacing: "-0.025em"
+  page-title-min:
+    fontFamily: "'Exo 2', sans-serif"
+    fontSize: "36px"
+    fontWeight: 600
+    lineHeight: 1.05
+    letterSpacing: "-0.02em"
+  headline-alt:
+    fontFamily: "'Exo 2', sans-serif"
+    fontSize: "46px"
+    fontWeight: 600
+    lineHeight: 1.08
+    letterSpacing: "-0.02em"
+  headline-alt-min:
+    fontFamily: "'Exo 2', sans-serif"
+    fontSize: "32px"
+    fontWeight: 600
+    lineHeight: 1.1
+    letterSpacing: "-0.02em"
+  headline-sm:
+    fontFamily: "'Exo 2', sans-serif"
+    fontSize: "38px"
+    fontWeight: 600
+    lineHeight: 1.12
+    letterSpacing: "-0.02em"
+  headline-min:
+    fontFamily: "'Exo 2', sans-serif"
+    fontSize: "30px"
+    fontWeight: 600
+    lineHeight: 1.15
+    letterSpacing: "-0.02em"
+  title-lg:
+    fontFamily: "'Exo 2', sans-serif"
+    fontSize: "28px"
+    fontWeight: 600
+    lineHeight: 1.2
+    letterSpacing: "-0.02em"
+  title-md:
+    fontFamily: "'Exo 2', sans-serif"
+    fontSize: "24px"
+    fontWeight: 600
+    lineHeight: 1.2
+    letterSpacing: "-0.02em"
+  title-sm:
+    fontFamily: "'Exo 2', sans-serif"
+    fontSize: "20px"
+    fontWeight: 600
+    lineHeight: 1.25
+    letterSpacing: "-0.02em"
+  lead:
+    fontFamily: "Nunito, system-ui, sans-serif"
+    fontSize: "18px"
+    fontWeight: 400
+    lineHeight: 1.6
+  body:
+    fontFamily: "Nunito, system-ui, sans-serif"
+    fontSize: "16px"
+    fontWeight: 400
+    lineHeight: 1.65
+  body-sm:
+    fontFamily: "Nunito, system-ui, sans-serif"
+    fontSize: "15px"
+    fontWeight: 400
+    lineHeight: 1.6
   body-lg:
-    fontFamily: "Manrope, system-ui, -apple-system, sans-serif"
+    fontFamily: "Nunito, system-ui, sans-serif"
     fontSize: "17px"
     fontWeight: 400
-    lineHeight: 1.7
-  body:
-    fontFamily: "Manrope, system-ui, -apple-system, sans-serif"
-    fontSize: "15px"
+    lineHeight: 1.65
+  lead-max:
+    fontFamily: "Nunito, system-ui, sans-serif"
+    fontSize: "20px"
     fontWeight: 400
-    lineHeight: 1.8
-  body-sm:
-    fontFamily: "Manrope, system-ui, -apple-system, sans-serif"
+    lineHeight: 1.6
+  small:
+    fontFamily: "Nunito, system-ui, sans-serif"
     fontSize: "14px"
     fontWeight: 400
-    lineHeight: 1.6
+    lineHeight: 1.55
+  meta:
+    fontFamily: "Nunito, system-ui, sans-serif"
+    fontSize: "12px"
+    fontWeight: 600
+    lineHeight: 1.5
+  micro:
+    fontFamily: "Nunito, system-ui, sans-serif"
+    fontSize: "11px"
+    fontWeight: 700
+    lineHeight: 1.4
   caption:
-    fontFamily: "Manrope, system-ui, -apple-system, sans-serif"
+    fontFamily: "Nunito, system-ui, sans-serif"
     fontSize: "13px"
     fontWeight: 400
-    lineHeight: 1.6
-  meta:
-    fontFamily: "Manrope, system-ui, -apple-system, sans-serif"
-    fontSize: "12px"
+    lineHeight: 1.5
+  code:
+    fontFamily: "'IBM Plex Mono', ui-monospace, monospace"
+    fontSize: "13px"
     fontWeight: 400
-    lineHeight: 1.6
-  label:
-    fontFamily: "Manrope, system-ui, -apple-system, sans-serif"
-    fontSize: "11px"
+    fontFeature: "'tnum'"
+  price:
+    fontFamily: "'IBM Plex Mono', ui-monospace, monospace"
+    fontSize: "40px"
     fontWeight: 600
-    letterSpacing: "0.025em"
+    fontFeature: "'tnum'"
 rounded:
+  tick: "1px"
+  bar: "2px"
+  chip: "4px"
   control: "6px"
-  card: "12px"
+  card: "8px"
   pill: "9999px"
 spacing:
-  gutter-mobile: "16px"
-  gutter: "32px"
-  card-gap: "20px"
+  gutter: "24px"
+  container: "1200px"
   card-padding: "28px"
-  section-mobile: "64px"
-  section: "96px"
+  section: "104px"
+  nav-height: "72px"
 components:
   button-primary:
-    backgroundColor: "{colors.setbox-red}"
-    textColor: "{colors.surface}"
+    backgroundColor: "{colors.button-green}"
+    textColor: "{colors.paper}"
     rounded: "{rounded.control}"
-    padding: "12px 24px"
+    padding: "0 22px"
+    height: "48px"
   button-primary-hover:
-    backgroundColor: "{colors.setbox-red-deep}"
-  button-hero:
-    backgroundColor: "{colors.hero-red}"
-    textColor: "{colors.surface}"
+    backgroundColor: "{colors.ink}"
+  button-primary-night:
+    backgroundColor: "{colors.button-green-night}"
+    textColor: "{colors.paper}"
     rounded: "{rounded.control}"
-    padding: "12px 24px"
-  button-hero-hover:
-    backgroundColor: "{colors.setbox-red}"
+    height: "48px"
   button-secondary:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.graphite}"
+    backgroundColor: "{colors.paper}"
+    textColor: "{colors.ink}"
     rounded: "{rounded.control}"
-    padding: "12px 16px"
+    padding: "0 22px"
+    height: "48px"
+  button-secondary-night:
+    backgroundColor: "{colors.night}"
+    textColor: "{colors.night-ink}"
+    rounded: "{rounded.control}"
+    height: "48px"
   card:
-    backgroundColor: "{colors.surface}"
+    backgroundColor: "{colors.paper}"
     rounded: "{rounded.card}"
     padding: "{spacing.card-padding}"
+  card-night:
+    backgroundColor: "{colors.night-surface}"
+    textColor: "{colors.night-ink}"
+    rounded: "{rounded.card}"
   badge-success:
     backgroundColor: "{colors.success-tint}"
-    textColor: "{colors.success-green}"
+    textColor: "{colors.success-ink}"
     rounded: "{rounded.pill}"
-    padding: "2px 8px"
-  badge-failure:
-    backgroundColor: "{colors.blush-tint}"
-    textColor: "{colors.setbox-red}"
+    padding: "3px 10px"
+  badge-success-night:
+    backgroundColor: "{colors.success-tint-night}"
+    textColor: "{colors.success-ink-night}"
     rounded: "{rounded.pill}"
-    padding: "2px 8px"
+    padding: "4px 10px"
 ---
 
 # Design System: Integra Moda
@@ -151,158 +227,141 @@ components:
 
 **Creative North Star: "A Ficha Técnica"**
 
-The site reads like a well-made production document: everything measured, aligned and labeled, with nothing added for decoration. A technical sheet earns trust by being exact, and so does this page. Hierarchy comes from type weight, size and generous space; surfaces are flat, separated by hairlines; the Setbox red marks only what the reader should act on or notice.
+The site is drawn like a production document from a fashion studio, built on the Planta stylebook. Dark covers on a fine 32px grid open every page like the cover of a technical drawing; inside, light paper carries the content, and the technical-sheet vocabulary does the ornament: mono labels that number each section, dimension lines with arrowheads, item codes beside every catalog row, a stamp ("carimbo") that signs the footer. Nothing is decoration for its own sake: each mark says where you are or what an item is.
 
-The palette is light paper and graphite, with one dark moment at each end of the home: the graphite hero, where the product screenshot sits tilted in perspective, and the graphite footer. Between them the page stays calm and bright, alternating paper (`#FAFAFA`) and quiet surface (`#F7F7F7`) bands so long content keeps its rhythm without heavy dividers.
+The home hero shows the product instead of a screenshot: an interactive technical sheet (REF. 1007, vestido midi, with its BOM and the steps Aprovada, Convertida, No ERP, Código de volta) that flips between "Para o ERP" and "Do ERP". Its values are illustrative and say so.
 
-The visual identity follows the Setbox brand: Integra Moda is an endorsed Setbox product, and "Um produto Setbox" with the Setbox lockup closes the hero and the footer.
+Since 2026-12-04 this system replaced the previous Setbox-red look (Manrope, red accent, grafite hero with a 3D screenshot). Integra Moda stays an endorsed Setbox product: "Um produto Setbox" keeps the red Setbox lockup.
 
 **Key Characteristics:**
-- Flat surfaces, hairline borders, no shadows anywhere.
-- One accent: Setbox red, used on calls to action, list markers, section labels and links.
-- Manrope throughout, extra bold and tightly tracked for headlines, regular for reading.
-- Real product evidence (screenshots of the app) instead of illustration.
-- Wide container, narrow measure: content sits in a 1024px column, running text stays near 62 characters per line.
+- Dark grid covers, light paper content, one dark block per page at most besides the cover and footer.
+- Green as signal, never as decoration: the dashed strip, progress bars, the recommended plan's top border, the current nav item.
+- Exo 2 for headings, Nunito for reading, IBM Plex Mono for every code, number and label.
+- Technical-sheet marks: section labels, dimension lines, item codes, the footer stamp.
+- Flat: hairlines and tonal surfaces, no shadows.
 
 ## Colors
 
-Paper and graphite carry the page; Setbox red carries intent.
+Graphite ink on white paper, a night palette for covers, and a green that marks only what matters.
 
 ### Primary
-- **Setbox Red** (setbox-red): calls to action, list markers (check and arrow icons), section labels, inline links and the active nav item. The only color that means "act here".
-- **Setbox Red Deep** (setbox-red-deep): hover state of red buttons.
-- **Hero Red** (hero-red): the call to action on the graphite hero and on dark blocks, where Setbox Red reads too dim; its hover drops to Setbox Red.
-- **Signal Red** (signal-red): the logo, small icons and the hover border of cards. Bright enough to signal, too bright for text or button fills.
-
-### Secondary
-- **Blush Tint** (blush-tint) and **Blush Line** (blush-line): the background and border of red badges ("Falha", "Base") and of rare callout rules.
-- **Dark Blush** (dark-blush): section label and icon color on graphite blocks, where Setbox Red would fail contrast.
-- **Success Green** on **Success Tint**: the "Disponível" and "Sucesso" badges.
+- **Signal Green** (signal-green): the dashed strip, progress bars, the recommended plan's top border, the current-page underline in the nav, highlight rules. At most one strong green per screen; never body text on white.
+- **Signal Green Night** (signal-green-night): the same role on dark backgrounds, where Signal Green is too dim.
+- **Button Green** (button-green): primary buttons and inline links on light backgrounds; hover goes to Ink.
+- **Button Green Night** (button-green-night): primary buttons on dark backgrounds.
+- **Green Tint** (green-tint): the recommended column in the comparison grid.
 
 ### Neutral
-- **Graphite** (graphite): primary text, the home hero, the footer, the "Recomendado" plan border and the Sob Medida block.
-- **Paper** (paper): page background.
-- **Surface** (surface): cards and plan cards, sitting on paper or quiet surface.
-- **Quiet Surface** (quiet-surface): alternating section bands ("Como funciona", contact).
-- **Ink Secondary** (ink-secondary): body copy and supporting paragraphs.
-- **Ink Muted** (ink-muted): captions, table headers, small notes. The lightest text allowed on a light background.
-- **Ink on Dark** (ink-on-dark): body copy on the graphite hero and footer links.
-- **Hairline** (hairline) and **Hairline Soft** (hairline-soft): section dividers, card borders, rows inside cards.
-- **Control Border** (control-border): outline of secondary buttons.
+- **Ink** (ink): primary text, the graphite logo, button hover.
+- **Ink Secondary** (ink-secondary): supporting text, table headers, ficha labels. The lightest text allowed on white.
+- **Outline** (outline): secondary button border and the 40px rule after ficha labels. Never text.
+- **Divider** (divider) and **Surface** (surface): card borders, table rows, light bands. **Light Grid** (light-grid) draws the optional 16px grid on light bands.
+- **Paper** (paper): page and card background.
+- **Night** (night), **Night Grid** (night-grid), **Night Surface** (night-surface), **Night Divider** (night-divider), **Night Outline** (night-outline): covers, dark blocks and their cards, dividers and outlines.
+- **Night Ink**, **Night Ink Secondary**, **Night Lead**: text on dark, secondary text on dark, lead paragraphs on covers.
+- **Footer** (footer): the footer background, one step darker than Night.
+
+### Status
+- **Success** badges: Success Ink on Success Tint with a Success Dot on light; Success Ink Night on Success Tint Night with Success Dot Night on dark. Used for "Disponível" and "Sucesso".
 
 ### Named Rules
-**The One Voice Rule.** Setbox red is the only accent. Never introduce a second hue for emphasis; status colors appear only inside badges.
+**The One Green Rule.** One strong green per screen. If two green elements compete, one of them becomes Ink.
 
-**The Muted Floor Rule.** On paper or white, no text lighter than Ink Muted (`#666666`). `#888888` fails AA there and is allowed only on the graphite footer.
+**The Night Floor Rule.** Text on Night never goes below Night Ink Secondary; text on white never below Ink Secondary.
 
 ## Typography
 
-**Display Font:** Manrope (with system-ui, -apple-system, sans-serif)
-**Body Font:** Manrope (same stack)
+**Display Font:** Exo 2, weight 600 (with sans-serif)
+**Body Font:** Nunito (with system-ui, sans-serif)
+**Label/Mono Font:** IBM Plex Mono 400 and 600, tabular numbers
 
-**Character:** A single geometric sans doing every job. Extra bold with negative tracking it feels assertive and modern at headline size; at regular weight it stays open and easy for long Portuguese paragraphs. Weights 400 to 800 are loaded.
+**Character:** Exo 2 brings a technical, slightly engineered voice to headings; Nunito keeps long Portuguese text soft and readable; Plex Mono is the drafting hand that writes codes, measures and prices. All three are self-hosted (`assets/fonts/`).
 
 ### Hierarchy
-Sizes step up at breakpoints in pairs (mobile, then `sm`/`md`). The frontmatter holds the anchor of each role; the ranges below are the responsive steps in use.
-
-- **Display** (800, 38px mobile, 44px `sm`, 50px `md`, line-height 1.08, tracking -0.03em): the home hero headline only.
-- **Page title** (800, 32px, 40px, 48px): the h1 of inner pages.
-- **Headline** (700, 28/30px mobile to 38/42px desktop, line-height 1.15, tight tracking): full-width section headings, centered.
-- **Headline small** (700, 22px to 32px, line-height 1.2 to 1.25): two-column section headings and inner-page h2.
-- **Price** (800, 40px, tight tracking): plan prices, followed by a muted "/mês".
-- **Title large** (700, 20px to 28px): plan names and the Sob Medida heading.
-- **Title** (600, 15px): card and block headings.
-- **Body large** (400, 16px to 17px, line-height 1.7): intro paragraphs under a heading.
-- **Body** (400, 15px, line-height 1.8): paragraphs, capped near 62ch.
-- **Body small** (400, 14px, line-height 1.5 to 1.6): lists, cards, conditions.
-- **Caption** (400, 13px): figure captions, notes, table cells.
-- **Meta** (400 to 600, 12px): footer, catalog cross-references.
-- **Label** (600, 11px, uppercase, slight tracking): section labels above headings, in Setbox red on light backgrounds and Dark Blush on graphite.
-
-Headings use balanced wrapping and paragraphs use `text-wrap: pretty`, so no line ends with a lone word.
+- **Display** (600, clamp 42px to 72px, line-height 1.02, -0.025em): the home hero headline.
+- **Page title** (600, clamp 36px to 58px): the h1 of inner pages.
+- **Headline** (600, clamp 30px to 44px, -0.02em, balanced): section headings.
+- **Title** (600, 18px to 24px): card, plan and block headings.
+- **Lead** (400, clamp 15px to 20px): cover subtitles, in Night Lead on dark.
+- **Body** (400, 16px, line-height 1.65): paragraphs, capped near 62ch. Lists and table cells at 15px.
+- **Caption** (400, 12px to 13px): figure captions, notes, footer text.
+- **Code / label** (Plex Mono 400, 13px): ficha labels, item codes, dimension-line text, numbers in tables.
+- **Price** (Plex Mono 600, 40px, tabular): plan prices.
 
 ### Named Rules
-**The Measure Rule.** Running text never spans the full container: keep it near 62ch even when the column is wider.
+**The Mono Means Data Rule.** Plex Mono is for codes, numbers, measures and the ficha labels. Never for prose or buttons.
 
 ## Layout
 
-A single centered column of 1024px (`max-w-5xl`) with a 16px gutter on mobile and 32px from tablet up. Sections stack vertically with 64px of padding on mobile and 96px on desktop, separated by a hairline and sometimes by alternating Quiet Surface bands.
+A 1200px container with 24px side padding. Sections breathe at about 104px vertical padding on desktop and 64px on mobile. Every page opens with a dark grid cover under a 72px fixed header (the cover pads its top by the header height); the home cover holds text on the left and the interactive sheet on the right, inner covers hold the h1 with the page index (or the document stamp, on Privacidade) on the right.
 
-Feature sections use two columns with a 64px gap from 768px up (text beside a screenshot) and stack below it. Card groups use a three-column grid with a 20px gap from 640px or 1024px up. Pricing uses three equal columns from 1024px, with the recommended plan last.
+Two-column layouts stack below 768px. The FAQ groups use a sticky group title on the left and questions on the right; Privacidade uses a sticky side index. Long catalog tables collapse into stacked rows on mobile. Every anchor target has `scroll-margin-top: 88px` so it lands under the header.
 
-The home hero fills the first screen on desktop (`100svh`): text on the left, the app screenshot on the right in 3D perspective (`rotateY(-16deg) rotateX(6deg) rotateZ(-2deg)`), 230% of its column wide and bleeding off the right and bottom edges. Below 1024px the screenshot stacks under the text, flat.
-
-Inner pages open with a centered intro band on Quiet Surface, followed by an in-page index: sticky under the main nav on integracoes.html (one horizontally scrolling row on mobile, with the current section marked in Setbox red), static on faq.html.
-
-Every tappable element is at least 44px tall on mobile, including footer links, in-page index links and the contact strip.
+Every tappable element is at least 44px tall on mobile, buttons 48px.
 
 ## Elevation & Depth
 
-Flat by doctrine. Depth comes from tonal bands (paper, quiet surface, white cards, graphite blocks) and 1px hairlines, never from shadows. The only dimensional moment is the hero screenshot's perspective tilt, which reads as an object, not as elevation.
+Flat. Depth comes from the jump between night covers and white paper, from Surface bands and from 1px dividers. No shadows anywhere.
+
+The header is the only layered element: a dark glass layer (Night at 35% with a 12px blur) and a white layer (white at 92%) cross-fade as the cover scrolls away. The layers skip the mid-grey band at the moment the text flips from Night Ink to Ink, so the links keep AA contrast during the whole transition.
 
 ### Named Rules
-**The No-Shadow Rule.** No `box-shadow` anywhere. Hover on cards changes the border to Signal Red; it never lifts the card.
+**The No-Shadow Rule.** No `box-shadow`. Emphasis is a border, a tint or a green rule, never a lift.
 
 ## Shapes
 
-Two radii only: 6px for every control (buttons, the "Recomendado" tag) and 12px for every container (cards, plan cards, screenshot frames, dark blocks). Badges are full pills. Borders are 1px hairlines; the recommended plan alone gets a 2px graphite border.
+Two radii carry the system: 6px for controls (buttons, tabs), 8px for containers (cards, tables, stamps, the hero sheet). Badges are pills. Small marks use their own micro radii: 1px on the dashes of the green strip, 2px on progress bars, 4px on small code chips. Borders are 1px Divider (Night Divider on dark). Accent borders are 4px Signal Green: on top of the recommended plan card and on the left of the single highlight note per page.
 
 ## Components
 
 ### Buttons
-- **Shape:** gently rounded (6px).
-- **Primary:** Setbox Red fill, white semibold 14px text, 12px by 24px padding. Hover deepens to Setbox Red Deep.
-- **Hero / dark block:** Hero Red fill on graphite; hover drops to Setbox Red. On the Sob Medida block the button is an outline (white at 40%) so it does not compete with the recommended plan.
-- **Secondary:** white fill, Control Border outline, graphite text; hover turns the border graphite.
-- **Text link CTA:** "Ver como funciona" style, no fill, medium weight, at least 44px tall.
+- **Shape:** 6px radius, 48px tall (40px in the header).
+- **Primary:** Button Green, white bold 16px text; hover Ink.
+- **Primary on dark:** Button Green Night; hover Button Green.
+- **Secondary:** white with an Outline border and Ink text; on dark, transparent with a Night Outline border and Night Ink text. Hover darkens the border to the text color.
+- **Labels:** one label per behavior. "Falar com a equipe" goes to the contact section; a button that opens the mail client says "por e-mail"; plan buttons say "Quero o Essencial/Padrão/Avançado".
 
-### Cards / Containers
-- **Corner Style:** 12px.
-- **Background:** white on paper or quiet surface.
-- **Shadow Strategy:** none (see Elevation & Depth).
-- **Border:** 1px Hairline. The Signal Red hover border belongs only to cards that hold an action (plan cards); informational cards stay still.
-- **Internal Padding:** 24px mobile, 28px desktop. Rows inside a card are divided by Hairline Soft.
-- **Step icon tile:** a 28px tile with 6px radius leads each "Como funciona" step: the Coleção Moda logo, the Integra Moda icon, and a graphite tile with "ERP" in white for the third actor.
+### Ficha label
+A mono line (13px, Ink Secondary) followed by a 40px Outline rule, placed before a section heading and outside the `h2`, `aria-hidden`. Home: "Ficha 02 · Como funciona"; Integrações A.00 to A.08; FAQ B.00 to B.06; Privacidade C.00 to C.08.
+
+### Item codes
+One prefix per kind of object, identical on every page: E01-E16 (ERP to PLM items), S01-S13 (PLM to ERP items), T01-T03 (third parties), R01-R05 (routines), M1-M6 (moments), N1-N3 (notes), C01-C12 (ERP connectors), F1-F3 (steps of "Como funciona"), §1-§4 (pricing conditions). Codes sit in Plex Mono, Button Green on light, and are `aria-hidden` when they only decorate a heading.
+
+### Dimension line (cota)
+A thin line with arrowhead terminals and mono text in the middle ("Coleção Moda → ERP"), used above sheets and tables to say what is being measured. Decorative and `aria-hidden`.
+
+### Hero technical sheet
+A Night Surface card with an 8px radius: header with REF and a success badge, three fact cells, a BOM table with mono quantities, and four step bars that turn Signal Green Night. Two tabs (`role="tab"`, arrow keys, Home/End) switch between "Para o ERP" and "Do ERP". Legend "Dados ilustrativos" underneath.
 
 ### Pricing
-- **Plan cards:** three equal columns from 1024px, the recommended plan last with a 2px graphite border and a "Recomendado" tag.
-- **Mobile summary:** below 1024px a compact table above the cards compares the three plans side by side (monthly price, users, requests, direction), so the comparison survives the stacked layout.
-- **Conditions block:** a white card right under the plans, left-aligned 14px text in two columns, listing the contract term, the separate Coleção Moda token, the request limit with a worked example, and additional users. Commitments are never left in small centered print.
+- **Plan cards:** "Tamanho P/M/G", Plex Mono prices, users and requests in a small definition grid, one button each. The recommended plan (Avançado, last) has the 4px green top border and the "Recomendado" seal.
+- **Comparison grid:** every plan item in rows, P/M/G in columns with a check icon or a dash plus visually hidden "Incluído"/"Não incluído", grouped by direction, the G column tinted. The header row sticks under the nav while scrolling; on mobile the columns shrink and a legend "P = Essencial · M = Padrão · G = Avançado" sits above the table.
+- **Condições:** §1 to §4 in a card right after the grid, never small centered print.
+- **Sob Medida:** a dark grid block with a secondary button.
 
-### Calls to action
-- One label per behavior. "Falar com a equipe" leads to the home contact section (`#contato`). A button that opens the mail client says so: "Falar com a equipe por e-mail", "Avaliar o meu cenário por e-mail". Plan buttons stay "Quero o [plano]".
-- Arrows inside buttons and links are inline SVG, never the "→" character.
-
-### Badges
-- **Style:** full pill, 11px semibold, 2px by 8px padding.
-- **Variants:** Success Green on Success Tint ("Disponível", "Sucesso"), Setbox Red on Blush Tint ("Falha"), blue on light blue ("Em breve"), muted on light gray ("Fluxo").
-
-### Lists
-- **Markers:** inline 16px SVG icons in Setbox red, 2px stroke: a check for included items, an arrow for steps and options, a plus for Sob Medida extras. Never Unicode glyphs.
+### Catalog tables
+Code (Plex Mono, Button Green), item (bold) and description columns, grouped by section with a Surface group row; the description column is held near 75ch on desktop. On mobile each row stacks.
 
 ### Navigation
-- **Inner pages:** sticky light bar (56px), logo left, links at 14px, "Entrar" muted, red CTA right; active page link in Setbox red.
-- **Home:** fixed bar, glass over the graphite hero (graphite at 35% with backdrop blur, white text), fading to solid Paper with graphite text as the hero scrolls out.
-- **Mobile:** links collapse into a 44px hamburger that opens a stacked menu; tapping a link or pressing Esc closes it. On the home, an open menu forces the solid bar.
+- **Header:** fixed, 72px, white logo on the dark glass over the cover, graphite logo on white after it; the logos cross-fade. A page whose first section is dark marks the nav with `data-nav-sobre-hero` and the cover with `data-nav-hero`; a page without it starts white.
+- **Links:** 15px semibold Nunito; current page marked with a 2px Signal Green underline.
+- **Mobile:** a 44px toggle opens a white panel with 48px rows and the CTA as a full-width button; it closes on link tap, Esc and click outside, and forces the white header while open.
 
-### Product Screenshot Frame
-The signature component: a 12px-radius frame with a light browser chrome strip (three gray dots and the app address), holding a real app screenshot. On the hero it tilts in perspective; elsewhere it sits flat beside text, with a short caption below.
-
-On the desktop hero a second, flat frame sits in front of the tilted workflow list: the execution of a real piece (REF-1007, vestido midi em viscose, Alto Verão 2027), framed by a 6px graphite border that separates it from the white screenshot behind without a shadow. It puts the fashion piece, not the log list, at the front of the first screen.
+### Footer and carimbo
+Footer background, white logo, three link columns, and a four-cell stamp (Projeto, Documento, Integra, Responsável) in mono labels with Night Divider hairlines, then "Um produto Setbox" and the legal line.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** keep Setbox red as the single accent, on actions, markers, labels and links.
-- **Do** separate surfaces with 1px hairlines and tonal bands instead of shadows.
-- **Do** use 6px radius on controls and 12px on containers, nothing in between.
-- **Do** cap running text near 62ch and keep secondary text at `#666666` or darker on light backgrounds.
-- **Do** show the real product (app screenshots) rather than illustrations or stock imagery.
-- **Do** give every image explicit width and height, and lazy-load anything below the fold.
+- **Do** open every page with the dark grid cover and close it with the carimbo.
+- **Do** number sections with ficha labels and give catalog items their codes.
+- **Do** keep one strong green per screen and use it to point, not to decorate.
+- **Do** write codes, numbers and prices in Plex Mono with tabular figures.
+- **Do** keep AA contrast in every header state and 44px touch targets on mobile.
 
 ### Don't:
-- **Don't** add shadows, glows or lifted hover states.
-- **Don't** use Signal Red for small text or as a button fill.
-- **Don't** use Unicode glyphs (→, ✓) as list markers or icons.
-- **Don't** use `#888888` or lighter for text on paper or white.
-- **Don't** introduce a second typeface or a second accent color.
+- **Don't** add shadows or lifted hover states.
+- **Don't** put an uppercase kicker above a heading; the ficha label is the only line above it.
+- **Don't** use Signal Green or Outline for text on white.
+- **Don't** reintroduce the red accent or Manrope; red belongs only to the Setbox lockup and the icons.
+- **Don't** use Unicode glyphs (→, ✓) as icons; draw them as inline SVG.

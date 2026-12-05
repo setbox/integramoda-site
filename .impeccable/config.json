@@ -4,40 +4,103 @@
     "ignoreFiles": [],
     "ignoreValues": [
       {
-        "rule": "flat-type-hierarchy",
+        "rule": "border-accent-on-rounded",
         "value": "*",
         "files": [
           "index.html"
         ],
-        "createdAt": "2026-12-04T21:56:11.701Z",
-        "reason": "Claude: static scan does not run Tailwind CDN, so headings fall back to 16px; rendered check in Chrome measured h1 48-50px, h2 26-42px vs 15-16px body"
+        "createdAt": "2026-12-04T23:43:31.862Z",
+        "reason": "Owner-approved redesign (Planta + ficha técnica, 2026-12-04): the recommended plan card carries a 4px green top border by design"
       },
       {
-        "rule": "flat-type-hierarchy",
+        "rule": "side-tab",
         "value": "*",
         "files": [
-          "faq.html"
+          "index.html"
         ],
-        "createdAt": "2026-12-04T21:56:11.738Z",
-        "reason": "Claude: static scan does not run Tailwind CDN, so headings fall back to 16px; rendered check in Chrome measured h1 48-50px, h2 26-42px vs 15-16px body"
+        "createdAt": "2026-12-04T23:43:31.891Z",
+        "reason": "Owner-approved redesign (Planta + ficha técnica, 2026-12-04): highlight note with 4px green left rule comes from the approved artboard"
       },
       {
-        "rule": "flat-type-hierarchy",
+        "rule": "side-tab",
         "value": "*",
         "files": [
           "integracoes.html"
         ],
-        "createdAt": "2026-12-04T21:56:11.775Z",
-        "reason": "Claude: static scan does not run Tailwind CDN, so headings fall back to 16px; rendered check in Chrome measured h1 48-50px, h2 26-42px vs 15-16px body"
+        "createdAt": "2026-12-04T23:43:31.921Z",
+        "reason": "Owner-approved redesign (Planta + ficha técnica, 2026-12-04): highlight note with 4px green left rule comes from the approved artboard"
       },
       {
-        "rule": "flat-type-hierarchy",
+        "rule": "repeating-stripes-gradient",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-04T23:43:31.951Z",
+        "reason": "Owner-approved redesign (Planta + ficha técnica, 2026-12-04): the dashed green strip and the 32px night grid are the Planta stylebook motifs"
+      },
+      {
+        "rule": "codex-grid-background",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-04T23:43:31.982Z",
+        "reason": "Owner-approved redesign (Planta + ficha técnica, 2026-12-04): the dashed green strip and the 32px night grid are the Planta stylebook motifs"
+      },
+      {
+        "rule": "repeating-stripes-gradient",
+        "value": "*",
+        "files": [
+          "integracoes.html"
+        ],
+        "createdAt": "2026-12-04T23:43:32.012Z",
+        "reason": "Owner-approved redesign (Planta + ficha técnica, 2026-12-04): the dashed green strip and the 32px night grid are the Planta stylebook motifs"
+      },
+      {
+        "rule": "codex-grid-background",
+        "value": "*",
+        "files": [
+          "integracoes.html"
+        ],
+        "createdAt": "2026-12-04T23:43:32.041Z",
+        "reason": "Owner-approved redesign (Planta + ficha técnica, 2026-12-04): the dashed green strip and the 32px night grid are the Planta stylebook motifs"
+      },
+      {
+        "rule": "repeating-stripes-gradient",
+        "value": "*",
+        "files": [
+          "faq.html"
+        ],
+        "createdAt": "2026-12-04T23:43:32.070Z",
+        "reason": "Owner-approved redesign (Planta + ficha técnica, 2026-12-04): the dashed green strip and the 32px night grid are the Planta stylebook motifs"
+      },
+      {
+        "rule": "codex-grid-background",
+        "value": "*",
+        "files": [
+          "faq.html"
+        ],
+        "createdAt": "2026-12-04T23:43:32.103Z",
+        "reason": "Owner-approved redesign (Planta + ficha técnica, 2026-12-04): the dashed green strip and the 32px night grid are the Planta stylebook motifs"
+      },
+      {
+        "rule": "repeating-stripes-gradient",
         "value": "*",
         "files": [
           "privacidade.html"
         ],
-        "createdAt": "2026-12-04T21:56:11.812Z",
-        "reason": "Claude: static scan does not run Tailwind CDN, so headings fall back to 16px; rendered check in Chrome measured h1 48-50px, h2 26-42px vs 15-16px body"
+        "createdAt": "2026-12-04T23:43:32.132Z",
+        "reason": "Owner-approved redesign (Planta + ficha técnica, 2026-12-04): the dashed green strip and the 32px night grid are the Planta stylebook motifs"
+      },
+      {
+        "rule": "codex-grid-background",
+        "value": "*",
+        "files": [
+          "privacidade.html"
+        ],
+        "createdAt": "2026-12-04T23:43:32.161Z",
+        "reason": "Owner-approved redesign (Planta + ficha técnica, 2026-12-04): the dashed green strip and the 32px night grid are the Planta stylebook motifs"
       }
     ]
   }

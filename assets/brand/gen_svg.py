@@ -82,22 +82,22 @@ class Face:
         return sum(p.x_advance * s for p in poss) + track * (len(poss) - 1)
 
 
-def mark_group(tx, ty, target):
+def mark_group(tx, ty, target, color=RED):
     src = open(MARK_SVG).read()
     vb = float(re.search(r'viewBox="0 0 ([\d.]+)', src).group(1))
     transform = re.search(r'<g transform="([^"]+)"', src).group(1)
     paths = re.findall(r'<path d="([^"]+)"', src)
     k = target / vb
-    inner = ''.join(f'<path fill="{RED}" d="{d}"/>' for d in paths)
+    inner = ''.join(f'<path fill="{color}" d="{d}"/>' for d in paths)
     return (f'<g transform="translate({tx} {ty}) scale({k:.6f}) {transform}">{inner}</g>')
 
 
-def build(out, name_color, with_text=True):
+def build(out, name_color, with_text=True, accent=RED):
     bold = Face('Bold')
 
     if not with_text:
         w = h = M
-        body = mark_group(0, 0, M)
+        body = mark_group(0, 0, M, accent)
     else:
         text_w = bold.width(NAME, SIZE_NAME, TRACK_NAME)
         w = int(PAD + M + GAP + text_w + PAD)
@@ -109,10 +109,10 @@ def build(out, name_color, with_text=True):
         highlight = NAME.index('Moda')
 
         mark = M * MARK_SCALE
-        body = mark_group(PAD + (M - mark) / 2, PAD + (M - mark) / 2, mark)
+        body = mark_group(PAD + (M - mark) / 2, PAD + (M - mark) / 2, mark, accent)
         body += ''.join(bold.run(
             NAME, SIZE_NAME, TRACK_NAME, tx, base_n,
-            lambda c: RED if c >= highlight else name_color)[0])
+            lambda c: accent if c >= highlight else name_color)[0])
 
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" '
            f'width="{w}" height="{h}" fill="none">{body}</svg>')
@@ -124,3 +124,7 @@ if __name__ == '__main__':
     build(f'{ASSETS}/logo-simbolo.svg', None, with_text=False)
     build(f'{ASSETS}/logo-horizontal.svg', '#000000')
     build(f'{ASSETS}/logo-horizontal-dark.svg', '#FFFFFF')
+    # Neutral (single-color) lockups used by the site since the 2026-12-04 redesign:
+    # white on dark backgrounds (nav, footer), graphite on light backgrounds.
+    build(f'{ASSETS}/logo-horizontal-branco.svg', '#FFFFFF', accent='#FFFFFF')
+    build(f'{ASSETS}/logo-horizontal-grafite.svg', '#1F2430', accent='#1F2430')
