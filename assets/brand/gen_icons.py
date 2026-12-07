@@ -11,6 +11,7 @@ ICONS = f'{ASSETS}/favicon'
 
 RED = '#FB0D1C'
 WHITE = '#FFFFFF'
+NIGHT = '#12161C'
 RADIUS = 0.22
 
 
@@ -36,9 +37,9 @@ def svg(size, body):
             f'width="{size}" height="{size}">{body}</svg>')
 
 
-def icon_svg(size=1024, inset=0.72, rounded=True):
+def icon_svg(size=1024, inset=0.72, rounded=True, bg_color=NIGHT):
     r = f' rx="{size * RADIUS:.1f}"' if rounded else ''
-    bg = f'<rect width="{size}" height="{size}"{r} fill="{RED}"/>'
+    bg = f'<rect width="{size}" height="{size}"{r} fill="{bg_color}"/>'
     return svg(size, bg + mark_group(size, inset, WHITE))
 
 
@@ -96,7 +97,7 @@ def main():
 
     write(f'{ASSETS}/icon.svg', icon_svg())
     write(f'{ASSETS}/logo-simbolo.svg', symbol_svg())
-    write(f'{ASSETS}/logo-simbolo-invertido.svg', icon_svg(rounded=False))
+    write(f'{ASSETS}/logo-simbolo-invertido.svg', icon_svg(rounded=False, bg_color=RED))
     write(f'{ASSETS}/safari-pinned-tab.svg', symbol_svg(fill='#000000'))
 
     write(f'{tmp}/maskable.svg', icon_svg(inset=0.56, rounded=False))
@@ -122,7 +123,7 @@ def main():
          f'{ICONS}/favicon-48x48.png', f'{ROOT}/favicon.ico'], check=True)
     print('favicon.ico')
 
-    subprocess.run(['magick', f'{ROOT}/apple-touch-icon.png', '-background', RED,
+    subprocess.run(['magick', f'{ROOT}/apple-touch-icon.png', '-background', NIGHT,
                     '-alpha', 'remove', '-alpha', 'off',
                     f'{ROOT}/apple-touch-icon.png'], check=True)
 

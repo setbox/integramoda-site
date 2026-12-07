@@ -90,8 +90,12 @@ browserconfig - e por isso mora em `assets/favicon/`. Se mudar de lugar, mude no
 - Fundo claro: `logo-horizontal.svg`. Fundo escuro: `logo-horizontal-dark.svg`.
 - **Site, desde o redesenho de 04/12/2026:** logo neutro, numa cor só. `logo-horizontal-branco.svg`
   (símbolo e nome em `#FFFFFF`) sobre fundo escuro, no menu e no rodapé; `logo-horizontal-grafite.svg`
-  (`#1F2430`) sobre fundo claro. A versão com o vermelho segue valendo para ícones, favicons e
-  material fora do site. O lockup "Um produto Setbox" continua com o vermelho da Setbox.
+  (`#1F2430`) sobre fundo claro. O lockup "Um produto Setbox" continua com o vermelho da Setbox.
+- **Ícones, desde 07/12/2026:** símbolo branco sobre o fundo noite `#12161C` (`NIGHT` no
+  `gen_icons.py`): `icon.svg`, favicons, android-chrome, maskable, apple-touch e mstile. A cor do
+  tema no manifest, no `browserconfig.xml` e nas metas do `<head>` é a mesma `#12161C`.
+- A versão com o vermelho segue valendo para material fora do site: `logo-horizontal.svg`,
+  `logo-horizontal-dark.svg`, `logo-simbolo.svg` e `logo-simbolo-invertido.svg`.
 - Contexto pequeno (≤32px) ou avatar: `icon.svg` ou `logo-simbolo-invertido.svg`.
 - O texto do lockup já está em curvas - não depende da Manrope instalada em lugar nenhum.
 - O lockup tem **uma linha só**. A assinatura `PLM · ERP` saiu da arte em 11/09/2026 - quando ela for necessária, entra como texto ao lado da marca, não dentro dela.
