@@ -80,8 +80,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #3F
 #site-nav .nav-camada-vidro,#site-nav .nav-camada-solida{position:absolute;inset:0;z-index:-1;pointer-events:none}
 #site-nav .nav-camada-vidro{background-color:rgba(18,22,28,0.35);opacity:calc(1 - var(--nav-p))}
 #site-nav .nav-camada-solida{background-color:rgba(255,255,255,0.92);opacity:var(--nav-p)}
-#site-nav,#site-nav .burger{transition:color .18s ease-out}
-#site-nav .logo-claro,#site-nav .logo-escuro,#site-nav .nav-camada-vidro,#site-nav .nav-camada-solida{transition:opacity .18s ease-out}
+#site-nav .logo-claro,#site-nav .logo-escuro{transition:opacity .18s ease-out}
+#site-nav:has(#nav-menu:not([hidden])) .nav-camada-solida{background-color:#FFFFFF}
+.pular{position:absolute;left:16px;top:-200px;z-index:60;padding:12px 16px;border-radius:6px;background:#FFFFFF;color:#1F2430;font-weight:700}
+.pular:focus{top:12px}
+.volta-indice{display:none}
+@media (max-width: 767px){.volta-indice{position:fixed;right:16px;bottom:16px;z-index:40;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:9999px;border:1px solid #69737F;background:#1F2430;color:#FFFFFF;font-weight:700;font-size:14px;text-decoration:none;opacity:0;visibility:hidden;transition:opacity .18s ease-out,visibility .18s}.volta-indice.on{opacity:1;visibility:visible}.volta-indice:hover{color:#FFFFFF;background:#12161C}}
 #site-nav .logo-claro{opacity:calc(1 - var(--nav-t))}
 #site-nav .logo-escuro{position:absolute;left:0;top:50%;transform:translateY(-50%);opacity:var(--nav-t)}
 #nav-menu[hidden]{display:none}
@@ -195,7 +199,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #3F
 }
 .cota{position:relative;height:14px;border-left:1px solid #87908A;border-right:1px solid #87908A}
 .cota::before{content:"";position:absolute;left:0;right:0;top:7px;border-top:1px solid #87908A}
-.cota span{position:absolute;left:50%;top:0;transform:translateX(-50%);padding:0 8px;white-space:nowrap;background:var(--bg,#FFF);font:11px/14px 'IBM Plex Mono',monospace;color:#5B6472}
+.cota span{position:absolute;left:50%;top:0;transform:translateX(-50%);display:inline-flex;align-items:center;gap:6px;padding:0 8px;white-space:nowrap;background:var(--bg,#FFF);font:11px/14px 'IBM Plex Mono',monospace;color:#5B6472}
 .notas{padding:72px 0;background:#F5F7F4;border-bottom:1px solid #E2E6E0}
 .notas-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1px;background:#E2E6E0;border:1px solid #E2E6E0;border-radius:8px;overflow:hidden}
 .notas-g > div{background:#FFF;padding:24px;display:flex;flex-direction:column;gap:8px}
@@ -209,7 +213,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #3F
 .impl p{margin:0;font-size:15px;line-height:1.65;color:#5B6472;max-width:62ch}
 .banner{border-radius:8px;padding:40px;display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center;justify-content:space-between}
 .banner > div{flex:1 1 480px;min-width:0}
-.banner h2{font-size:30px;margin-bottom:10px}
+.banner h2{font-size:30px;line-height:1.15;margin-bottom:10px}
 .banner p{margin:0;font-size:16px;line-height:1.65;color:#B7BEC7;max-width:62ch}
 .passos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
 .passo-h{display:flex;justify-content:space-between;align-items:center;gap:12px}
@@ -226,16 +230,18 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #3F
 .planilha{border:1px solid #E2E6E0;border-radius:8px;padding:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px 56px;align-items:center}
 .planilha h2{font-size:28px;line-height:1.2}
 .planilha p{margin:0;font-size:16px;line-height:1.65;color:#5B6472;max-width:62ch}
-.escala{display:flex;flex-direction:column;gap:16px;background:#FFF;border:1px solid #E2E6E0;border-radius:8px;padding:24px;min-width:0}
+.escala{display:flex;flex-direction:column;gap:16px;background:#FFF;border-radius:8px;padding:24px;min-width:0}
 .escala-t{font-size:13px;font-weight:600;color:#5B6472}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips span{font-size:13px;border:1px solid #87908A;border-radius:6px;padding:4px 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0;padding:0;list-style:none}
+.chips li{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:#1F2430}
+.chips li::before{content:"";width:10px;height:10px;border-radius:2px;background:var(--c);box-shadow:inset 0 0 0 1px #87908A}
 .escala p{font-size:15px;line-height:1.6}
 @media (max-width: 479px){.banner,.planilha,.mapa{padding:24px}.impl{padding:20px}}
 
   </style>
 </head>
 <body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
   <nav id="site-nav" aria-label="Principal" data-nav-sobre-hero style="--nav-p: 0; --nav-t: 0; --nav-fg: rgb(232, 235, 230)">
     <div class="nav-camada-vidro" aria-hidden="true"></div>
     <div class="nav-camada-solida" aria-hidden="true"></div>
@@ -277,7 +283,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #3F
     <p class="intro">Este é o catálogo das possibilidades de integração entre o PLM Coleção Moda e o ERP da sua empresa. Cada implantação é desenvolvida sob medida, e o conjunto que se aplica ao seu caso é definido no levantamento, antes de qualquer compromisso de escopo.</p>
     <div class="btns"><a class="b1 bn" href="mailto:contato@setbox.com.br">Avaliar o meu cenário por e-mail</a><a class="b2 b2n" href="#avaliacao">Como funciona a avaliação</a></div>
   </div>
-  <nav class="indice" aria-label="Índice da página">
+  <nav class="indice" id="indice" aria-label="Índice da página">
     <div class="indice-h"><span>Índice da ficha · folha 01/01</span><span class="m">37 possibilidades</span></div>
     <a href="#partida"><span class="m c">A.01</span><span>Por onde começar</span><span class="m n">3 blocos</span></a><a href="#inbound"><span class="m c">A.02</span><span>Do ERP para o PLM</span><span class="m n">16 possibilidades</span></a><a href="#outbound"><span class="m c">A.03</span><span>Do PLM para o ERP</span><span class="m n">13 possibilidades</span></a><a href="#terceiros"><span class="m c">A.04</span><span>Além do ERP</span><span class="m n">3 possibilidades</span></a><a href="#automacoes"><span class="m c">A.05</span><span>Automações internas</span><span class="m n">5 automações</span></a><a href="#momentos"><span class="m c">A.06</span><span>Quando cada integração acontece</span><span class="m n">6 momentos</span></a><a href="#avaliacao"><span class="m c">A.07</span><span>Como avaliamos o seu cenário</span><span class="m n">6 passos</span></a>
   </nav>
@@ -304,7 +310,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #3F
 <p class="lead">Dados que saem do ERP e passam a estar disponíveis dentro do PLM Coleção Moda, sem ninguém redigitar. Nas linhas abaixo, insumo abrange tanto materiais, ou seja, tecidos e matérias-primas, quanto aviamentos.</p>
 </div>
 <p class="nota-faq">Insumo também percorre o caminho inverso. Se na sua empresa o material e a composição nascem no PLM e precisam chegar ao ERP, os itens correspondentes estão em <a href="#outbound">Do PLM para o ERP</a>: insumos do produto, pré-cadastro de insumo e consumo. A direção de cada um é escolhida no levantamento.</p>
-<div class="cota" aria-hidden="true" style="--bg: #F5F7F4"><span>ERP → Coleção Moda · 16 possibilidades</span></div>
+<div class="cota" aria-hidden="true" style="--bg: #F5F7F4"><span>ERP <svg width="12" height="8" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 4h11M8 1l3 3-3 3"/></svg> Coleção Moda · 16 possibilidades</span></div>
 <div class="lista"><table><thead><tr><th scope="col" class="cc">Cód.</th><th scope="col" class="it">Item</th><th scope="col" class="d">O que faz</th></tr></thead><tbody><tr class="grp"><td colspan="3"><div><b>Insumos</b><span class="m">6 itens</span></div></td></tr><tr><td class="cc">E01</td><th class="it" scope="row">Materiais</th><td class="d">Tecidos e matérias-primas cadastrados no ERP aparecem automaticamente no PLM, com código, descrição, composição e demais atributos, prontos para uso nas fichas técnicas.</td></tr><tr><td class="cc">E02</td><th class="it" scope="row">Aviamentos</th><td class="d">Mesma lógica aplicada ao outro tipo de insumo: botões, zíperes, etiquetas, linhas e demais aviamentos.</td></tr><tr><td class="cc">E03</td><th class="it" scope="row">Preços de insumo</th><td class="d">Custos de materiais e aviamentos são atualizados periodicamente, mantendo os cálculos de custo da coleção sempre baseados no valor atual do ERP.</td></tr><tr><td class="cc">E04</td><th class="it" scope="row">Estoque de insumo</th><td class="d">Saldo e situação do insumo, por exemplo disponível ou sazonal, ficam visíveis para quem está desenvolvendo a peça. Evita escolher material indisponível e descobrir isso só na produção.</td></tr><tr><td class="cc">E05</td><th class="it" scope="row">Imagens de insumo</th><td class="d">A imagem cadastrada no ERP é anexada ao insumo no PLM, facilitando a escolha pela equipe de criação.</td></tr><tr><td class="cc">E06</td><th class="it" scope="row">Reservas de insumo</th><td class="d">Reservas de material feitas no ERP ficam visíveis para a equipe de desenvolvimento.</td></tr><tr class="grp"><td colspan="3"><div><b>Cadastros base</b><span class="m">6 itens</span></div></td></tr><tr><td class="cc">E07</td><th class="it" scope="row">Fornecedores</th><td class="d">A lista de fornecedores cadastrada no ERP é replicada no PLM, incluindo o vínculo entre insumo e fornecedor quando o ERP disponibiliza essa informação. Traz quem são os fornecedores, não os dados técnicos que cada um fornece.</td></tr><tr><td class="cc">E08</td><th class="it" scope="row">Coleções</th><td class="d">As coleções cadastradas no ERP passam a existir no PLM, mantendo a mesma organização de trabalho nos dois sistemas.</td></tr><tr><td class="cc">E09</td><th class="it" scope="row">Cores</th><td class="d">A paleta de cores oficial do ERP passa a alimentar os campos de cor do PLM.</td></tr><tr><td class="cc">E10</td><th class="it" scope="row">Estampas</th><td class="d">Estampas cadastradas no ERP, com código e imagem, ficam disponíveis para uso nos produtos.</td></tr><tr><td class="cc">E11</td><th class="it" scope="row">Grades de tamanho</th><td class="d">As faixas de tamanho ativas no ERP viram opções selecionáveis no PLM, sempre atualizadas.</td></tr><tr><td class="cc">E12</td><th class="it" scope="row">Listas e opções de campos</th><td class="d">Listas usadas em campos de cadastro, como linhas, grupos, classificações e tipos, são mantidas alinhadas com o ERP, sem digitação manual.</td></tr><tr class="grp"><td colspan="3"><div><b>Produto</b><span class="m">4 itens</span></div></td></tr><tr><td class="cc">E13</td><th class="it" scope="row">Preços de produto</th><td class="d">O preço aprovado no ERP volta para o PLM e fica visível junto ao produto.</td></tr><tr><td class="cc">E14</td><th class="it" scope="row">Consumo de produto</th><td class="d">O consumo de insumo por produto calculado no ERP é trazido para o PLM.</td></tr><tr><td class="cc">E15</td><th class="it" scope="row">Tabelas do produto</th><td class="d">Tabelas customizadas do produto são preenchidas com informações vindas do ERP, evitando recálculo manual.</td></tr><tr><td class="cc">E16</td><th class="it" scope="row">Cadastros já existentes</th><td class="d">A partir do código do produto, a Integra Moda consulta um cadastro que já existe no ERP e traz esses dados para os campos da ficha, sem que ninguém precise abrir o outro sistema. O caso típico é a referência do produto: a plataforma lê os campos dela e preenche os correspondentes na ficha do PLM, conforme o mapeamento definido na configuração.</td></tr></tbody></table></div>
 </div></section>
 <section id="outbound" class="sec"><div class="w pilha" style="gap: 28px">
@@ -313,7 +319,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #3F
 <p class="lead">Dados criados durante o desenvolvimento no PLM Coleção Moda e enviados ao ERP, eliminando a redigitação e o erro que vem junto com ela.</p>
 </div>
 
-<div class="cota" aria-hidden="true" style="--bg: #FFF"><span>Coleção Moda → ERP · 13 possibilidades</span></div>
+<div class="cota" aria-hidden="true" style="--bg: #FFF"><span>Coleção Moda <svg width="12" height="8" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 4h11M8 1l3 3-3 3"/></svg> ERP · 13 possibilidades</span></div>
 <div class="lista"><table><thead><tr><th scope="col" class="cc">Cód.</th><th scope="col" class="it">Item</th><th scope="col" class="d">O que faz</th></tr></thead><tbody><tr class="grp"><td colspan="3"><div><b>Produto</b><span class="m">6 itens</span></div></td></tr><tr><td class="cc">S01</td><th class="it" scope="row">Produto</th><td class="d">O produto desenvolvido no PLM é cadastrado automaticamente no ERP, com os atributos definidos pelas equipes.</td></tr><tr><td class="cc">S02</td><th class="it" scope="row">Tabela de medidas</th><td class="d">As medidas por tamanho definidas na modelagem são criadas e atualizadas no ERP.</td></tr><tr><td class="cc">S03</td><th class="it" scope="row">Ficha técnica e estrutura</th><td class="d">Estrutura do produto, componentes e consumo são enviados ao ERP, normalmente em etapas, acompanhando o avanço do desenvolvimento. O que vai são os dados que alimentam o cadastro no ERP, não o PDF da ficha.</td></tr><tr><td class="cc">S04</td><th class="it" scope="row">Código e SKU</th><td class="d">O código ou SKU é gerado pelo ERP e devolvido ao PLM, mantendo uma única fonte de codificação.</td></tr><tr><td class="cc">S05</td><th class="it" scope="row">Imagens do produto</th><td class="d">A imagem aprovada no PLM é enviada ao ERP, junto ao cadastro do produto.</td></tr><tr><td class="cc">S06</td><th class="it" scope="row">Ciclo de vida do produto</th><td class="d">Avanço de etapa, aprovação e inativação são refletidos no ERP, mantendo os dois sistemas na mesma situação.</td></tr><tr class="grp"><td colspan="3"><div><b>Custo e preço</b><span class="m">2 itens</span></div></td></tr><tr><td class="cc">S07</td><th class="it" scope="row">Custo e pré-custo</th><td class="d">Pré-custo, tabela de custos e markup calculados no PLM são enviados ao ERP.</td></tr><tr><td class="cc">S08</td><th class="it" scope="row">Preço do produto</th><td class="d">O preço definido no PLM é registrado no ERP.</td></tr><tr class="grp"><td colspan="3"><div><b>Insumos e cores</b><span class="m">3 itens</span></div></td></tr><tr><td class="cc">S09</td><th class="it" scope="row">Cores da coleção</th><td class="d">As cores definidas na coleção são cadastradas no ERP.</td></tr><tr><td class="cc">S10</td><th class="it" scope="row">Pré-cadastro de insumo</th><td class="d">Insumos ainda em desenvolvimento são pré-cadastrados no ERP, liberando a continuidade do processo antes do cadastro definitivo.</td></tr><tr><td class="cc">S11</td><th class="it" scope="row">Insumos do produto</th><td class="d">A composição do produto, com os materiais e aviamentos utilizados, é enviada ao ERP.</td></tr><tr class="grp"><td colspan="3"><div><b>Documentos e rastreabilidade</b><span class="m">2 itens</span></div></td></tr><tr><td class="cc">S12</td><th class="it" scope="row">Anexar documentos no ERP</th><td class="d">Documentos e arquivos do produto são anexados ao registro correspondente no ERP, quando o ERP disponibiliza endpoint para isso. A integração anexa o documento; a geração de ordem de produção e demais rotinas seguem sendo processo do próprio ERP.</td></tr><tr><td class="cc">S13</td><th class="it" scope="row">Histórico de aprovações</th><td class="d">O histórico de aprovações do PLM é registrado no sistema de destino, para rastreabilidade.</td></tr></tbody></table></div>
 </div></section>
 <section style="padding: 0 0 104px" aria-labelledby="banner-t"><div class="w"><div class="grade-noite banner escuro">
@@ -355,7 +361,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #3F
 </div></section>
 <section style="padding: 0 0 104px" aria-labelledby="planilha-t"><div class="w"><div class="grade-clara planilha">
 <div style="display: flex; flex-direction: column; gap: 14px"><p class="fl2" aria-hidden="true">Checklist de escopo</p><h2 class="t" id="planilha-t">Uma planilha para você marcar o que a sua empresa precisa</h2><p>Todas as possibilidades desta página, organizadas por direção, para a sua equipe classificar por prioridade: indispensável, desejável, futuro ou não se aplica. Circula bem entre desenvolvimento de produto e TI, porque cada área responde a parte que conhece.</p></div>
-<div class="escala"><span class="escala-t">Escala de prioridade</span><div class="chips" aria-hidden="true"><span class="m">Indispensável</span><span class="m">Desejável</span><span class="m">Futuro</span><span class="m">Não se aplica</span></div><p>Enviamos por e-mail, sem compromisso. Preenchida, ela é o que usamos para dimensionar prazo e escopo.</p><a class="b1" href="mailto:contato@setbox.com.br?subject=Checklist%20de%20escopo%20-%20Integra%20Moda&amp;body=Ol%C3%A1%2C%20gostaria%20de%20receber%20o%20checklist%20de%20escopo.%0A%0AEmpresa%3A%0AERP%20utilizado%3A%0ANome%20e%20telefone%3A%0A">Receber o checklist por e-mail</a></div>
+<div class="escala"><span class="escala-t">Escala de prioridade</span><ul class="chips" aria-label="Escala de prioridade"><li class="m" style="--c: #1F2430">Indispensável</li><li class="m" style="--c: #5B6472">Desejável</li><li class="m" style="--c: #C9CEC6">Futuro</li><li class="m" style="--c: #FFFFFF">Não se aplica</li></ul><p>Enviamos por e-mail, sem compromisso. Preenchida, ela é o que usamos para dimensionar prazo e escopo.</p><a class="b1" href="mailto:contato@setbox.com.br?subject=Checklist%20de%20escopo%20-%20Integra%20Moda&amp;body=Ol%C3%A1%2C%20gostaria%20de%20receber%20o%20checklist%20de%20escopo.%0A%0AEmpresa%3A%0AERP%20utilizado%3A%0ANome%20e%20telefone%3A%0A">Receber o checklist por e-mail</a></div>
 </div></div></section>
 <section class="sec final escuro" aria-labelledby="final-t"><div class="w final-g">
 <div><p class="fl2 fl2n" aria-hidden="true">Ficha A.08 · Próximo passo</p><h2 class="t h2" id="final-t">Quais dessas possibilidades fazem sentido para a sua empresa?</h2><p class="lead" style="margin-top: 18px">Em uma conversa levantamos o seu cenário, verificamos o que o seu ERP disponibiliza e dizemos com clareza o que é possível, sem promessa genérica.</p></div>
@@ -368,6 +374,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #3F
 </div>
 </div></section>
 </main>
+<a class="volta-indice" href="#indice"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 12V2M2.5 6.5L7 2l4.5 4.5"/></svg>Índice</a>
   <footer class="rodape">
     <div class="wrap pilha">
       <div class="rod-top">
@@ -462,6 +469,14 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #3F
         agendar();
       });
       atualizar();
+
+      var volta = document.querySelector('.volta-indice');
+      var indice = document.getElementById('indice');
+      if (volta && indice && 'IntersectionObserver' in window) {
+        new IntersectionObserver(function (e) {
+          volta.classList.toggle('on', !e[0].isIntersecting && e[0].boundingClientRect.top < 0);
+        }).observe(indice);
+      }
     })();
   </script>
 

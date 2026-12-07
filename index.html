@@ -96,8 +96,10 @@
     #site-nav .nav-camada-vidro, #site-nav .nav-camada-solida { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
     #site-nav .nav-camada-vidro { background-color: rgba(18, 22, 28, 0.35); opacity: calc(1 - var(--nav-p)); }
     #site-nav .nav-camada-solida { background-color: rgba(255, 255, 255, 0.92); opacity: var(--nav-p); }
-    #site-nav, #site-nav .burger { transition: color .18s ease-out; }
-    #site-nav .logo-claro, #site-nav .logo-escuro, #site-nav .nav-camada-vidro, #site-nav .nav-camada-solida { transition: opacity .18s ease-out; }
+    #site-nav .logo-claro, #site-nav .logo-escuro { transition: opacity .18s ease-out; }
+    #site-nav:has(#nav-menu:not([hidden])) .nav-camada-solida { background-color: #FFFFFF; }
+    .pular { position: absolute; left: 16px; top: -200px; z-index: 60; padding: 12px 16px; border-radius: 6px; background: #FFFFFF; color: #1F2430; font-weight: 700; }
+    .pular:focus { top: 12px; }
     #site-nav .logo-claro { opacity: calc(1 - var(--nav-t)); }
     #site-nav .logo-escuro { position: absolute; left: 0; top: 50%; transform: translateY(-50%); opacity: var(--nav-t); }
     #nav-menu[hidden] { display: none; }
@@ -227,8 +229,8 @@
     .erps tbody tr { border-bottom: 1px solid #E2E6E0; font-size: 15px; }
     .erps tbody tr:nth-child(even) { background: #F5F7F4; }
     .erps .c { width: 72px; }
+    .erps thead th:nth-child(2) { width: 45%; }
     .erps td.c { font-size: 13px; color: #2A6E0B; }
-    .erps .s { width: 170px; }
     .erps tbody th { font-weight: 700; }
     .erps .seg { color: #5B6472; }
     .erps .seg-m { display: none; }
@@ -284,6 +286,12 @@
     .cond .c { display: block; margin-bottom: 6px; font-size: 12px; font-weight: 400; color: #5B6472; }
     .cond dt { font-weight: 700; color: #1F2430; }
     .cond dd { margin: 0; max-width: 62ch; }
+    .cond [id] { scroll-margin-top: 88px; }
+    .exc { margin-top: 10px; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+    .exc caption { text-align: left; padding-bottom: 6px; color: #5B6472; }
+    .exc th, .exc td { padding: 6px 16px 6px 0; border-top: 1px solid #E2E6E0; text-align: left; font-weight: 400; }
+    .exc th { color: #1F2430; }
+    .planos-nota { max-width: none; }
 
     .sob { border-radius: 8px; color: #E8EBE6; display: flex; flex-wrap: wrap; overflow: hidden; }
     .sob-t { flex: 1 1 360px; padding: 32px; display: flex; flex-direction: column; gap: 12px; }
@@ -333,7 +341,8 @@
       .nl, .hdr-cta { display: none !important; }
       .burger { display: inline-grid; }
       .sec { padding: 72px 0; }
-      .hero-g { padding-top: 48px; padding-bottom: 64px; gap: 48px; }
+      .hero-g { padding-top: 28px; padding-bottom: 64px; gap: 36px; }
+      .hero-txt { gap: 22px; }
       .hero-lead { font-size: 17px; }
       .lista-t { padding: 20px 20px 4px; }
       .lista-c { padding: 8px 20px 14px; }
@@ -349,9 +358,9 @@
       .contato-box dl { grid-template-columns: minmax(0, 1fr); }
       .erps thead { display: none; }
       .erps, .erps tbody, .erps tfoot { display: block; }
-      .erps tr { display: grid; grid-template-columns: 48px minmax(0, 1fr) auto; align-items: center; column-gap: 8px; padding: 12px 14px; }
+      .erps tr { display: grid; grid-template-columns: 48px minmax(0, 1fr); align-items: center; column-gap: 8px; padding: 12px 14px; }
       .erps th, .erps td { padding: 0; }
-      .erps .c, .erps .s { width: auto; }
+      .erps .c { width: auto; }
       .erps td.seg { display: none; }
       .erps .seg-m { display: block; font-weight: 400; font-size: 14px; color: #5B6472; }
       .erps tfoot tr { grid-template-columns: 1fr auto; }
@@ -359,6 +368,7 @@
   </style>
 </head>
 <body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
   <nav id="site-nav" aria-label="Principal" data-nav-sobre-hero style="--nav-p: 0; --nav-t: 0; --nav-fg: rgb(232, 235, 230)">
     <div class="nav-camada-vidro" aria-hidden="true"></div>
@@ -393,7 +403,7 @@
     </div>
   </nav>
 
-  <main>
+  <main id="conteudo">
 
     <!-- Ficha 01 · Hero -->
     <section class="hero grade-noite noite" data-nav-hero>
@@ -460,7 +470,7 @@
                   <tbody>
                     <tr><td class="c1 m">01</td><td>Preço por metro</td><td class="c3 m">R$ 18,90</td></tr>
                     <tr><td class="c1 m">02</td><td>Cores na cartela</td><td class="c3 m">8</td></tr>
-                    <tr><td class="c1 m">03</td><td>Saldo em estoque</td><td class="c3 m">640 m</td></tr>
+                    <tr><td class="c1 m">03</td><td>Código do fornecedor</td><td class="c3 m">F-0412</td></tr>
                   </tbody>
                 </table>
               </div>
@@ -554,7 +564,7 @@
           <p class="lead">Cada sincronização fica registrada: o que a Coleção Moda enviou, o que foi para o ERP e o que o ERP respondeu. Quando algo falha, você vê no painel na hora, sem abrir chamado para saber se o dado chegou.</p>
           <ul class="checks">
             <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2A6E0B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Status de cada integração em tempo real, com reprocessamento automático em caso de falha</span></li>
-            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2A6E0B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>90 dias de histórico completo, com o payload retido para reprocessamento manual</span></li>
+            <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2A6E0B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>90 dias de histórico completo, com o payload (os dados exatos de cada envio) retido para reprocessamento manual</span></li>
             <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2A6E0B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Alerta de falha por e-mail, com destinatários e frequência configuráveis</span></li>
             <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2A6E0B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Tarefas agendadas para imagens, preços, grades e outros dados</span></li>
             <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2A6E0B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Todas as marcas da empresa em um painel, sem custo por marca</span></li>
@@ -569,7 +579,7 @@
             <figcaption>Exemplo de execução: a peça REF-1007 enviada ao ERP, com o que foi recebido e o que voltou.</figcaption>
           </figure>
           <figure>
-            <div class="shot"><img src="assets/screenshots/dashboard.webp" alt="Painel da Integra Moda com a lista de integrações executadas entre a Coleção Moda e o TOTVS" width="2400" height="1433" loading="lazy" decoding="async"></div>
+            <div class="shot"><img src="assets/screenshots/dashboard-status.webp" alt="Painel da Integra Moda: execuções entre a Coleção Moda e o TOTVS, com evento, direção, horário e status de cada uma" width="1250" height="716" loading="lazy" decoding="async"></div>
             <figcaption>O painel: status de cada integração em tempo real.</figcaption>
           </figure>
         </div>
@@ -589,22 +599,22 @@
         <div class="card erps-w">
           <table class="erps">
             <caption class="sr">ERPs com conector disponível</caption>
-            <thead><tr><th scope="col" class="c">Cód.</th><th scope="col">ERP</th><th scope="col">Segmento</th><th scope="col" class="s">Situação</th></tr></thead>
+            <thead><tr><th scope="col" class="c">Cód.</th><th scope="col">ERP</th><th scope="col">Segmento</th></tr></thead>
             <tbody>
-              <tr><td class="c m">C01</td><th scope="row">TOTVS Moda<span class="seg-m">Têxtil e moda</span></th><td class="seg">Têxtil e moda</td><td class="s"><span class="ponto ponto-ok">Disponível</span></td></tr>
-              <tr><td class="c m">C02</td><th scope="row">Sisplan<span class="seg-m">Têxtil e confecção</span></th><td class="seg">Têxtil e confecção</td><td class="s"><span class="ponto ponto-ok">Disponível</span></td></tr>
-              <tr><td class="c m">C03</td><th scope="row">Linx<span class="seg-m">Varejo e moda</span></th><td class="seg">Varejo e moda</td><td class="s"><span class="ponto ponto-ok">Disponível</span></td></tr>
-              <tr><td class="c m">C04</td><th scope="row">Senior Sistemas<span class="seg-m">Gestão empresarial</span></th><td class="seg">Gestão empresarial</td><td class="s"><span class="ponto ponto-ok">Disponível</span></td></tr>
-              <tr><td class="c m">C05</td><th scope="row">Adsomos<span class="seg-m">Gestão empresarial</span></th><td class="seg">Gestão empresarial</td><td class="s"><span class="ponto ponto-ok">Disponível</span></td></tr>
-              <tr><td class="c m">C06</td><th scope="row">Consistem<span class="seg-m">Gestão empresarial</span></th><td class="seg">Gestão empresarial</td><td class="s"><span class="ponto ponto-ok">Disponível</span></td></tr>
-              <tr><td class="c m">C07</td><th scope="row">Excia<span class="seg-m">Têxtil e indústria</span></th><td class="seg">Têxtil e indústria</td><td class="s"><span class="ponto ponto-ok">Disponível</span></td></tr>
-              <tr><td class="c m">C08</td><th scope="row">Systextil<span class="seg-m">Têxtil e confecção</span></th><td class="seg">Têxtil e confecção</td><td class="s"><span class="ponto ponto-ok">Disponível</span></td></tr>
-              <tr><td class="c m">C09</td><th scope="row">Virtual Age<span class="seg-m">Têxtil e moda</span></th><td class="seg">Têxtil e moda</td><td class="s"><span class="ponto ponto-ok">Disponível</span></td></tr>
-              <tr><td class="c m">C10</td><th scope="row">Vexta<span class="seg-m">Têxtil e confecção</span></th><td class="seg">Têxtil e confecção</td><td class="s"><span class="ponto ponto-ok">Disponível</span></td></tr>
-              <tr><td class="c m">C11</td><th scope="row">Organiza Têxtil<span class="seg-m">Têxtil e confecção</span></th><td class="seg">Têxtil e confecção</td><td class="s"><span class="ponto ponto-ok">Disponível</span></td></tr>
-              <tr><td class="c m">C12</td><th scope="row">Produtec<span class="seg-m">Têxtil e confecção</span></th><td class="seg">Têxtil e confecção</td><td class="s"><span class="ponto ponto-ok">Disponível</span></td></tr>
+              <tr><td class="c m">C01</td><th scope="row">TOTVS Moda<span class="seg-m">Têxtil e moda</span></th><td class="seg">Têxtil e moda</td></tr>
+              <tr><td class="c m">C02</td><th scope="row">Sisplan<span class="seg-m">Têxtil e confecção</span></th><td class="seg">Têxtil e confecção</td></tr>
+              <tr><td class="c m">C03</td><th scope="row">Linx<span class="seg-m">Varejo e moda</span></th><td class="seg">Varejo e moda</td></tr>
+              <tr><td class="c m">C04</td><th scope="row">Senior Sistemas<span class="seg-m">Gestão empresarial</span></th><td class="seg">Gestão empresarial</td></tr>
+              <tr><td class="c m">C05</td><th scope="row">Adsomos<span class="seg-m">Gestão empresarial</span></th><td class="seg">Gestão empresarial</td></tr>
+              <tr><td class="c m">C06</td><th scope="row">Consistem<span class="seg-m">Gestão empresarial</span></th><td class="seg">Gestão empresarial</td></tr>
+              <tr><td class="c m">C07</td><th scope="row">Excia<span class="seg-m">Têxtil e indústria</span></th><td class="seg">Têxtil e indústria</td></tr>
+              <tr><td class="c m">C08</td><th scope="row">Systextil<span class="seg-m">Têxtil e confecção</span></th><td class="seg">Têxtil e confecção</td></tr>
+              <tr><td class="c m">C09</td><th scope="row">Virtual Age<span class="seg-m">Têxtil e moda</span></th><td class="seg">Têxtil e moda</td></tr>
+              <tr><td class="c m">C10</td><th scope="row">Vexta<span class="seg-m">Têxtil e confecção</span></th><td class="seg">Têxtil e confecção</td></tr>
+              <tr><td class="c m">C11</td><th scope="row">Organiza Têxtil<span class="seg-m">Têxtil e confecção</span></th><td class="seg">Têxtil e confecção</td></tr>
+              <tr><td class="c m">C12</td><th scope="row">Produtec<span class="seg-m">Têxtil e confecção</span></th><td class="seg">Têxtil e confecção</td></tr>
             </tbody>
-            <tfoot><tr><td colspan="3">Conectores disponíveis</td><td class="m">12</td></tr></tfoot>
+            <tfoot><tr><td colspan="2">Conectores disponíveis</td><td class="m">12</td></tr></tfoot>
           </table>
         </div>
         <p class="nota" style="font-size: 16px; line-height: 1.7">Conector disponível quer dizer que a comunicação com aquele ERP já está resolvida. A integração em si continua sendo desenvolvida para a sua empresa: quais campos, em qual formato, com quais regras. Dois clientes com o mesmo ERP têm integrações diferentes. <a href="faq.html#parametrizar">Entenda o que já está pronto e o que não está</a></p>
@@ -644,14 +654,15 @@
           <article class="card plano plano-rec">
             <div class="plano-h">
               <div class="plano-id"><span class="tam m" aria-hidden="true">G</span><div><div class="k m">Tamanho G</div><h3 class="t">Avançado</h3></div></div>
-              <span class="ponto ponto-ok">Recomendado</span>
+              <span class="ponto ponto-ok" aria-describedby="rec-motivo">Recomendado</span>
             </div>
-            <p class="plano-l">O cadastro completo da peça no ERP, sem nada para completar à mão.</p>
+            <p class="plano-l" id="rec-motivo">O cadastro completo da peça no ERP, sem nada para completar à mão.</p>
             <p class="preco"><span class="v m">R$ 690</span><span class="u">/mês</span></p>
             <dl class="lim"><div><dt>Usuários</dt><dd class="m">9</dd></div><div><dt>Requisições/mês</dt><dd class="m">10.000</dd></div></dl>
             <a class="b1" href="mailto:contato@setbox.com.br?subject=Integra%20Moda%20-%20Plano%20Avan%C3%A7ado">Quero o Avançado</a>
           </article>
         </div>
+        <p class="nota planos-nota">Nos três planos: contrato mínimo de 24 meses (<a href="#cond-3">§3</a>) e token da Coleção Moda contratado à parte (<a href="#cond-4">§4</a>).</p>
 
         <div class="card grade-w">
           <p class="grade-leg m" aria-hidden="true">P = Essencial · M = Padrão · G = Avançado</p>
@@ -702,9 +713,9 @@
           <h3 class="t">Condições</h3>
           <dl>
             <div><dt><span class="c m" aria-hidden="true">§1</span>Todos os planos</dt><dd>Plataforma no ar 24 horas, histórico de 90 dias, alertas de falha por e-mail e suporte em dias úteis.</dd></div>
-            <div><dt><span class="c m" aria-hidden="true">§2</span>Usuários e requisições</dt><dd>Usuário adicional: R$ 49/mês. Uma <a href="faq.html#requisicoes">requisição</a> é uma integração executada, e reprocessamento não conta. Até 20% acima do limite do plano, só um aviso por e-mail; acima disso, todo o excedente é cobrado a R$ 49 a cada 1.000 requisições, no mês seguinte. No Essencial: com 2.300 no mês, só o aviso; com 2.500, R$ 49.</dd></div>
-            <div><dt><span class="c m" aria-hidden="true">§3</span>Contrato de 24 meses</dt><dd>Contrato mínimo de 24 meses, contados da assinatura, com a correção de defeitos da integração incluída na mensalidade durante todo o contrato.</dd></div>
-            <div><dt><span class="c m" aria-hidden="true">§4</span>Token da Coleção Moda</dt><dd>O token de acesso à API da Coleção Moda é contratado pela sua empresa direto com a Coleção Moda, fora desta mensalidade.</dd></div>
+            <div><dt><span class="c m" aria-hidden="true">§2</span>Usuários e requisições</dt><dd>Usuário adicional: R$ 49/mês. Uma <a href="faq.html#requisicoes">requisição</a> é uma integração executada, e reprocessamento não conta. Até 20% acima do limite do plano, só um aviso por e-mail; acima disso, todo o excedente é cobrado a R$ 49 a cada 1.000 requisições, no mês seguinte. <table class="exc"><caption>No Essencial, com limite de 2.000:</caption><tbody><tr><th scope="row">2.300 requisições no mês</th><td>só o aviso</td></tr><tr><th scope="row">2.500 requisições no mês</th><td>R$ 49</td></tr></tbody></table></dd></div>
+            <div id="cond-3"><dt><span class="c m" aria-hidden="true">§3</span>Contrato de 24 meses</dt><dd>Contrato mínimo de 24 meses, contados da assinatura, com a correção de defeitos da integração incluída na mensalidade durante todo o contrato.</dd></div>
+            <div id="cond-4"><dt><span class="c m" aria-hidden="true">§4</span>Token da Coleção Moda</dt><dd>O token de acesso à API da Coleção Moda, a chave que permite à integração ler e gravar dados nela, é contratado pela sua empresa direto com a Coleção Moda, fora desta mensalidade.</dd></div>
           </dl>
         </div>
 

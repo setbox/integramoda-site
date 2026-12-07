@@ -80,8 +80,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #3F
 #site-nav .nav-camada-vidro,#site-nav .nav-camada-solida{position:absolute;inset:0;z-index:-1;pointer-events:none}
 #site-nav .nav-camada-vidro{background-color:rgba(18,22,28,0.35);opacity:calc(1 - var(--nav-p))}
 #site-nav .nav-camada-solida{background-color:rgba(255,255,255,0.92);opacity:var(--nav-p)}
-#site-nav,#site-nav .burger{transition:color .18s ease-out}
-#site-nav .logo-claro,#site-nav .logo-escuro,#site-nav .nav-camada-vidro,#site-nav .nav-camada-solida{transition:opacity .18s ease-out}
+#site-nav .logo-claro,#site-nav .logo-escuro{transition:opacity .18s ease-out}
+#site-nav:has(#nav-menu:not([hidden])) .nav-camada-solida{background-color:#FFFFFF}
+.pular{position:absolute;left:16px;top:-200px;z-index:60;padding:12px 16px;border-radius:6px;background:#FFFFFF;color:#1F2430;font-weight:700}
+.pular:focus{top:12px}
 #site-nav .logo-claro{opacity:calc(1 - var(--nav-t))}
 #site-nav .logo-escuro{position:absolute;left:0;top:50%;transform:translateY(-50%);opacity:var(--nav-t)}
 #nav-menu[hidden]{display:none}
@@ -198,6 +200,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #3F
   </style>
 </head>
 <body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
   <nav id="site-nav" aria-label="Principal" data-nav-sobre-hero style="--nav-p: 0; --nav-t: 0; --nav-fg: rgb(232, 235, 230)">
     <div class="nav-camada-vidro" aria-hidden="true"></div>
     <div class="nav-camada-solida" aria-hidden="true"></div>

@@ -80,8 +80,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #3F
 #site-nav .nav-camada-vidro,#site-nav .nav-camada-solida{position:absolute;inset:0;z-index:-1;pointer-events:none}
 #site-nav .nav-camada-vidro{background-color:rgba(18,22,28,0.35);opacity:calc(1 - var(--nav-p))}
 #site-nav .nav-camada-solida{background-color:rgba(255,255,255,0.92);opacity:var(--nav-p)}
-#site-nav,#site-nav .burger{transition:color .18s ease-out}
-#site-nav .logo-claro,#site-nav .logo-escuro,#site-nav .nav-camada-vidro,#site-nav .nav-camada-solida{transition:opacity .18s ease-out}
+#site-nav .logo-claro,#site-nav .logo-escuro{transition:opacity .18s ease-out}
+#site-nav:has(#nav-menu:not([hidden])) .nav-camada-solida{background-color:#FFFFFF}
+.pular{position:absolute;left:16px;top:-200px;z-index:60;padding:12px 16px;border-radius:6px;background:#FFFFFF;color:#1F2430;font-weight:700}
+.pular:focus{top:12px}
+.volta-indice{display:none}
+@media (max-width: 767px){.volta-indice{position:fixed;right:16px;bottom:16px;z-index:40;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:9999px;border:1px solid #69737F;background:#1F2430;color:#FFFFFF;font-weight:700;font-size:14px;text-decoration:none;opacity:0;visibility:hidden;transition:opacity .18s ease-out,visibility .18s}.volta-indice.on{opacity:1;visibility:visible}.volta-indice:hover{color:#FFFFFF;background:#12161C}}
 #site-nav .logo-claro{opacity:calc(1 - var(--nav-t))}
 #site-nav .logo-escuro{position:absolute;left:0;top:50%;transform:translateY(-50%);opacity:var(--nav-t)}
 #nav-menu[hidden]{display:none}
@@ -200,6 +204,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #3F
   </style>
 </head>
 <body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
   <nav id="site-nav" aria-label="Principal" data-nav-sobre-hero style="--nav-p: 0; --nav-t: 0; --nav-fg: rgb(232, 235, 230)">
     <div class="nav-camada-vidro" aria-hidden="true"></div>
     <div class="nav-camada-solida" aria-hidden="true"></div>
@@ -241,7 +246,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #3F
     <p class="intro">Escopo, compatibilidade de ERP, o que sua equipe precisa disponibilizar, o que acontece quando uma integração falha e como funciona a cobrança. Se sua dúvida não estiver aqui, <a href="index.html#contato">fale com a equipe</a>.</p>
     
   </div>
-  <nav class="indice" aria-label="Índice da página">
+  <nav class="indice" id="indice" aria-label="Índice da página">
     <div class="indice-h"><span>Índice da ficha · folha 01/01</span><span class="m">37 perguntas</span></div>
     <a href="#escopo"><span class="m c">B.01</span><span>Escopo das integrações</span><span class="m n">8 perguntas</span></a><a href="#compatibilidade"><span class="m c">B.02</span><span>Compatibilidade</span><span class="m n">4 perguntas</span></a><a href="#implantacao"><span class="m c">B.03</span><span>Implantação</span><span class="m n">8 perguntas</span></a><a href="#operacao"><span class="m c">B.04</span><span>Operação e falhas</span><span class="m n">6 perguntas</span></a><a href="#comercial"><span class="m c">B.05</span><span>Comercial</span><span class="m n">11 perguntas</span></a>
   </nav>
@@ -296,7 +301,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #3F
 <section id="comercial" class="faq-sec" style="padding: 88px 0" aria-labelledby="comercial-t"><div class="w grp">
 <div class="side"><p class="fl2" aria-hidden="true">Ficha B.05 · 11 perguntas</p><h2 class="t" id="comercial-t">Como funciona a cobrança.</h2><p class="nome">Comercial</p></div>
 <div class="perguntas">
-<details class="qa"><summary><span class="m">27</span><span class="q">Quanto custa?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Depende do plano. São três, com mensalidade fixa e sem custo de implantação:</p> <ul> <li><strong>Essencial, R$ 390 por mês:</strong> os cadastros do ERP chegam à Coleção Moda. 1 usuário e 2.000 requisições por mês</li> <li><strong>Padrão, R$ 590 por mês:</strong> os dois sentidos, com a peça aprovada indo para o ERP e o código voltando para a Coleção Moda. 3 usuários e 5.000 requisições por mês</li> <li><strong>Avançado, R$ 690 por mês:</strong> o cadastro completo da peça no ERP, com acesso por MCP. 9 usuários e 10.000 requisições por mês</li> </ul> <p>Todos incluem a implantação, plataforma 24h, histórico de 90 dias, alertas de falha por e-mail, marcas ilimitadas e suporte de segunda a sexta. A mensalidade começa a contar na assinatura, e o contrato mínimo é de 24 meses.</p> <p>O que fica fora dos três planos entra como Sob Medida, contratado junto com qualquer plano e com orçamento próprio para o seu escopo.</p> <p>Usuário adicional: R$ 49 por mês, em qualquer plano. Detalhes em <a href="index.html#precos">Preços</a>.</p> <p>Esses valores são por empresa. Marcas são ilimitadas dentro do mesmo CNPJ, mas cada CNPJ tem contrato, plano e mensalidade próprios.</p></div></details>
+<details class="qa"><summary><span class="m">27</span><span class="q">Quanto custa?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Depende do plano. São três, com mensalidade fixa e sem custo de implantação:</p> <ul> <li><strong>Essencial, R$ 390 por mês:</strong> os cadastros do ERP chegam à Coleção Moda. 1 usuário e 2.000 requisições por mês</li> <li><strong>Padrão, R$ 590 por mês:</strong> os dois sentidos, com a peça aprovada indo para o ERP e o código voltando para a Coleção Moda. 3 usuários e 5.000 requisições por mês</li> <li><strong>Avançado, R$ 690 por mês:</strong> o cadastro completo da peça no ERP, com acesso por MCP (seu assistente de IA consulta as integrações). 9 usuários e 10.000 requisições por mês</li> </ul> <p>Todos incluem a implantação, plataforma 24h, histórico de 90 dias, alertas de falha por e-mail, marcas ilimitadas e suporte de segunda a sexta. A mensalidade começa a contar na assinatura, e o contrato mínimo é de 24 meses.</p> <p>O que fica fora dos três planos entra como Sob Medida, contratado junto com qualquer plano e com orçamento próprio para o seu escopo.</p> <p>Usuário adicional: R$ 49 por mês, em qualquer plano. Detalhes em <a href="index.html#precos">Preços</a>.</p> <p>Esses valores são por empresa. Marcas são ilimitadas dentro do mesmo CNPJ, mas cada CNPJ tem contrato, plano e mensalidade próprios.</p></div></details>
 <details class="qa"><summary><span class="m">28</span><span class="q">A mensalidade da Integra Moda cobre o PLM Coleção Moda?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Não. São contratos separados, com empresas diferentes.</p> <p>A Integra Moda é a camada de integração entre o PLM Coleção Moda e o seu ERP. O PLM Coleção Moda é um produto de outra empresa, com mensalidades, taxas e condições próprias, definidas por ela. Somos parceiros comerciais, e não temos ingerência sobre a política de preços deles.</p> <p>O mesmo vale para o seu ERP: licenças e módulos são contratados diretamente com o fornecedor do sistema.</p> <p>Ou seja, para operar a integração a sua empresa precisa ter contrato ativo com a Coleção Moda, com o seu ERP e com a Integra Moda. O que cobramos cobre apenas a nossa parte.</p></div></details>
 <details class="qa"><summary><span class="m">29</span><span class="q">Vocês cobram por hora?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Não. A implantação está incluída na mensalidade do plano, e o que fica fora dos planos é orçado por escopo, como Sob Medida.</p> <p>O que a sua empresa contrata é um resultado em produção: a integração funcionando, com prazo, testes, homologação, aceite e garantia. O risco de o trabalho render mais ou menos horas do que o previsto é nosso, não seu.</p> <p>A tarifa de hora técnica existe, mas se aplica apenas a serviços adicionais depois da implantação: ajustes pontuais, atendimentos fora do escopo contratado e alterações pedidas após a aprovação do documento de mapeamento. Sempre com aprovação prévia da sua empresa, nunca como surpresa na fatura.</p></div></details>
 <details class="qa"><summary><span class="m">30</span><span class="q">Existe custo de implantação?</span><svg class="chev" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#5B6472" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary><div class="ans"><p>Não. A implantação está incluída em todos os planos: levantamento, mapeamento de campos, desenvolvimento, testes, homologação e a documentação técnica entregue no aceite.</p> <p>Você paga só a mensalidade do plano escolhido, a partir da assinatura.</p></div></details>
@@ -320,6 +325,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #3F
 </div>
 </div></section>
 </main>
+<a class="volta-indice" href="#indice"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 12V2M2.5 6.5L7 2l4.5 4.5"/></svg>Índice</a>
   <footer class="rodape">
     <div class="wrap pilha">
       <div class="rod-top">
@@ -414,6 +420,14 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #3F
         agendar();
       });
       atualizar();
+
+      var volta = document.querySelector('.volta-indice');
+      var indice = document.getElementById('indice');
+      if (volta && indice && 'IntersectionObserver' in window) {
+        new IntersectionObserver(function (e) {
+          volta.classList.toggle('on', !e[0].isIntersecting && e[0].boundingClientRect.top < 0);
+        }).observe(indice);
+      }
     })();
   </script>
 <script>
