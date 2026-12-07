@@ -30,6 +30,8 @@ e o lockup em Inter Bold. Motivo da troca: `~/obsidian/setbox/produtos/integramo
 | `gen_svg.py` | Gera os lockups SVG (símbolo + "Integra Moda") com o texto em curvas |
 | `gen_icons.py` | Gera ícone, símbolo, favicons, ícones de app, base64 - e chama o `gen_svg.py` antes |
 | `base64/` | Data URIs prontos para e-mail, proposta e uso embutido |
+| `og-image.html` | Arte da imagem de compartilhamento (1200x630), no visual do site |
+| `gen_og.py` | Fotografa o `og-image.html` e grava o `og-image.png` na raiz |
 
 ## Regerar tudo
 
@@ -53,10 +55,27 @@ ficou pesado demais em uso pequeno. Acima de 13 o vão entre a diagonal e o laç
 fecha e o símbolo vira um bloco sólido. A espessura do **texto** não muda com isso - é a
 Manrope Bold.
 
+## Imagem de compartilhamento
+
+```bash
+python3 assets/brand/gen_og.py
+```
+
+Abre `og-image.html` no Chrome via Playwright (pacote Python `playwright`) e grava `og-image.png`
+na raiz. O texto é o título e a descrição das metas `og:` da home; a ficha usa os mesmos
+"dados ilustrativos" da capa. Se o título da home mudar, mude aqui também e regere. O nome do
+arquivo não muda nunca (a URL já circula em links compartilhados); o alt fica em `og:image:alt`
+e `twitter:image:alt` nas 4 páginas.
+
 ## Saída
 
 Em `assets/`: `icon.svg`, `logo-simbolo.svg/.png`, `logo-simbolo-invertido.svg/.png`,
-`logo-horizontal.svg/.png`, `logo-horizontal-dark.svg/.png`, `safari-pinned-tab.svg`.
+`logo-horizontal.svg/.png`, `logo-horizontal-dark.svg/.png`, `logo-horizontal-branco.svg`,
+`logo-horizontal-grafite.svg`, `safari-pinned-tab.svg`.
+
+O `gen_svg.py` também pode rodar sozinho para regerar só os lockups, mas ele grava o
+`logo-simbolo.svg` sem o recorte que o `gen_icons.py` aplica depois. Rode sempre o
+`gen_icons.py`, ou restaure o `logo-simbolo.svg` se rodar o `gen_svg.py` isolado.
 
 Em `assets/favicon/`: `favicon-16x16.png`, `favicon-32x32.png`, `favicon-48x48.png`,
 `android-chrome-192x192.png`, `android-chrome-512x512.png`,
@@ -83,6 +102,14 @@ browserconfig - e por isso mora em `assets/favicon/`. Se mudar de lugar, mude no
 ## Uso
 
 - Fundo claro: `logo-horizontal.svg`. Fundo escuro: `logo-horizontal-dark.svg`.
+- **Site, desde o redesenho de 04/12/2026:** logo neutro, numa cor só. `logo-horizontal-branco.svg`
+  (símbolo e nome em `#FFFFFF`) sobre fundo escuro, no menu e no rodapé; `logo-horizontal-grafite.svg`
+  (`#1F2430`) sobre fundo claro. O lockup "Um produto Setbox" continua com o vermelho da Setbox.
+- **Ícones, desde 07/12/2026:** símbolo branco sobre o fundo noite `#12161C` (`NIGHT` no
+  `gen_icons.py`): `icon.svg`, favicons, android-chrome, maskable, apple-touch e mstile. A cor do
+  tema no manifest, no `browserconfig.xml` e nas metas do `<head>` é a mesma `#12161C`.
+- A versão com o vermelho segue valendo para material fora do site: `logo-horizontal.svg`,
+  `logo-horizontal-dark.svg`, `logo-simbolo.svg` e `logo-simbolo-invertido.svg`.
 - Contexto pequeno (≤32px) ou avatar: `icon.svg` ou `logo-simbolo-invertido.svg`.
 - O texto do lockup já está em curvas - não depende da Manrope instalada em lugar nenhum.
 - O lockup tem **uma linha só**. A assinatura `PLM · ERP` saiu da arte em 11/09/2026 - quando ela for necessária, entra como texto ao lado da marca, não dentro dela.
