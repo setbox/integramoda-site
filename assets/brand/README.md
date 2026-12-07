@@ -30,6 +30,8 @@ e o lockup em Inter Bold. Motivo da troca: `~/obsidian/setbox/produtos/integramo
 | `gen_svg.py` | Gera os lockups SVG (símbolo + "Integra Moda") com o texto em curvas |
 | `gen_icons.py` | Gera ícone, símbolo, favicons, ícones de app, base64 - e chama o `gen_svg.py` antes |
 | `base64/` | Data URIs prontos para e-mail, proposta e uso embutido |
+| `og-image.html` | Arte da imagem de compartilhamento (1200x630), no visual do site |
+| `gen_og.py` | Fotografa o `og-image.html` e grava o `og-image.png` na raiz |
 
 ## Regerar tudo
 
@@ -52,6 +54,18 @@ O raio vigente é **5** (traço cerca de 15% mais grosso que o original recebido
 ficou pesado demais em uso pequeno. Acima de 13 o vão entre a diagonal e o laço central
 fecha e o símbolo vira um bloco sólido. A espessura do **texto** não muda com isso - é a
 Manrope Bold.
+
+## Imagem de compartilhamento
+
+```bash
+python3 assets/brand/gen_og.py
+```
+
+Abre `og-image.html` no Chrome via Playwright (pacote Python `playwright`) e grava `og-image.png`
+na raiz. O texto é o título e a descrição das metas `og:` da home; a ficha usa os mesmos
+"dados ilustrativos" da capa. Se o título da home mudar, mude aqui também e regere. O nome do
+arquivo não muda nunca (a URL já circula em links compartilhados); o alt fica em `og:image:alt`
+e `twitter:image:alt` nas 4 páginas.
 
 ## Saída
 

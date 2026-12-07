@@ -43,7 +43,7 @@ Where a file lives is decided by **who asks for it**, not by what it is.
 | `apple-touch-icon.png` | iOS probes `/apple-touch-icon.png` at root when it finds no `<link>` |
 | `browserconfig.xml` | Legacy Edge/IE requests `/browserconfig.xml` at root by default |
 | `site.webmanifest` | Must be same-origin; root by convention |
-| `og-image.png` | Stays at root because the URL is already in shared links — moving it breaks the preview on re-scrape |
+| `og-image.png` | Stays at root because the URL is already in shared links — moving it breaks the preview on re-scrape. Generated from `assets/brand/og-image.html` by `python3 assets/brand/gen_og.py`; never edit the PNG by hand |
 
 **Everything else goes under `assets/`**, because it is reached through a declared path:
 
