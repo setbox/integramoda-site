@@ -100,6 +100,9 @@
     #site-nav:has(#nav-menu:not([hidden])) .nav-camada-solida { background-color: #FFFFFF; }
     .pular { position: absolute; left: 16px; top: -200px; z-index: 60; padding: 12px 16px; border-radius: 6px; background: #FFFFFF; color: #1F2430; font-weight: 700; }
     .pular:focus { top: 12px; }
+    .wpp { position: fixed; right: 24px; bottom: 24px; z-index: 40; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 9999px; border: 1px solid #E2E6E0; background: #FFFFFF; color: #2A6E0B; transition: border-color .15s; }
+    .wpp:hover { border-color: #2A6E0B; color: #2A6E0B; }
+    @media (max-width: 767px) { .wpp { right: 16px; bottom: 16px; width: 52px; height: 52px; } }
     #site-nav .logo-claro { opacity: calc(1 - var(--nav-t)); }
     #site-nav .logo-escuro { position: absolute; left: 0; top: 50%; transform: translateY(-50%); opacity: var(--nav-t); }
     #nav-menu[hidden] { display: none; }
@@ -278,19 +281,15 @@
     .grade tbody td.g { background: #F5F7F4; }
     .grade td svg { margin: 0 auto; }
     .grade .nao { color: #5B6472; }
+    .grade td.num { font-size: 14px; font-variant-numeric: tabular-nums; }
+    .grade td.txt { font-size: 14px; color: #1F2430; background: linear-gradient(90deg, transparent 66.67%, #F5F7F4 66.67%); }
 
     .cond { display: flex; flex-direction: column; gap: 12px; }
     .cond h3 { margin: 0; font-size: 22px; }
     .cond dl { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 1px; background: #E2E6E0; border: 1px solid #E2E6E0; border-radius: 8px; overflow: hidden; }
     .cond dl > div { background: #FFFFFF; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.6; color: #5B6472; }
-    .cond .c { display: block; margin-bottom: 6px; font-size: 12px; font-weight: 400; color: #5B6472; }
     .cond dt { font-weight: 700; color: #1F2430; }
     .cond dd { margin: 0; max-width: 62ch; }
-    .cond [id] { scroll-margin-top: 88px; }
-    .exc { margin-top: 10px; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
-    .exc caption { text-align: left; padding-bottom: 6px; color: #5B6472; }
-    .exc th, .exc td { padding: 6px 16px 6px 0; border-top: 1px solid #E2E6E0; text-align: left; font-weight: 400; }
-    .exc th { color: #1F2430; }
     .planos-nota { max-width: none; }
 
     .sob { border-radius: 8px; color: #E8EBE6; display: flex; flex-wrap: wrap; overflow: hidden; }
@@ -350,6 +349,8 @@
       .grade-leg { display: block; margin: 0; padding: 12px 14px; font-size: 12px; color: #5B6472; border-bottom: 1px solid #E2E6E0; }
       .grade thead th:first-child, .grade tr.grp th, .grade tbody th[scope="row"] { padding-left: 14px; }
       .grade tbody th[scope="row"] { font-size: 14px; }
+      .grade td.num { font-size: 12px; padding: 10px 0; letter-spacing: -0.02em; }
+      .grade td.txt { font-size: 13px; }
       .plano { padding: 24px; }
       .plano-rec { padding-top: 21px; }
       .sob-t, .sob ul { padding: 24px; }
@@ -662,7 +663,7 @@
             <a class="b1" href="mailto:contato@setbox.com.br?subject=Integra%20Moda%20-%20Plano%20Avan%C3%A7ado">Quero o Avançado</a>
           </article>
         </div>
-        <p class="nota planos-nota">Nos três planos: contrato mínimo de 24 meses (<a href="#cond-3">§3</a>) e token da Coleção Moda contratado à parte (<a href="#cond-4">§4</a>).</p>
+        <p class="nota planos-nota">Nos três planos: contrato mínimo de 24 meses e token da Coleção Moda contratado à parte.</p>
 
         <div class="card grade-w">
           <p class="grade-leg m" aria-hidden="true">P = Essencial · M = Padrão · G = Avançado</p>
@@ -671,7 +672,7 @@
             <colgroup><col><col class="cp"><col class="cp"><col class="cp"></colgroup>
             <thead>
               <tr>
-                <th scope="col"><span class="k m">Grade de itens · 20 linhas</span><span class="tt">O que cada tamanho inclui</span></th>
+                <th scope="col"><span class="k m">Grade de itens · 24 linhas</span><span class="tt">O que cada tamanho inclui</span></th>
                 <th scope="col" class="p"><span class="s m" aria-hidden="true">P</span><span class="cn">Essencial</span></th>
                 <th scope="col" class="p"><span class="s m" aria-hidden="true">M</span><span class="cn">Padrão</span></th>
                 <th scope="col" class="p g"><span class="s m" aria-hidden="true">G</span><span class="cn">Avançado</span></th>
@@ -706,16 +707,23 @@
               <tr><th scope="row">Detalhes de produção e terceiros</th><td><span class="nao" aria-hidden="true">-</span><span class="sr">Não incluído</span></td><td><span class="nao" aria-hidden="true">-</span><span class="sr">Não incluído</span></td><td class="g"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2A6E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span class="sr">Incluído</span></td></tr>
               <tr><th scope="row">Consulta à integração pelo seu assistente de IA (MCP)</th><td><span class="nao" aria-hidden="true">-</span><span class="sr">Não incluído</span></td><td><span class="nao" aria-hidden="true">-</span><span class="sr">Não incluído</span></td><td class="g"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2A6E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span class="sr">Incluído</span></td></tr>
             </tbody>
+            <tbody>
+              <tr class="grp"><th scope="rowgroup" colspan="1">Usuários e requisições</th><td></td><td></td><td class="g"></td></tr>
+              <tr><th scope="row">Usuários incluídos</th><td class="m num">1</td><td class="m num">3</td><td class="g m num">9</td></tr>
+              <tr><th scope="row">Requisições por mês</th><td class="m num">2.000</td><td class="m num">5.000</td><td class="g m num">10.000</td></tr>
+              <tr><th scope="row">Só aviso por e-mail, sem cobrança, até</th><td class="m num">2.400</td><td class="m num">6.000</td><td class="g m num">12.000</td></tr>
+              <tr><th scope="row">Acima disso</th><td colspan="3" class="txt">Todo o excedente, a R$ 49 a cada 1.000</td></tr>
+            </tbody>
           </table>
         </div>
 
         <div class="cond">
           <h3 class="t">Condições</h3>
           <dl>
-            <div><dt><span class="c m" aria-hidden="true">§1</span>Todos os planos</dt><dd>Plataforma no ar 24 horas, histórico de 90 dias, alertas de falha por e-mail e suporte em dias úteis.</dd></div>
-            <div><dt><span class="c m" aria-hidden="true">§2</span>Usuários e requisições</dt><dd>Usuário adicional: R$ 49/mês. Uma <a href="faq.html#requisicoes">requisição</a> é uma integração executada, e reprocessamento não conta. Até 20% acima do limite do plano, só um aviso por e-mail; acima disso, todo o excedente é cobrado a R$ 49 a cada 1.000 requisições, no mês seguinte. <table class="exc"><caption>No Essencial, com limite de 2.000:</caption><tbody><tr><th scope="row">2.300 requisições no mês</th><td>só o aviso</td></tr><tr><th scope="row">2.500 requisições no mês</th><td>R$ 49</td></tr></tbody></table></dd></div>
-            <div id="cond-3"><dt><span class="c m" aria-hidden="true">§3</span>Contrato de 24 meses</dt><dd>Contrato mínimo de 24 meses, contados da assinatura, com a correção de defeitos da integração incluída na mensalidade durante todo o contrato.</dd></div>
-            <div id="cond-4"><dt><span class="c m" aria-hidden="true">§4</span>Token da Coleção Moda</dt><dd>O token de acesso à API da Coleção Moda, a chave que permite à integração ler e gravar dados nela, é contratado pela sua empresa direto com a Coleção Moda, fora desta mensalidade.</dd></div>
+            <div><dt>Todos os planos</dt><dd>Plataforma no ar 24 horas, histórico de 90 dias, alertas de falha por e-mail e suporte em dias úteis.</dd></div>
+            <div><dt>Usuários e requisições</dt><dd>Usuário adicional: R$ 49/mês. Uma <a href="faq.html#requisicoes">requisição</a> é uma integração executada, e reprocessamento não conta. Até 20% acima do limite do plano, só um aviso por e-mail; acima disso, todo o excedente é cobrado a R$ 49 a cada 1.000 requisições, no mês seguinte.</dd></div>
+            <div><dt>Contrato de 24 meses</dt><dd>Contrato mínimo de 24 meses, contados da assinatura, com a correção de defeitos da integração incluída na mensalidade durante todo o contrato.</dd></div>
+            <div><dt>Token da Coleção Moda</dt><dd>O token de acesso à API da Coleção Moda, a chave que permite à integração ler e gravar dados nela, é contratado pela sua empresa direto com a Coleção Moda, fora desta mensalidade.</dd></div>
           </dl>
         </div>
 
@@ -804,6 +812,8 @@
       </div>
     </div>
   </footer>
+
+  <a class="wpp" href="https://wa.me/5541999073688?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Integra%20Moda." target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
 
   <script>
     (function () {

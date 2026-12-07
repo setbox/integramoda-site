@@ -325,7 +325,7 @@ Two radii carry the system: 6px for controls (buttons, tabs), 8px for containers
 A mono line (13px, Ink Secondary) followed by a 40px Outline rule, placed before a section heading and outside the `h2`, `aria-hidden`. Home: "Ficha 02 · Como funciona"; Integrações A.00 to A.08; FAQ B.00 to B.06; Privacidade C.00 to C.08.
 
 ### Item codes
-One prefix per kind of object, identical on every page: E01-E16 (ERP to PLM items), S01-S13 (PLM to ERP items), T01-T03 (third parties), R01-R05 (routines), M1-M6 (moments), N1-N3 (notes), C01-C12 (ERP connectors), F1-F3 (steps of "Como funciona"), §1-§4 (pricing conditions). Codes sit in Plex Mono, Button Green on light, and are `aria-hidden` when they only decorate a heading.
+One prefix per kind of object, identical on every page: E01-E16 (ERP to PLM items), S01-S13 (PLM to ERP items), T01-T03 (third parties), R01-R05 (routines), M1-M6 (moments), N1-N3 (notes), C01-C12 (ERP connectors), F1-F3 (steps of "Como funciona"). The pricing conditions carry no code, only their titles. Codes sit in Plex Mono, Button Green on light, and are `aria-hidden` when they only decorate a heading.
 
 ### Dimension line (cota)
 A thin line with arrowhead terminals and mono text in the middle ("Coleção Moda → ERP"), used above sheets and tables to say what is being measured. Decorative and `aria-hidden`.
@@ -336,7 +336,7 @@ A Night Surface card with an 8px radius: header with REF and a success badge, th
 ### Pricing
 - **Plan cards:** "Tamanho P/M/G", Plex Mono prices, users and requests in a small definition grid, one button each. The recommended plan (Avançado, last) has the 4px green top border and the "Recomendado" seal.
 - **Comparison grid:** every plan item in rows, P/M/G in columns with a check icon or a dash plus visually hidden "Incluído"/"Não incluído", grouped by direction, the G column tinted. The header row sticks under the nav while scrolling; on mobile the columns shrink and a legend "P = Essencial · M = Padrão · G = Avançado" sits above the table.
-- **Condições:** §1 to §4 in a card right after the grid, never small centered print.
+- **Condições:** four titled conditions in a card right after the grid, never small centered print.
 - **Sob Medida:** a dark grid block with a secondary button.
 
 ### Catalog tables
