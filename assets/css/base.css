@@ -70,8 +70,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #3F
 #nav-menu a:not(.b1):hover{text-decoration:underline}
 #nav-menu a[aria-current="page"]{color:#2A6E0B;box-shadow:inset 3px 0 0 #3FA110;padding-left:12px}
 #nav-menu .b1{margin-top:16px}
-@media (min-width: 768px){#nav-menu{display:none}}
-@media (max-width: 767px){.nl,.hdr-cta{display:none !important}.burger{display:inline-grid}}
+@media (min-width: 960px){#nav-menu{display:none}}
+@media (max-width: 959px){.nl,.hdr-cta{display:none !important}.burger{display:inline-grid}}
 .capa{padding-top:73px}
 .capa-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:48px 72px;align-items:center;padding-top:72px;padding-bottom:88px}
 .capa-txt{display:flex;flex-direction:column;gap:22px;min-width:0}
@@ -114,7 +114,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #3F
 .rod-top{display:flex;flex-wrap:wrap;gap:32px 64px}
 .rod-logo{align-self:flex-start;display:inline-flex;align-items:center;min-height:44px}
 .rod-logo img{width:150px;height:auto;display:block}
-.rod-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:24px;flex:1 1 520px}
+.rod-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:24px;flex:1 1 520px}
 .rod-cols p{margin:0 0 4px;font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#E8EBE6}
 .rod-cols ul{list-style:none;margin:0;padding:0}
 .rod-cols a{color:#9BA3AE;text-decoration:none;display:flex;align-items:center;min-height:44px}

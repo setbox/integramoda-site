@@ -43,7 +43,7 @@
   });
   window.addEventListener('scroll', agendar, { passive: true });
   window.addEventListener('resize', function () {
-    if (window.innerWidth >= 768 && !menu.hidden) abrirMenu(false);
+    if (window.innerWidth >= 960 && !menu.hidden) abrirMenu(false);
     agendar();
   });
   atualizar();

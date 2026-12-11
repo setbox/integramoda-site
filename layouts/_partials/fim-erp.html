@@ -4,7 +4,18 @@
 {{- range $i, $x := site.Data.erps -}}{{- if eq $x.slug $e.slug -}}{{- $pos = $i -}}{{- end -}}{{- end -}}
 {{- $itens := "" -}}
 {{- range slice 1 2 3 -}}{{- $o := index site.Data.erps (mod (add $pos .) $total) -}}{{- $itens = printf `%s<li><a href="integracao-%s.html">%s</a></li>` $itens $o.slug $o.nome -}}{{- end }}
-<section id="outros" class="faq-sec" style="padding: 88px 0" aria-labelledby="outros-t"><div class="w grp">
+<section id="antes" class="faq-sec" style="padding: 88px 0" aria-labelledby="antes-t"><div class="w grp">
+<div class="side"><p class="fl2" aria-hidden="true">Antes de decidir</p><h2 class="t" id="antes-t">Ainda está avaliando?</h2></div>
+<div class="artigo">
+<ul>
+<li><a href="calculadora-de-redigitacao.html">Calculadora da redigitação</a>: quanto custa digitar a ficha de novo no {{ $e.nome }}.</li>
+<li><a href="checklist-integracao.html">Checklist de integração</a>: o que a sua empresa precisa ter antes.</li>
+<li><a href="como-integrar-plm-e-erp.html">Como integrar PLM e ERP</a>: o passo a passo, e quem faz o quê.</li>
+<li><a href="erp-com-ficha-tecnica-precisa-de-plm.html">O ERP já tem ficha técnica</a>: veja se você ainda precisa de um PLM.</li>
+</ul>
+</div>
+</div></section>
+<section id="outros" class="faq-sec sec-cinza" style="padding: 88px 0" aria-labelledby="outros-t"><div class="w grp">
 <div class="side"><p class="fl2" aria-hidden="true">Outros ERPs</p><h2 class="t" id="outros-t">Usa outro ERP?</h2></div>
 <div class="artigo">
 <ul class="outros">{{ $itens | safeHTML }}<li><a href="integracao-colecao-moda.html">Ver os {{ $total }} ERPs</a></li></ul>
