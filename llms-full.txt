@@ -1,0 +1,2025 @@
+# Integra Moda
+
+> Integra Moda integra o PLM Coleção Moda ao ERP de marcas de moda brasileiras, nas duas direções, sem redigitação. A implantação está incluída na mensalidade.
+
+- Para quem é: marcas e confecções que usam a Coleção Moda e um ERP.
+- A Integra Moda é uma marca própria, que pertence à Setbox. Não é a Coleção Moda, que é o PLM de outra empresa (https://www.colecao.moda/), nem o programa de consultoria de mesmo nome.
+- ERPs atendidos: TOTVS Moda, Sisplan, Linx, Senior, Adsomos, Consistem, Excia, Systêxtil, Virtual Age, Vexta, Organiza Têxtil, Produtec. Outros, sob consulta.
+- Preços em dezembro de 2026: Essencial R$ 390/mês, Padrão R$ 590/mês, Avançado R$ 690/mês. Sem custo de implantação, contrato mínimo de 24 meses. O token da Coleção Moda é contratado à parte.
+- Contato: contato@setbox.com.br, WhatsApp +55 41 99907-3688.
+
+
+---
+
+Fonte: https://integramoda.com.br/integracao-colecao-moda.html
+
+## Integração da Coleção Moda com o seu ERP
+
+A Integra Moda liga a Coleção Moda, o PLM da sua marca, ao ERP da sua empresa. O estilo para de redigitar, e a fábrica recebe a peça como ela foi aprovada.
+
+Falar com a equipe Ver os preços
+
+### O que é a integração da Coleção Moda com o ERP?
+
+É a ligação que faz os cadastros do ERP aparecerem na Coleção Moda e a peça aprovada na Coleção Moda chegar ao ERP, sem planilha e sem digitar duas vezes.
+
+A Coleção Moda é um software de PLM: cuida da peça da ideia à aprovação. O ERP cuida de compra, produção, estoque e nota fiscal. São sistemas de empresas diferentes, e a Integra Moda fica no meio dos dois.
+
+### O que vai e o que volta?
+
+Direção | O que passa | Planos
+Do ERP para a Coleção Moda | Tecidos, aviamentos, fornecedores, preços, cores, tamanhos e grades | Todos
+Da Coleção Moda para o ERP | Peça com grade e SKU, consumo, composição e imagem de capa. O código do ERP volta para a peça | Padrão e Avançado
+Cadastro completo no ERP | Tabela de medidas, estampas, custo e detalhes de produção | Avançado
+
+É o que os planos suportam. O que vale para a sua empresa é definido com a sua equipe no Mapeamento de Campos. Veja o catálogo de possibilidades completo.
+
+### O que é preciso para integrar?
+
+Três contratos ativos, um de cada lado e um no meio: Coleção Moda, ERP e Integra Moda. Depois, os acessos:
+
+- Token da Coleção Moda: a chave que deixa a integração ler e gravar dados. Você pede direto à Coleção Moda, e ele é pago à parte.
+- Acesso ao ERP: endereço e credencial, liberados pela sua TI ou pelo fornecedor.
+- Uma pessoa que decide: quem conhece as regras da casa e aprova o mapeamento.
+
+Com os acessos testados, a implantação leva até 15 dias úteis.
+
+### Quanto custa?
+
+Plano | Mensalidade | Até onde vai
+Essencial | R$ 390 | Cadastros do ERP chegam à Coleção Moda
+Padrão | R$ 590 | Os dois sentidos
+Avançado | R$ 690 | Os dois sentidos, com o cadastro completo da peça
+
+A implantação está incluída. O contrato mínimo é de 24 meses. Veja usuários, limites e condições em Preços.
+
+### Perguntas sobre a integração
+
+#### A Integra Moda é da Coleção Moda?
+
+Não. São empresas diferentes e parceiras comerciais. O site oficial do PLM é colecao.moda, e a Integra Moda é uma marca própria.
+
+#### Preciso trocar de PLM ou de ERP?
+
+Não. A integração liga os sistemas que você já usa, e cada equipe continua no seu.
+
+#### Meu ERP não está na lista. E agora?
+
+Avaliamos sob consulta. O ERP não precisa ter uma API moderna: web service e acesso direto à base, por exemplo, também podem servir.
+
+#### Quem cuida depois que fica pronta?
+
+A nossa equipe. Você acompanha tudo em um painel, com 90 dias de histórico, aviso de falha por e-mail e reprocessamento.
+
+### Ainda está montando a coleção?
+
+Veja o guia de coleção de moda, com exemplo de mix, cronograma, custo e grade.
+
+---
+
+Fonte: https://integramoda.com.br/
+
+## Cada marca integra de um jeito. A sua também.
+
+Integrar a Coleção Moda ao seu ERP é o começo: cada integração é definida com a sua equipe e desenvolvida para as regras da sua empresa. Manter funcionando é o nosso trabalho, com histórico, reprocessamento e suporte.
+
+Falar com a equipe Ver como funciona
+
+Um produto
+
+Para o ERP Do ERP
+
+Ficha técnica · folha 01/01 REF. 1007 · Vestido midi
+
+Sucesso
+
+Coleção: Verão 27
+
+Grade: PP a GG
+
+Cores: 3
+
+Item | Componente | Consumo
+01 | Viscose lisa, largura 1,45 m | 1,42 m
+02 | Botão de coco 12 mm | 6 un
+03 | Etiqueta de composição | 1 un
+
+- Aprovada
+- Convertida
+- No ERP
+- Código de volta
+
+Ficha técnica · folha 01/01 INSUMO 0213 · Viscose lisa
+
+Sucesso
+
+Largura: 1,45 m
+
+Gramatura: 120 g/m²
+
+Composição: 100% CV
+
+Item | Componente | Valor
+01 | Preço por metro | R$ 18,90
+02 | Cores na cartela | 8
+03 | Código do fornecedor | F-0412
+
+- No ERP
+- Lido
+- Convertido
+- Na Coleção Moda
+
+Uma integração, as duas direções. Dados ilustrativos.
+
+### Da ficha técnica ao ERP, sem ninguém redigitar.
+
+Os cadastros do ERP chegam à Coleção Moda e a peça aprovada volta para o ERP. O que vai em cada direção é definido com a sua equipe, e o plano diz até onde a integração vai.
+
+-
+
+#### A Coleção Moda avisa
+
+Protótipos, produtos, materiais e coleções criados ou alterados na Coleção Moda chegam à Integra Moda na hora, sem exportar arquivo e sem digitar de novo.
+
+-
+
+#### As regras da sua empresa entram
+
+Cada campo é convertido para o formato do seu ERP com as regras, obrigatoriedades e validações definidas com a sua equipe no Mapeamento de Campos.
+
+-
+
+#### O ERP recebe
+
+Os dados chegam ao ERP pela API dele. Se o ERP estiver fora do ar, a execução é refeita sozinha. Se ele recusar um cadastro, o erro fica registrado no histórico, com a resposta do ERP.
+
+#### Do ERP para a Coleção Moda
+
+Lista de entrada · o que chega no PLM
+
+- Tecidos e aviamentos, com fornecedor, preço e custo
+- Cartela de cores, tamanhos e grades
+- O estilista monta a ficha com insumos reais
+
+#### Da Coleção Moda para o ERP
+
+Lista de saída · o que volta pronto
+
+- A peça aprovada, com grade e SKU por cor e tamanho
+- Ficha técnica com o consumo de tecidos e aviamentos
+- O código do ERP de volta na peça
+
+O que cada plano inclui está em Preços. Tudo o que dá para integrar está nas possibilidades de integração.
+
+#### Implantação incluída em todos os planos.
+
+- Etapa 1/3 · passos 01 a 04
+
+Levantamento e mapeamento
+
+Levantamento de campos, construção do Mapeamento de Campos, configuração de credenciais e estruturação do ambiente
+
+- Etapa 2/3 · passo 05
+
+Desenvolvimento
+
+Autenticação com a API do ERP, mapeamento de campos e sincronização de protótipos, produtos, coleções, materiais, grades, preços e imagens
+
+- Etapa 3/3 · passo 06
+
+Testes e homologação
+
+Validação completa, correções e aceite final com documentação técnica incluída
+
+Ver o detalhe em 6 passos
+
+### A integração tem quem cuide, todo dia.
+
+Cada sincronização fica registrada: o que a Coleção Moda enviou, o que foi para o ERP e o que o ERP respondeu. Quando algo falha, você vê no painel na hora, sem abrir chamado para saber se o dado chegou.
+
+- Status de cada integração em tempo real, com reprocessamento automático em caso de falha
+- 90 dias de histórico completo, com o payload (os dados exatos de cada envio) retido para reprocessamento manual
+- Alerta de falha por e-mail, com destinatários e frequência configuráveis
+- Tarefas agendadas para imagens, preços, grades e outros dados
+- Todas as marcas da empresa em um painel, sem custo por marca
+- Plataforma no ar 24 horas, suporte em dias úteis
+
+A integração não depende de quem a construiu. Monitoramento, histórico, reprocessamento e suporte seguem, independentemente de quem esteja na sua empresa ou na nossa.
+
+Exemplo de execução: a peça REF-1007 enviada ao ERP, com o que foi recebido e o que voltou.
+
+O painel: status de cada integração em tempo real.
+
+### Compatível com os principais ERPs do setor têxtil.
+
+Conectores desenvolvidos e mantidos pela equipe da Integra Moda. Novos ERPs sob consulta.
+
+ERPs com conector disponível Cód. | ERP | Segmento
+C01 | TOTVS Moda | Têxtil e moda
+C02 | Sisplan | Têxtil e confecção
+C03 | Linx | Varejo e moda
+C04 | Senior Sistemas | Gestão empresarial
+C05 | Adsomos | Gestão empresarial
+C06 | Consistem | Gestão empresarial
+C07 | Excia | Têxtil e indústria
+C08 | Systextil | Têxtil e confecção
+C09 | Virtual Age | Têxtil e moda
+C10 | Vexta | Têxtil e confecção
+C11 | Organiza Têxtil | Têxtil e confecção
+C12 | Produtec | Têxtil e confecção
+Conectores disponíveis | 12
+
+Conector disponível quer dizer que a comunicação com aquele ERP já está resolvida. A integração em si continua sendo desenvolvida para a sua empresa: quais campos, em qual formato, com quais regras. Dois clientes com o mesmo ERP têm integrações diferentes. Entenda o que já está pronto e o que não está
+
+### Seu PLM e seu ERP conversando, sem redigitação.
+
+Sem custo de implantação. Você paga uma mensalidade, a partir da assinatura, e escolhe até onde a integração vai.
+
+Tamanho P
+
+#### Essencial
+
+Os cadastros do ERP chegam à Coleção Moda. O estilista monta a ficha com insumos reais.
+
+R$ 390 /mês
+
+Usuários: 1
+
+Requisições/mês: 2.000
+
+Quero o Essencial por e-mail Tamanho M
+
+#### Padrão
+
+Os dois sentidos. A peça aprovada vai para o ERP e o código volta para a Coleção Moda.
+
+R$ 590 /mês
+
+Usuários: 3
+
+Requisições/mês: 5.000
+
+Quero o Padrão por e-mail Tamanho G
+
+#### Avançado
+
+Recomendado
+
+O cadastro completo da peça no ERP, com medidas, estampas, custo e produção.
+
+R$ 690 /mês
+
+Usuários: 9
+
+Requisições/mês: 10.000
+
+Quero o Avançado por e-mail
+
+Nos três planos: contrato mínimo de 24 meses e token da Coleção Moda contratado à parte.
+
+Itens incluídos em cada plano: Essencial, Padrão e Avançado Grade de itens · 24 linhas O que cada tamanho inclui | Essencial | Padrão | Avançado
+Do ERP para a Coleção Moda | | |
+Tecidos, com composição, largura e gramatura | Incluído | Incluído | Incluído
+Aviamentos | Incluído | Incluído | Incluído
+Fornecedores de tecido e de aviamento | Incluído | Incluído | Incluído
+Preço e custo dos insumos | Incluído | Incluído | Incluído
+Descrição e preço da peça vindos do ERP | Incluído | Incluído | Incluído
+Cartela de cores | Incluído | Incluído | Incluído
+Tamanhos e grades | Incluído | Incluído | Incluído
+Opções de campos: grupo, linha, marca, etiqueta | Incluído | Incluído | Incluído
+Imagens dos insumos | Incluído | Incluído | Incluído
+Envio para o ERP | | |
+Peça ou protótipo: referência, descrição, coleção, marca e tipo de peça | Não incluído | Incluído | Incluído
+Variantes e grade, com SKU por cor e tamanho | Não incluído | Incluído | Incluído
+Código do ERP de volta na peça | Não incluído | Incluído | Incluído
+Consumo de tecidos e aviamentos (ficha técnica) | Não incluído | Incluído | Incluído
+Composição | Não incluído | Incluído | Incluído
+Imagem de capa | Não incluído | Incluído | Incluído
+Envio completo | | |
+Tabela de medidas | Não incluído | Não incluído | Incluído
+Estampas | Não incluído | Não incluído | Incluído
+Precificação e custo da peça | Não incluído | Não incluído | Incluído
+Detalhes de produção e terceiros | Não incluído | Não incluído | Incluído
+Consulta à integração pelo seu assistente de IA (MCP) | Não incluído | Não incluído | Incluído
+Usuários e requisições | | |
+Usuários incluídos | 1 | 3 | 9
+Requisições por mês | 2.000 | 5.000 | 10.000
+Só aviso por e-mail, sem cobrança, até | 2.400 | 6.000 | 12.000
+Acima disso | Todo o excedente, a R$ 49 a cada 1.000
+
+#### Condições
+
+Todos os planos: Plataforma no ar 24 horas, histórico de 90 dias, alertas de falha por e-mail e suporte em dias úteis.
+
+Usuários e requisições: Usuário adicional: R$ 49/mês. Uma requisição é uma execução completa de integração (um evento recebido da Coleção Moda ou uma ida ao ERP para buscar dados), e reprocessamento não conta. Até 20% acima do limite do plano, só um aviso por e-mail; acima disso, todo o excedente é cobrado a R$ 49 a cada 1.000 requisições, no mês seguinte.
+
+Contrato de 24 meses: Contrato mínimo de 24 meses, contados da assinatura, com a correção de defeitos da integração incluída na mensalidade durante todo o contrato.
+
+Token da Coleção Moda: O token de acesso à API da Coleção Moda, a chave que permite à integração ler e gravar dados nela, é contratado pela sua empresa direto com a Coleção Moda, fora desta mensalidade.
+
+Prefere conversar antes de escolher? WhatsApp (41) 99907-3688 ou contato@setbox.com.br
+
+#### Sob Medida: precisa de algo fora dos planos?
+
+Contratado junto com qualquer plano, com orçamento próprio para o seu escopo.
+
+Pedir orçamento por e-mail
+
+- Reserva de tecidos e aviamentos
+- Migração de dados históricos
+- Ordem de produção
+- Etapa movida pelo ERP
+- Pedido
+- Estoque
+
+### Cada coleção redigitada tem um custo invisível.
+
+Se a sua equipe ainda passa dados do PLM para o ERP digitando ou importando planilha, conte como é hoje. A gente mostra o que muda no seu cenário e qual plano serve para ele.
+
+Falar com a equipe por e-mail Conversar no WhatsApp E-mail: contato@setbox.com.br
+
+WhatsApp: (41) 99907-3688
+
+---
+
+Fonte: https://integramoda.com.br/integracao-totvs-moda.html
+
+## Integração da Coleção Moda com o TOTVS Moda
+
+A peça nasce na Coleção Moda e chega ao TOTVS Moda sem ninguém digitar de novo. Tecidos, cores e grades cadastrados no ERP fazem o caminho inverso.
+
+Falar com a equipe Ver os preços
+
+Ficha da integração
+
+ERP: TOTVS Moda
+
+Situação: Disponível
+
+Do ERP para a Coleção Moda: Todos os planos
+
+Da Coleção Moda para o ERP: Padrão e Avançado
+
+Implantação: Incluída, em até 15 dias úteis depois dos acessos
+
+Mensalidade: A partir de R$ 390
+
+### A peça entra no TOTVS Moda como protótipo ou já aprovada?
+
+É a primeira decisão do projeto, porque define quantos cadastros o ERP vai receber e em que momento da coleção.
+
+Escolha | Bom quando | Cuidado
+Enviar desde o protótipo | Compras e engenharia precisam enxergar a peça cedo | Peça cancelada também vai existir no ERP
+Enviar só a aprovada | O ERP deve guardar apenas o que vai ser vendido | O prazo entre aprovar e produzir fica mais curto
+
+Muitas marcas ficam no meio do caminho: a peça só segue quando passa por uma etapa escolhida da Coleção Moda, como a aprovação da peça-piloto.
+
+### Por que a grade pede mais atenção do que o resto?
+
+Segundo a TOTVS, o TOTVS Moda cadastra produto e matéria-prima com grade nativa: cor e tamanho não viram uma referência nova. É prático para a operação, mas exige que os dois sistemas falem das mesmas cores e dos mesmos tamanhos.
+
+Três situações que valem conferir antes de começar:
+
+- a mesma cor com dois nomes, como "off white" na criação e "cru" no ERP;
+- tamanhos que o estilo usa e o ERP ainda não tem;
+- aviamento que muda com a cor da peça, como o zíper que acompanha o tecido.
+
+### O TOTVS Moda já tem API para PLM. O que a Integra Moda acrescenta?
+
+As novidades publicadas pela TOTVS mostram recursos para receber protótipos e cadastros vindos de um PLM. A API é a porta de entrada. Ela não decide o que fazer quando falta um campo, nem avisa a sua equipe quando um cadastro é recusado.
+
+A Integra Moda cuida desse meio: aplica as regras da sua empresa, guarda 90 dias de histórico com a resposta do ERP, refaz o que falhou e avisa por e-mail.
+
+### Perguntas sobre Coleção Moda e TOTVS Moda
+
+#### Qual versão do TOTVS Moda eu preciso ter?
+
+Conferimos no levantamento. A TOTVS cita recursos para PLM a partir da versão 2301, e o que importa é quais acessos estão liberados na sua instalação.
+
+#### Uso o Virtual Age. É a mesma integração?
+
+Sim. Virtual Age é o nome anterior do TOTVS Moda. Veja a página sobre Coleção Moda e Virtual Age.
+
+#### E se a minha empresa usa Protheus ou outro sistema da TOTVS?
+
+É outro ERP, com outra estrutura. Avaliamos sob consulta, antes de qualquer compromisso.
+
+### Usa outro ERP?
+
+- Sisplan
+- Linx
+- Senior
+- Ver os 12 ERPs
+
+O que vai em cada direção é definido com a sua equipe e depende do plano e do que o seu ERP disponibiliza. TOTVS Moda é marca do seu fabricante, e a Integra Moda é um produto independente.
+
+---
+
+Fonte: https://integramoda.com.br/integracao-sisplan.html
+
+## Integração da Coleção Moda com o Sisplan
+
+No Sisplan, a ficha técnica alimenta custo, compra e produção. A integração faz essa ficha chegar da Coleção Moda sem erro de digitação.
+
+Falar com a equipe Ver os preços
+
+Ficha da integração
+
+ERP: Sisplan
+
+Situação: Disponível
+
+Do ERP para a Coleção Moda: Todos os planos
+
+Da Coleção Moda para o ERP: Padrão e Avançado
+
+Implantação: Incluída, em até 15 dias úteis depois dos acessos
+
+Mensalidade: A partir de R$ 390
+
+### Quanto custa um número digitado errado?
+
+Imagine uma blusa que gasta 1,42 m de tecido. Ao copiar a ficha, alguém digita 1,24 m. Em um corte de 500 peças, faltam 90 metros.
+
+Ninguém percebe na hora. O Sisplan calcula o custo e a necessidade de compra com o número que recebeu, e o erro só aparece na mesa de corte. Com a integração, o consumo aprovado na Coleção Moda é o mesmo que chega ao ERP.
+
+Exemplo ilustrativo.
+
+### Qual sistema manda em cada informação?
+
+Um dado só pode ter um dono. Esta é uma divisão comum, e a sua empresa pode escolher outra:
+
+Informação | Quem manda | Quem recebe
+Tecidos, aviamentos e preços | Sisplan | Coleção Moda
+Cores e grades | Sisplan | Coleção Moda
+Desenho, medidas e consumo | Coleção Moda | Sisplan
+Código da peça | Sisplan | Coleção Moda
+
+### E a peça que repete de uma coleção para outra?
+
+Segundo a Sisplan, a ficha e a estrutura podem ser reaproveitadas entre coleções. Nesse caso a peça já existe no ERP, e cadastrar de novo criaria uma duplicata.
+
+O levantamento define como tratar: localizar a peça pela referência e atualizar, ou criar uma nova quando a mudança for grande. Também é possível buscar no ERP os dados de um cadastro que já existe.
+
+### Perguntas sobre Coleção Moda e Sisplan
+
+#### Preciso contratar a API Sisplan?
+
+A Sisplan apresenta a API como um item próprio. Confirme com ela se a sua licença já inclui o acesso.
+
+#### A integração cria a ordem de produção no Sisplan?
+
+Não nos três planos. A ficha chega pronta para o seu PPCP, e a ordem de produção pode ser contratada como Sob Medida.
+
+#### Trabalho com facção. Isso entra?
+
+Detalhes de produção e de terceiros fazem parte do plano Avançado.
+
+### Usa outro ERP?
+
+- Linx
+- Senior
+- Adsomos
+- Ver os 12 ERPs
+
+O que vai em cada direção é definido com a sua equipe e depende do plano e do que o seu ERP disponibiliza. Sisplan é marca do seu fabricante, e a Integra Moda é um produto independente.
+
+---
+
+Fonte: https://integramoda.com.br/integracao-linx.html
+
+## Integração da Coleção Moda com o Linx
+
+Para a marca que cria e também vende. A peça sai da Coleção Moda com grade, imagem e preço definidos, sem novo cadastro antes de chegar à loja.
+
+Falar com a equipe Ver os preços
+
+Ficha da integração
+
+ERP: Linx
+
+Situação: Disponível
+
+Do ERP para a Coleção Moda: Todos os planos
+
+Da Coleção Moda para o ERP: Padrão e Avançado
+
+Implantação: Incluída, em até 15 dias úteis depois dos acessos
+
+Mensalidade: A partir de R$ 390
+
+### Qual sistema da Linx a sua empresa usa?
+
+"Linx" pode ser mais de um sistema, e essa é a primeira resposta de que precisamos.
+
+Sistema | Perfil mais comum
+e-Millennium | Confecção, atacado e operação com muitos canais
+Microvix | Lojas próprias e franquias
+
+Não sabe qual é? Olhe o nome na tela de entrada ou no contrato. Marcas que fabricam e vendem podem ter os dois, e o levantamento define qual recebe a peça primeiro.
+
+### O que a loja precisa saber sobre a peça?
+
+Para o vendedor registrar uma venda, a peça tem de existir no sistema com referência, cor, tamanho, descrição, foto e preço. Uma coleção de 40 modelos, com 4 cores e 5 tamanhos, são 800 códigos.
+
+Quase tudo isso já foi decidido durante a criação. Quando o cadastro é refeito à mão, o lançamento atrasa por motivo bobo: a caixa chegou, mas o caixa não passa.
+
+Exemplo ilustrativo.
+
+### Quem define o preço de venda?
+
+Em marca com loja, o preço passa por mais gente: estilo propõe, comercial ajusta, loja remarca. A integração precisa de uma regra simples. Uma opção é a Coleção Moda enviar o preço de lançamento e, dali em diante, o Linx mandar, inclusive nas promoções.
+
+Assim a liquidação da loja não é desfeita por uma sincronização. O envio de preço e custo da peça faz parte do plano Avançado.
+
+### Perguntas sobre Coleção Moda e Linx
+
+#### As vendas da loja voltam para a Coleção Moda?
+
+Não nos planos. O catálogo cobre cadastro e desenvolvimento de produto. Se você quer ver vendas ao lado da coleção, conte para a gente avaliar.
+
+#### Tenho várias marcas. Pago por marca?
+
+Não. Marcas são ilimitadas dentro do mesmo CNPJ.
+
+#### Tenho franquias com CNPJ próprio. Como fica?
+
+O contrato é por CNPJ. Conte quais empresas do grupo cadastram peças, e indicamos o que faz sentido para o seu caso.
+
+### Usa outro ERP?
+
+- Senior
+- Adsomos
+- Consistem
+- Ver os 12 ERPs
+
+O que vai em cada direção é definido com a sua equipe e depende do plano e do que o seu ERP disponibiliza. Linx é marca do seu fabricante, e a Integra Moda é um produto independente.
+
+---
+
+Fonte: https://integramoda.com.br/integracao-senior.html
+
+## Integração da Coleção Moda com o Senior
+
+O estilo fala em ficha, cor e prova. O ERP fala em estrutura, roteiro e componente. A integração traduz uma língua para a outra.
+
+Falar com a equipe Ver os preços
+
+Ficha da integração
+
+ERP: Senior Sistemas
+
+Situação: Disponível
+
+Do ERP para a Coleção Moda: Todos os planos
+
+Da Coleção Moda para o ERP: Padrão e Avançado
+
+Implantação: Incluída, em até 15 dias úteis depois dos acessos
+
+Mensalidade: A partir de R$ 390
+
+### Como a moda e o ERP chamam a mesma coisa?
+
+O ERP da Senior atende indústrias de muitos setores, então usa palavras de engenharia. Este dicionário ajuda na primeira reunião:
+
+No estilo | Na engenharia | O que é
+Ficha técnica | Estrutura | A lista do que compõe a peça
+Tecido e aviamento | Componente | Cada material da lista
+Sequência de costura | Roteiro | As operações, na ordem
+Modelo | Produto | O que vai ser fabricado
+
+Um nome mal traduzido vira campo errado. É por isso que o Mapeamento de Campos é aprovado por quem usa os dois sistemas.
+
+### Por que a ficha errada bagunça o estoque?
+
+No artigo sobre indústria têxtil, a Senior descreve a baixa automática de componentes, o backflushing: ao registrar a peça pronta, o sistema desconta os materiais conforme a ficha.
+
+É rápido, mas confia totalmente no cadastro. Se a ficha diz 6 botões e a peça leva 8, cada lote de mil peças deixa 2 mil botões sobrando no sistema e faltando na prateleira. Enviar a ficha aprovada, sem cópia manual, corrige isso na origem.
+
+### Uma TI para várias empresas do grupo?
+
+É comum que a moda seja uma das empresas de um grupo que usa Senior em todas. Para esse caso, três pontos:
+
+- o contrato e a mensalidade são por CNPJ;
+- cada empresa tem o próprio mapeamento, mesmo com o mesmo ERP;
+- a integração pode começar por uma empresa, e as outras entram depois.
+
+### Perguntas sobre Coleção Moda e Senior
+
+#### O roteiro de produção também vai para o ERP?
+
+Detalhes de produção fazem parte do plano Avançado. O que exatamente vai é definido no levantamento.
+
+#### Preciso de consultoria da Senior durante o projeto?
+
+Precisamos de um contato técnico que libere acesso e tire dúvidas. Pode ser da sua TI ou do fornecedor.
+
+#### Meu ERP tem campos criados só para a minha empresa. Funciona?
+
+Sim. Campos próprios são comuns e entram no mapeamento como os demais, se o ERP permitir acesso a eles.
+
+### Usa outro ERP?
+
+- Adsomos
+- Consistem
+- Excia
+- Ver os 12 ERPs
+
+O que vai em cada direção é definido com a sua equipe e depende do plano e do que o seu ERP disponibiliza. Senior é marca do seu fabricante, e a Integra Moda é um produto independente.
+
+---
+
+Fonte: https://integramoda.com.br/integracao-adsomos.html
+
+## Integração da Coleção Moda com o Adsomos
+
+Uma conversa curta com o suporte do Adsomos resolve metade do projeto. Deixamos a mensagem pronta para você enviar.
+
+Falar com a equipe Ver os preços
+
+Ficha da integração
+
+ERP: Adsomos
+
+Situação: Disponível
+
+Do ERP para a Coleção Moda: Todos os planos
+
+Da Coleção Moda para o ERP: Padrão e Avançado
+
+Implantação: Incluída, em até 15 dias úteis depois dos acessos
+
+Mensalidade: A partir de R$ 390
+
+### O que perguntar ao suporte do Adsomos?
+
+Copie, ajuste e envie. Com as respostas, a nossa primeira reunião já começa pelo que interessa.
+
+Olá! Vamos integrar o nosso PLM, a Coleção Moda, ao ERP. Precisamos saber:
+
+- Qual é a forma de integração disponível na nossa versão (API, web service ou outra)?
+- Ela permite ler e também gravar cadastros?
+- Existe um ambiente de teste?
+- Há documentação que possam nos enviar?
+- Quem é o contato técnico para dúvidas?
+
+### O que a moda tem que outros setores não têm?
+
+A Adsomos, de Brusque, em Santa Catarina, atende têxtil e também metalurgia, química, distribuidoras e lojas. Em um sistema usado por setores tão diferentes, vale conferir onde a sua empresa guarda o que só a moda tem:
+
+- Coleção: é um campo próprio ou foi improvisada em outro?
+- Cor e tamanho: fazem parte do produto ou cada um é um código separado?
+- Composição: está em texto livre ou em percentual?
+- Etapa da peça: o ERP sabe que ela ainda está em prova?
+
+Não existe resposta errada. Cada uma muda o desenho da integração.
+
+### Comece trazendo, depois envie
+
+#### Primeiro, os cadastros chegam
+
+No plano Essencial, tecidos, aviamentos, cores e grades do ERP aparecem na Coleção Moda. É de leitura, então o risco é baixo.
+
+#### Depois, a peça vai
+
+No Padrão, a peça aprovada segue para o ERP com variantes, consumo e imagem, e o código volta.
+
+#### Por fim, o cadastro completo
+
+No Avançado entram tabela de medidas, estampas, custo e detalhes de produção.
+
+### Perguntas sobre Coleção Moda e Adsomos
+
+#### E se o meu Adsomos não tiver uma API?
+
+Ainda pode dar certo por web service ou por outra forma de acesso. Avaliamos antes de você assumir qualquer compromisso.
+
+#### Posso subir de plano no meio do contrato?
+
+Sim, a qualquer momento. O valor novo vale a partir da mensalidade seguinte.
+
+#### Quem fala com o suporte do ERP durante o projeto?
+
+A sua empresa abre a porta, porque o contrato é dela. Depois disso, a nossa equipe conversa com o contato técnico indicado.
+
+### Usa outro ERP?
+
+- Consistem
+- Excia
+- Systêxtil
+- Ver os 12 ERPs
+
+O que vai em cada direção é definido com a sua equipe e depende do plano e do que o seu ERP disponibiliza. Adsomos é marca do seu fabricante, e a Integra Moda é um produto independente.
+
+---
+
+Fonte: https://integramoda.com.br/integracao-consistem.html
+
+## Integração da Coleção Moda com o Consistem
+
+O Consistem mostra quanto a peça custou. A Coleção Moda mostra quanto ela deve custar. Ligados, os dois usam os mesmos materiais e a mesma ficha.
+
+Falar com a equipe Ver os preços
+
+Ficha da integração
+
+ERP: Consistem
+
+Situação: Disponível
+
+Do ERP para a Coleção Moda: Todos os planos
+
+Da Coleção Moda para o ERP: Padrão e Avançado
+
+Implantação: Incluída, em até 15 dias úteis depois dos acessos
+
+Mensalidade: A partir de R$ 390
+
+### Por que o custo do estilo não bate com o da fábrica?
+
+A documentação do Consistem traz um painel de custos para têxtil e confecção que compara o custo apurado com o projetado. Quando a diferença é grande, a causa costuma ser uma destas:
+
+- o estilo usou um preço de tecido antigo;
+- o consumo mudou na modelagem e ninguém avisou custos;
+- a ficha não incluía um aviamento ou um serviço de terceiro.
+
+As duas primeiras são problemas de informação parada. Com o preço vindo do ERP e o consumo indo direto da ficha, elas deixam de depender de alguém lembrar.
+
+### Sua empresa tece, tinge e costura?
+
+Então o mesmo tecido tem duas vidas: é produto para a tecelagem e insumo para a confecção. O estilista só precisa da segunda.
+
+Por isso o levantamento separa o que deve aparecer na Coleção Moda. Fio, malha crua e produto químico ficam no ERP. Tecido acabado, com cor, largura, gramatura e composição, vai para quem desenha.
+
+### Quem precisa estar na conversa?
+
+Área | O que ela decide
+Estilo | Quais informações do tecido ajudam a escolher
+Engenharia e custos | Qual preço vale e como medir o consumo
+PCP | Em que etapa a peça deve chegar ao ERP
+TI | Acesso, credenciais e ambiente de teste
+
+Uma pessoa precisa ter a palavra final. É ela quem aprova o Mapeamento de Campos, o documento que fecha o escopo.
+
+### Perguntas sobre Coleção Moda e Consistem
+
+#### A apuração de custos muda?
+
+Não. Ela continua no Consistem, com as suas regras. A integração só melhora o dado que entra.
+
+#### A integração alcança a fiação e a tinturaria?
+
+O foco é o desenvolvimento da peça. Processos de fábrica ficam no ERP.
+
+#### Dá para ver o estoque de tecido na Coleção Moda?
+
+Sim, como Sob Medida, junto com qualquer um dos planos.
+
+### Usa outro ERP?
+
+- Excia
+- Systêxtil
+- Virtual Age
+- Ver os 12 ERPs
+
+O que vai em cada direção é definido com a sua equipe e depende do plano e do que o seu ERP disponibiliza. Consistem é marca do seu fabricante, e a Integra Moda é um produto independente.
+
+---
+
+Fonte: https://integramoda.com.br/integracao-excia.html
+
+## Integração da Coleção Moda com o Excia
+
+Tecidos e aviamentos do Excia aparecem para o estilista, e a peça aprovada volta para o ERP. Funciona com a instalação em servidor próprio ou em nuvem.
+
+Falar com a equipe Ver os preços
+
+Ficha da integração
+
+ERP: Excia
+
+Situação: Disponível
+
+Do ERP para a Coleção Moda: Todos os planos
+
+Da Coleção Moda para o ERP: Padrão e Avançado
+
+Implantação: Incluída, em até 15 dias úteis depois dos acessos
+
+Mensalidade: A partir de R$ 390
+
+### Custo médio ou última compra: qual vai para o pré-custo?
+
+O Excia calcula o custo médio do material automaticamente. É o número certo para a contabilidade, mas nem sempre para decidir o preço de uma peça que ainda vai ser comprada.
+
+Custo | O que mostra | Melhor para
+Médio | Quanto vale o que está no estoque | Peça feita com tecido que você já tem
+Última compra | Quanto o fornecedor cobrou por último | Coleção que ainda vai comprar tecido
+
+Exemplo: 100 m comprados a R$ 18 e mais 100 m a R$ 22 dão custo médio de R$ 20. Quem precificar a próxima coleção com R$ 20 pode perder R$ 2 por metro. No levantamento, a sua equipe escolhe qual custo a Coleção Moda recebe.
+
+Exemplo ilustrativo. Os custos disponíveis são confirmados no levantamento.
+
+### O meu Excia fica em um servidor da empresa. Muda alguma coisa?
+
+A Excia informa que o sistema pode ser instalado em servidor próprio ou em nuvem. Para o usuário, a integração é igual. Para a TI, há uma diferença:
+
+- Nuvem: peça o endereço e a credencial de acesso ao fornecedor.
+- Servidor próprio: a sua TI também precisa liberar o acesso externo e manter o servidor ligado nos horários de sincronização.
+
+Se o servidor cair no meio do caminho, a execução é refeita depois e fica registrada no histórico.
+
+### O Excia controla protótipos, e a Coleção Moda também. Uso qual?
+
+Escolha um só. Controlar a mesma peça-piloto nos dois sistemas gera duas versões da verdade. Como o desenho, as provas e as aprovações já ficam na Coleção Moda, o caminho mais simples é acompanhar o protótipo nela e mandar para o Excia o que foi aprovado.
+
+### Perguntas sobre Coleção Moda e Excia
+
+#### O MRP continua no Excia?
+
+Sim. O cálculo de necessidade de material é do ERP. A integração entrega a ficha com o consumo que ele usa.
+
+#### Com que frequência os tecidos são atualizados?
+
+A frequência é combinada com a sua equipe, e dá para trazer só o que mudou desde a última vez.
+
+#### A imagem do tecido também vem?
+
+Sim, as imagens dos insumos fazem parte de todos os planos, quando estão cadastradas no ERP.
+
+### Usa outro ERP?
+
+- Systêxtil
+- Virtual Age
+- Vexta
+- Ver os 12 ERPs
+
+O que vai em cada direção é definido com a sua equipe e depende do plano e do que o seu ERP disponibiliza. Excia é marca do seu fabricante, e a Integra Moda é um produto independente.
+
+---
+
+Fonte: https://integramoda.com.br/integracao-systextil.html
+
+## Integração da Coleção Moda com o Systêxtil
+
+Do desenho ao mostruário e à produção. A Coleção Moda cuida da criação, e o Systêxtil cuida da fábrica, do fio à peça pronta.
+
+Falar com a equipe Ver os preços
+
+Ficha da integração
+
+ERP: Systêxtil
+
+Situação: Disponível
+
+Do ERP para a Coleção Moda: Todos os planos
+
+Da Coleção Moda para o ERP: Padrão e Avançado
+
+Implantação: Incluída, em até 15 dias úteis depois dos acessos
+
+Mensalidade: A partir de R$ 390
+
+### O azul do estilista é o mesmo azul da tinturaria?
+
+Para o estilo, "azul-marinho" é uma amostra na cartela. Para quem tinge, é uma receita, que muda conforme a fibra: o mesmo azul pede uma receita no algodão e outra no poliéster.
+
+O Systêxtil, que também cobre beneficiamento, trabalha com formulação e receitas de cores. A integração liga a cor da cartela ao código correspondente no ERP e deixa a receita onde ela pertence, com a tinturaria.
+
+### O que muda entre amostra, mostruário e produção?
+
+Quem vende por representante produz a coleção três vezes, em escalas diferentes:
+
+Fase | Quantidade | O que precisa estar certo
+Amostra | Uma peça | Modelagem e caimento
+Mostruário | Uma por representante | Cor, preço e referência
+Produção | O que foi vendido | Consumo, grade e prazo
+
+O momento de enviar a peça ao ERP costuma ser o começo do mostruário, quando a referência precisa existir para receber pedido. Os modelos que não vendem param ali e não seguem para a produção.
+
+### O Systêxtil já tem um Hub de APIs. Para que a Integra Moda?
+
+A Systêxtil divulga um Hub de APIs para conversar com PLM, modelagem, e-commerce e CRM. É uma boa notícia: significa que há por onde entrar.
+
+O hub abre o caminho do lado do ERP. Alguém ainda precisa ler a Coleção Moda, aplicar as regras da sua marca, gravar no lugar certo e perceber quando algo falha. Esse é o trabalho da Integra Moda.
+
+### Perguntas sobre Coleção Moda e Systêxtil
+
+#### Escreve-se Systextil ou Systêxtil?
+
+As duas formas aparecem por aí. A empresa usa Systêxtil, com acento.
+
+#### A receita de cor vai para a Coleção Moda?
+
+Não. O estilo precisa da cor, e a receita continua na tinturaria.
+
+#### A integração registra pedidos do mostruário?
+
+Pedido não está nos planos e pode ser contratado como Sob Medida.
+
+### Usa outro ERP?
+
+- Virtual Age
+- Vexta
+- Organiza Têxtil
+- Ver os 12 ERPs
+
+O que vai em cada direção é definido com a sua equipe e depende do plano e do que o seu ERP disponibiliza. Systêxtil é marca do seu fabricante, e a Integra Moda é um produto independente.
+
+---
+
+Fonte: https://integramoda.com.br/integracao-virtual-age.html
+
+## Integração da Coleção Moda com o Virtual Age
+
+Virtual Age é o nome anterior do TOTVS Moda. Se na sua empresa todo mundo ainda fala Virtual Age, você está na página certa.
+
+Falar com a equipe Ver os preços
+
+Ficha da integração
+
+ERP: Virtual Age
+
+Situação: Disponível
+
+Do ERP para a Coleção Moda: Todos os planos
+
+Da Coleção Moda para o ERP: Padrão e Avançado
+
+Implantação: Incluída, em até 15 dias úteis depois dos acessos
+
+Mensalidade: A partir de R$ 390
+
+### Virtual Age e TOTVS Moda são o mesmo sistema?
+
+Sim. A Virtual Age nasceu em Cianorte, no Paraná, e foi comprada pela TOTVS em maio de 2014. A documentação da TOTVS trata o sistema como TOTVS Moda e ainda traz Virtual Age em várias páginas.
+
+Para a integração, o nome no contrato não faz diferença. O que muda o trabalho é a idade da base e as personalizações feitas ao longo dos anos.
+
+### O que arrumar em uma base com muitos anos de uso?
+
+Quem usa o sistema há tempo costuma carregar cadastros que ninguém mais abre. Tudo o que estiver ativo aparece para o estilista, então uma limpeza curta antes melhora o resultado:
+
+- Cores repetidas: escolha uma e inative as outras.
+- Tecidos fora de linha: inative para que ninguém monte uma peça com eles.
+- Fornecedores antigos: deixe ativos só os que ainda vendem para você.
+- Descrições abreviadas: troque por nomes que o estilo entenda sem perguntar ao PCP.
+
+A implantação carrega os cadastros ativos. Levar coleções passadas de um sistema para o outro é um projeto à parte, orçado como Sob Medida.
+
+### Três perguntas para fazer à sua TI hoje
+
+#### Qual é a nossa versão?
+
+Uma versão antiga pode não ter os acessos de que a integração precisa.
+
+#### Temos ambiente de homologação?
+
+Com ele, os testes ficam longe da operação. Sem ele, testamos em produção com registros fictícios.
+
+#### O que foi personalizado para nós?
+
+Campos criados sob encomenda entram no levantamento como qualquer outro, desde que alguém saiba para que servem.
+
+### Perguntas sobre Coleção Moda e Virtual Age
+
+#### Preciso migrar para o TOTVS Moda antes de integrar?
+
+Não há uma migração por causa do nome: é o mesmo sistema. Pode ser necessário atualizar a versão, e isso se descobre no levantamento.
+
+#### O histórico de coleções antigas vai para a Coleção Moda?
+
+Não na implantação padrão, que começa pela coleção em desenvolvimento. O histórico continua no ERP.
+
+#### Onde vejo os detalhes de grade e protótipo?
+
+Na página sobre Coleção Moda e TOTVS Moda, que trata do mesmo sistema.
+
+### Usa outro ERP?
+
+- Vexta
+- Organiza Têxtil
+- Produtec
+- Ver os 12 ERPs
+
+O que vai em cada direção é definido com a sua equipe e depende do plano e do que o seu ERP disponibiliza. Virtual Age é marca do seu fabricante, e a Integra Moda é um produto independente.
+
+---
+
+Fonte: https://integramoda.com.br/integracao-vexta.html
+
+## Integração da Coleção Moda com o Vexta
+
+Roupa, calçado e bolsa na mesma coleção. Cada um tem a sua grade, e todos precisam chegar ao Vexta sem recadastro.
+
+Falar com a equipe Ver os preços
+
+Ficha da integração
+
+ERP: Vexta ERP
+
+Situação: Disponível
+
+Do ERP para a Coleção Moda: Todos os planos
+
+Da Coleção Moda para o ERP: Padrão e Avançado
+
+Implantação: Incluída, em até 15 dias úteis depois dos acessos
+
+Mensalidade: A partir de R$ 390
+
+### Como lidar com grades diferentes na mesma coleção?
+
+O Vexta atende confecção, calçados e acessórios. Uma marca que faz os três convive com tamanhos que não conversam entre si:
+
+Produto | Grade de exemplo | Códigos em 3 cores
+Camiseta | PP, P, M, G, GG | 15
+Calça | 36 a 46, de 2 em 2 | 18
+Sapato | 34 a 39 | 18
+Bolsa | Único | 3
+
+A saída é dar nome a cada grade e usar o mesmo nome nos dois sistemas. O estilista escolhe "Calçado feminino", e os números certos aparecem.
+
+Exemplo ilustrativo.
+
+### A peça-piloto deve existir no ERP?
+
+Depende do que você faz com ela depois. O Vexta prevê, por exemplo, dar saída em peças-piloto reprovadas como ponta de estoque. Se a sua marca vende as pilotos, elas precisam de cadastro. Se elas ficam no acervo, a Coleção Moda basta.
+
+### O que acontece quando falta informação na ficha?
+
+O módulo de engenharia do Vexta aponta inconsistências na ficha. Só que, a essa altura, a peça já saiu das mãos do estilo.
+
+Com a integração, a conferência começa antes:
+
+- o campo obrigatório é verificado antes do envio, conforme as regras da sua empresa;
+- se o ERP recusar, a resposta dele fica no histórico;
+- os responsáveis recebem um aviso por e-mail;
+- depois de corrigir, basta reprocessar.
+
+### Perguntas sobre Coleção Moda e Vexta
+
+#### Calçado tem ficha técnica diferente. A integração aceita?
+
+Sim. O mapeamento pode variar por tipo de produto, e isso é combinado no levantamento.
+
+#### Vendo no atacado e no varejo. Preciso de dois cadastros?
+
+Na Coleção Moda, não: a peça é uma só. As tabelas de preço de cada canal continuam no ERP.
+
+#### Um cadastro recusado conta duas vezes no limite do plano?
+
+Não. Reprocessar não consome requisição.
+
+### Usa outro ERP?
+
+- Organiza Têxtil
+- Produtec
+- TOTVS Moda
+- Ver os 12 ERPs
+
+O que vai em cada direção é definido com a sua equipe e depende do plano e do que o seu ERP disponibiliza. Vexta é marca do seu fabricante, e a Integra Moda é um produto independente.
+
+---
+
+Fonte: https://integramoda.com.br/integracao-organiza-textil.html
+
+## Integração da Coleção Moda com o Organiza Têxtil
+
+Lingerie não se cadastra como jeans, e jeans não se cadastra como tricô. Veja o que muda na integração conforme o que você fabrica.
+
+Falar com a equipe Ver os preços
+
+Ficha da integração
+
+ERP: Organiza Têxtil
+
+Situação: Disponível
+
+Do ERP para a Coleção Moda: Todos os planos
+
+Da Coleção Moda para o ERP: Padrão e Avançado
+
+Implantação: Incluída, em até 15 dias úteis depois dos acessos
+
+Mensalidade: A partir de R$ 390
+
+### O que muda conforme o que você fabrica?
+
+A Organiza, de Erechim, no Rio Grande do Sul, desenvolve sistema para confecção desde 1995 e atende vários segmentos. Cada um tem o seu ponto delicado:
+
+Segmento | O que mais dá erro | O que combinar antes
+Lingerie e praia | Muitos aviamentos pequenos | Unidade de medida de cada um
+Jeans | A lavagem muda a peça | Se cada lavagem é cor ou produto
+Fitness | Tecido com elasticidade | Consumo depois do descanso do tecido
+Uniforme | Personalização por cliente | O que é modelo e o que é pedido
+Tricô | Consumo em gramas de fio | Se o material é fio ou pano
+
+### Como a ficha vira pedido de compra?
+
+O sistema calcula a necessidade de material a partir da ficha técnica. Um conjunto de lingerie que leva 0,85 m de elástico, em 1.200 unidades, pede 1.020 m.
+
+Agora troque metro por centímetro em uma única linha. O cálculo continua "certo", e a compra sai cem vezes errada. Por isso, a conversão de unidades entre os dois sistemas é testada na homologação, com peças reais da sua coleção.
+
+Exemplo ilustrativo.
+
+### Dá para integrar sem um time de TI?
+
+Dá. O que pedimos de uma equipe pequena é pouco:
+
+- uma pessoa que conheça o cadastro, para responder às perguntas do levantamento;
+- o contato do suporte do ERP, para liberar o acesso;
+- meia dúzia de peças de verdade para testar.
+
+O resto do trabalho é nosso, e o plano inclui um treinamento virtual de 1 hora.
+
+### Perguntas sobre Coleção Moda e Organiza Têxtil
+
+#### Como ficam as lavagens do jeans?
+
+São definidas no levantamento. Há marcas que tratam cada lavagem como cor e outras que criam um produto para cada.
+
+#### Uniforme feito sob encomenda entra na integração?
+
+O modelo, sim. O pedido de cada cliente continua no ERP.
+
+#### Começo com qual plano?
+
+Quem tem equipe pequena costuma ir bem com o Essencial. Se a maior dor é cadastrar a peça no ERP, o ponto de partida é o Padrão.
+
+### Usa outro ERP?
+
+- Produtec
+- TOTVS Moda
+- Sisplan
+- Ver os 12 ERPs
+
+O que vai em cada direção é definido com a sua equipe e depende do plano e do que o seu ERP disponibiliza. Organiza Têxtil é marca do seu fabricante, e a Integra Moda é um produto independente.
+
+---
+
+Fonte: https://integramoda.com.br/integracao-produtec.html
+
+## Integração da Coleção Moda com o Produtec
+
+Do modelo aprovado à facção. A Coleção Moda guarda a decisão, e o Produtec recebe a peça pronta para planejar, cortar e mandar costurar.
+
+Falar com a equipe Ver os preços
+
+Ficha da integração
+
+ERP: Produtec
+
+Situação: Disponível
+
+Do ERP para a Coleção Moda: Todos os planos
+
+Da Coleção Moda para o ERP: Padrão e Avançado
+
+Implantação: Incluída, em até 15 dias úteis depois dos acessos
+
+Mensalidade: A partir de R$ 390
+
+### Aprovar o modelo na Coleção Moda ou no Produtec?
+
+A Produtec lista planejamento de coleção e aprovação de modelos entre os seus recursos. A Coleção Moda faz isso também. Antes de integrar, escolha onde mora cada decisão:
+
+Decisão | Sugestão | Motivo
+O modelo entra na coleção? | Coleção Moda | É onde estão o desenho e as provas
+Quantas peças produzir? | Produtec | É onde estão pedido e capacidade
+Em que data corta? | Produtec | É onde está a programação
+
+Assim a aprovação vira o gatilho: modelo aprovado na Coleção Moda, peça criada no Produtec.
+
+### O que a facção precisa receber para não ligar perguntando?
+
+Quem costura fora da fábrica só tem o que está escrito. A Produtec oferece um módulo para facções que recebe as ordens de produção automaticamente. Para a ordem ajudar de verdade, a ficha por trás dela precisa trazer:
+
+- medidas por tamanho, com tolerância;
+- lista de aviamentos e quantidade por peça;
+- acabamentos e tipo de costura;
+- observações de quem fez a peça-piloto.
+
+A maior parte disso nasce no desenvolvimento, dentro da Coleção Moda. Tabela de medidas e detalhes de produção e de terceiros são enviados no plano Avançado.
+
+### Por que a coleção precisa ter o mesmo nome nos dois sistemas?
+
+"Verão 27", "VER/27" e "Alto Verão 2027" parecem iguais para uma pessoa. Para o sistema são três coleções, e o relatório de vendas por coleção sai dividido em três.
+
+Na integração, a lista oficial vem de um sistema só. O outro escolhe entre as opções, sem digitar.
+
+### Perguntas sobre Coleção Moda e Produtec
+
+#### A nota fiscal de envio para a facção é emitida pela integração?
+
+Não. A parte fiscal continua no ERP.
+
+#### E se o modelo mudar depois de aprovado?
+
+Dá para reenviar a cada alteração ou só quando a peça avança de etapa. A regra é da sua empresa.
+
+#### Dá para acompanhar a produção pela Coleção Moda?
+
+A etapa movida pelo ERP pode ser contratada como Sob Medida.
+
+### Usa outro ERP?
+
+- TOTVS Moda
+- Sisplan
+- Linx
+- Ver os 12 ERPs
+
+O que vai em cada direção é definido com a sua equipe e depende do plano e do que o seu ERP disponibiliza. Produtec é marca do seu fabricante, e a Integra Moda é um produto independente.
+
+---
+
+Fonte: https://integramoda.com.br/integracoes.html
+
+## O que é possível integrar entre o PLM e o seu ERP.
+
+Este é o catálogo das possibilidades de integração entre o PLM Coleção Moda e o ERP da sua empresa. Cada implantação é desenvolvida para a sua empresa, e o conjunto que se aplica ao seu caso é definido no levantamento, antes de qualquer compromisso de escopo.
+
+Avaliar o meu cenário por e-mail Como funciona a avaliação
+
+### Antes de tudo, três coisas importantes.
+
+N1
+
+#### Esta página mostra o que a plataforma suporta, não o que está no seu contrato
+
+Cada projeto contrata um conjunto específico de fluxos, escolhido no levantamento e formalizado no Mapeamento de Campos, aprovado antes de o desenvolvimento começar. É esse documento que define o que será integrado, em qual direção e com quais regras. Fluxos fora dele são orçados separadamente, como Sob Medida.
+
+Cada implantação também é desenvolvida para a sua empresa: o mapeamento de campos entre o PLM Coleção Moda e o seu ERP é construído campo a campo, conforme as regras da sua empresa e o que o seu ERP disponibiliza.
+
+N2
+
+#### Nada disso é troca de arquivo
+
+As integrações trocam dados estruturados com o ERP, campo a campo. Nenhuma delas envia ou recebe PDF, CSV ou XLSX, em nenhuma das duas direções. A exceção são imagens: a imagem do insumo vem do ERP e é anexada no PLM, e a imagem aprovada do produto pode ser enviada ao ERP. PDFs da ficha técnica são gerados pelo próprio PLM Coleção Moda.
+
+N3
+
+#### Dado que aparece nos dois sentidos não vai e volta
+
+Preço, cores e consumo aparecem nas duas listas. A direção de cada um é escolhida no levantamento, conforme onde a sua empresa considera que está a informação oficial. Um sistema manda, o outro recebe. Nunca os dois ao mesmo tempo sobre o mesmo campo.
+
+### Ninguém contrata o catálogo inteiro.
+
+A lista completa está logo abaixo, mas quase todo projeto começa por um destes três blocos. Eles resolvem a maior parte da redigitação e são o ponto de partida mais comum. Os demais fluxos entram depois, conforme a prioridade da sua empresa.
+
+Bloco 1/3 · Base
+
+#### Base de implantação
+
+Estruturação do ambiente, autenticação nos dois lados, recepção de eventos, mapeamento de campos base, tratamento de erros e homologação. Não é um fluxo de negócio, é o alicerce sobre o qual todos eles rodam. Está presente em qualquer projeto, e é feita uma vez só.
+
+Bloco 2/3 · Fluxo
+
+#### Ficha técnica gera o produto no ERP
+
+O produto desenvolvido no PLM é cadastrado no ERP com grade, cores, códigos e valores padrão, sem ninguém redigitar. Costuma ser o primeiro bloco porque é onde está o maior volume de digitação manual.
+
+Itens do catálogo: produto, tabela de medidas, ficha técnica e estrutura, código e SKU, imagens, ciclo de vida
+
+Bloco 3/3 · Fluxo
+
+#### Insumos e consumo entre os dois sistemas
+
+Materiais e aviamentos sincronizados, e o consumo por produto alimentando o ERP para gerar ordens e necessidades de compra. Aqui a direção precisa ser definida caso a caso: há empresas em que o insumo nasce no ERP e desce para o PLM, e empresas em que a composição nasce no PLM e sobe para o ERP.
+
+Itens do catálogo: insumos, preços, estoque, reservas · insumos do produto, pré-cadastro de insumo, consumo
+
+#### A implantação está incluída no plano
+
+Qualquer projeto, mesmo o menor, precisa da base de implantação inteira, e ela vem incluída em todos os planos, sem custo à parte. O plano define até onde a integração vai, e o que fica fora dos planos entra como Sob Medida, com orçamento próprio.
+
+Ver os planos
+
+### Sua equipe trabalha com o dado oficial da gestão.
+
+Dados que saem do ERP e passam a estar disponíveis dentro do PLM Coleção Moda, sem ninguém redigitar. Nas linhas abaixo, insumo abrange tanto materiais, ou seja, tecidos e matérias-primas, quanto aviamentos.
+
+Insumo também percorre o caminho inverso. Se na sua empresa o material e a lista de insumos do produto nascem no PLM e precisam chegar ao ERP, os itens correspondentes estão em Do PLM para o ERP: insumos do produto, pré-cadastro de insumo e consumo. A direção de cada um é escolhida no levantamento.
+
+Cód. | Item | O que faz
+Insumos 6 itens
+
+E01 | Materiais | Tecidos e matérias-primas cadastrados no ERP aparecem no PLM, com código, descrição, composição e demais atributos, prontos para uso nas fichas técnicas.
+E02 | Aviamentos | Mesma lógica aplicada ao outro tipo de insumo: botões, zíperes, etiquetas, linhas e demais aviamentos.
+E03 | Preços de insumo | Custos de materiais e aviamentos são atualizados periodicamente, mantendo os cálculos de custo da coleção sempre baseados no valor atual do ERP.
+E04 | Estoque de insumo | Saldo e situação do insumo, por exemplo disponível ou sazonal, ficam visíveis para quem está desenvolvendo a peça. Evita escolher material indisponível e descobrir isso só na produção.
+E05 | Imagens de insumo | A imagem cadastrada no ERP é anexada ao insumo no PLM, facilitando a escolha pela equipe de criação.
+E06 | Reservas de insumo | Reservas de material feitas no ERP ficam visíveis para a equipe de desenvolvimento.
+Cadastros base 6 itens
+
+E07 | Fornecedores | A lista de fornecedores cadastrada no ERP é replicada no PLM, incluindo o vínculo entre insumo e fornecedor quando o ERP disponibiliza essa informação. Traz quem são os fornecedores, não os dados técnicos que cada um fornece.
+E08 | Coleções | As coleções cadastradas no ERP passam a existir no PLM, mantendo a mesma organização de trabalho nos dois sistemas.
+E09 | Cores | A paleta de cores oficial do ERP passa a alimentar os campos de cor do PLM.
+E10 | Estampas | Estampas cadastradas no ERP, com código e imagem, ficam disponíveis para uso nos produtos.
+E11 | Grades de tamanho | As faixas de tamanho ativas no ERP viram opções selecionáveis no PLM, sempre atualizadas.
+E12 | Listas e opções de campos | Listas usadas em campos de cadastro, como linhas, grupos, classificações e tipos, são mantidas alinhadas com o ERP, sem digitação manual.
+Produto 4 itens
+
+E13 | Preços de produto | O preço aprovado no ERP volta para o PLM e fica visível junto ao produto.
+E14 | Consumo de produto | O consumo de insumo por produto calculado no ERP é trazido para o PLM.
+E15 | Tabelas do produto | Tabelas customizadas do produto são preenchidas com informações vindas do ERP, evitando recálculo manual.
+E16 | Cadastros já existentes | A partir do código do produto, a Integra Moda consulta um cadastro que já existe no ERP e traz esses dados para os campos da ficha, sem que ninguém precise abrir o outro sistema. O caso típico é a referência do produto: a plataforma lê os campos dela e preenche os correspondentes na ficha do PLM, conforme o mapeamento definido na configuração.
+
+### O cadastro é feito uma vez e chega pronto ao ERP.
+
+Dados criados durante o desenvolvimento no PLM Coleção Moda e enviados ao ERP, eliminando a redigitação e o erro que vem junto com ela.
+
+Cód. | Item | O que faz
+Produto 6 itens
+
+S01 | Produto | O produto desenvolvido no PLM é cadastrado no ERP, com os atributos definidos pelas equipes.
+S02 | Tabela de medidas | As medidas por tamanho definidas na modelagem são criadas e atualizadas no ERP.
+S03 | Ficha técnica e estrutura | Estrutura do produto, componentes e consumo são enviados ao ERP, normalmente em etapas, acompanhando o avanço do desenvolvimento. O que vai são os dados que alimentam o cadastro no ERP, não o PDF da ficha.
+S04 | Código e SKU | O código ou SKU é gerado pelo ERP e devolvido ao PLM, mantendo uma única fonte de codificação.
+S05 | Imagens do produto | A imagem aprovada no PLM é enviada ao ERP, junto ao cadastro do produto.
+S06 | Ciclo de vida do produto | Avanço de etapa, aprovação e inativação são refletidos no ERP, mantendo os dois sistemas na mesma situação.
+Custo e preço 2 itens
+
+S07 | Custo e pré-custo | Pré-custo, tabela de custos e markup calculados no PLM são enviados ao ERP.
+S08 | Preço do produto | O preço definido no PLM é registrado no ERP.
+Insumos e cores 3 itens
+
+S09 | Cores da coleção | As cores definidas na coleção são cadastradas no ERP.
+S10 | Pré-cadastro de insumo | Insumos ainda em desenvolvimento são pré-cadastrados no ERP, liberando a continuidade do processo antes do cadastro definitivo.
+S11 | Insumos do produto | A lista de materiais e aviamentos usados no produto é enviada ao ERP.
+Documentos e rastreabilidade 2 itens
+
+S12 | Anexar documentos no ERP | Documentos e arquivos do produto são anexados ao registro correspondente no ERP, quando o ERP disponibiliza endpoint para isso. A integração anexa o documento; a geração de ordem de produção e demais rotinas seguem sendo processo do próprio ERP.
+S13 | Histórico de aprovações | O histórico de aprovações do PLM é registrado no sistema de destino, para rastreabilidade.
+
+### Não precisa ligar tudo de uma vez.
+
+A maioria das empresas começa por dois ou três fluxos que resolvem a maior parte da digitação, e amplia depois. Conte qual é a sua dor maior hoje e a gente indica por onde começar.
+
+Falar com a equipe por e-mail
+
+### O ERP é o destino mais comum. Não é o único.
+
+O mesmo mecanismo alcança sistemas de terceiros: o do seu fornecedor de material e qualquer outro que a sua empresa indicar.
+
+T01
+
+#### Dados técnicos consultados no fornecedor
+
+A partir da referência do fornecedor informada no insumo, a Integra Moda consulta o sistema desse fornecedor e preenche os campos técnicos do material no PLM, como cores e características do tecido. A origem aqui é o fornecedor, não o ERP, e a consulta é feita por item, no momento em que a equipe preenche a referência.
+
+T02
+
+#### Eventos para outros sistemas
+
+Eventos do PLM, como criação e alteração de produto, podem ser enviados em tempo real para um sistema externo indicado pela sua empresa, além do ERP. Quais eventos são enviados fica definido na configuração.
+
+T03
+
+#### Solicitações a fornecedores
+
+Solicitações enviadas a fornecedores e parceiros já saem preenchidas com os dados do produto, reduzindo retrabalho e erro de digitação.
+
+### Rotinas que rodam sozinhas dentro do PLM.
+
+Além da troca com o ERP, o mesmo mecanismo automatiza o que acontece só dentro do PLM Coleção Moda. Vale mesmo para quem ainda não vai integrar o ERP agora.
+
+Cód. | Rotina | O que faz
+R01 | Iniciar fluxos de trabalho | Quando as condições definidas pela sua empresa são atendidas, o próximo fluxo de trabalho começa sozinho, sem depender de alguém lembrar de iniciar. Exemplo · Produto com ficha aprovada e insumos definidos inicia o fluxo de modelagem.
+R02 | Iniciar fluxo de trabalho ao avançar de etapa | A entrada do produto em uma etapa específica dispara um novo fluxo de trabalho, encadeando as áreas envolvidas. Exemplo · Ao entrar em "Piloto aprovado", o fluxo de custos começa automaticamente.
+R03 | Calcular tabelas do produto | Calculadoras de custo, preço, quantidade e consumo são executadas automaticamente conforme a regra de negócio da empresa. Exemplo · Tabela de preço por canal recalculada com impostos e markup a cada mudança de custo.
+R04 | Preencher e validar campos | Campos são preenchidos ou validados automaticamente, como geração de código interno e indicadores de disponibilidade. Exemplo · Código interno gerado no cadastro, e um campo indica se o produto já pode seguir para pré-cadastro.
+R05 | Dividir fluxos de trabalho | Um fluxo de trabalho pode ser dividido conforme a característica do produto, direcionando cada caminho para a área correta. Exemplo · Peça com bordado e peça lisa seguem caminhos diferentes a partir da mesma etapa.
+
+### Cada dado tem o seu momento certo.
+
+Nem tudo precisa ser em tempo real, e nem tudo pode esperar a madrugada. O momento de cada integração é definido junto com a sua equipe.
+
+Cód. | Momento | Uso típico
+M1 | Em intervalos programados | Sincronização periódica de cadastros do ERP para o PLM: insumos, preços, fornecedores, grades e estoque.
+M2 | Somente o que mudou | Nas sincronizações periódicas, apenas os registros alterados no ERP desde a última execução são trazidos. Permite atualizar com frequência sem sobrecarregar o sistema de gestão.
+M3 | Ao avançar uma etapa | Envio do produto e dos dados relacionados do PLM para o ERP no momento certo do desenvolvimento.
+M4 | A cada alteração | Reação imediata à criação ou alteração de produto, cor, variante ou insumo.
+M5 | Sob demanda | Consulta pontual ao ERP e reprocessamento manual, quando a equipe precisa forçar uma atualização.
+M6 | A partir de uma solicitação | Integrações disparadas quando uma solicitação é enviada a um fornecedor ou parceiro.
+
+### Seis passos até a integração rodando em produção.
+
+O conjunto exato de possibilidades depende do que o seu ERP disponibiliza. Por isso a conversa começa por um levantamento, não por uma proposta fechada.
+
+- Passo 01/06
+
+#### Levantamento das direções
+
+Quais dados devem ir do ERP para o PLM Coleção Moda e quais devem voltar do PLM para o ERP.
+
+- Passo 02/06
+
+#### Verificação do seu ERP
+
+Quais informações o seu ERP disponibiliza e em qual formato. É aqui que a lista genérica vira a sua lista.
+
+- Passo 03/06
+
+#### Frequência e momento
+
+Definimos quando cada sincronização acontece, conforme a rotina real das suas equipes.
+
+- Passo 04/06
+
+#### Construção do Mapeamento de Campos
+
+Campo a campo, definimos qual informação do PLM corresponde a qual campo do seu ERP, com formatos, conversões de valores e regras de obrigatoriedade.
+
+- Passo 05/06
+
+#### Desenvolvimento
+
+Autenticação com a API do ERP e sincronização de protótipos, produtos, coleções, materiais, grades, preços e imagens, conforme o Mapeamento de Campos aprovado.
+
+- Passo 06/06
+
+#### Testes e homologação
+
+Testes, homologação e aceite com a sua equipe, entrada em produção e acompanhamento das primeiras execuções.
+
+Passo 04 · documento de escopo
+
+#### O Mapeamento de Campos é o documento que define o escopo
+
+O passo 04 é o mais trabalhoso e o mais importante dos seis. Ele é entregue como um documento de mapeamento, aprovado formalmente pela sua equipe antes do desenvolvimento começar. A partir dessa aprovação, todo mundo sabe exatamente o que a integração faz e o que não faz, e é isso que evita discussão de escopo no meio do projeto.
+
+Itens fora desta lista podem ser avaliados caso a caso. Dúvidas sobre prazo, pré-requisitos, falhas e cobrança estão respondidas nas perguntas frequentes.
+
+### Uma planilha para você marcar o que a sua empresa precisa
+
+Todas as possibilidades desta página, organizadas por direção, para a sua equipe classificar por prioridade: indispensável, desejável, futuro ou não se aplica. Circula bem entre desenvolvimento de produto e TI, porque cada área responde a parte que conhece.
+
+Escala de prioridade
+- Indispensável
+- Desejável
+- Futuro
+- Não se aplica
+
+Enviamos por e-mail, sem compromisso. Preenchida, ela é o que usamos para dimensionar o escopo e indicar o plano.
+
+Receber o checklist por e-mail
+
+---
+
+Fonte: https://integramoda.com.br/faq.html
+
+## As perguntas que sempre aparecem na primeira reunião.
+
+Escopo, compatibilidade de ERP, o que sua equipe precisa disponibilizar, o que acontece quando uma integração falha e como funciona a cobrança. Se sua dúvida não estiver aqui, fale com a equipe.
+
+### O que dá para integrar.
+
+Escopo das integrações
+
+#### O que é possível integrar entre o PLM e o ERP?
+
+Cadastros e dados de desenvolvimento, nas duas direções. O que segue é o catálogo de possibilidades, não uma lista pronta: o que se aplica ao seu caso é definido no levantamento.
+
+Do ERP para o PLM: insumos (materiais e aviamentos), preços de insumo, fornecedores, imagens de insumo, estoque, coleções, cores, estampas, grades de tamanho, listas e opções de campos, preços de produto, reservas de insumo, consumo por produto e tabelas do produto.
+
+Do PLM para o ERP: produto, tabela de medidas, ficha técnica e estrutura, geração de código e SKU, cores da coleção, imagens do produto, custo e pré-custo, preço, ciclo de vida do produto, pré-cadastro de insumo, insumos do produto, documentos e histórico de aprovações.
+
+O conjunto exato depende do que o seu ERP disponibiliza. Itens fora dessa lista são avaliados caso a caso.
+
+A lista completa, com o que cada uma faz na prática, está em Possibilidades de integração.
+
+#### A integração é de mão dupla? Os dois sistemas não vão brigar pelo mesmo dado?
+
+A plataforma suporta as duas direções, e o seu plano define quais você usa: o Essencial traz os cadastros do ERP para a Coleção Moda, e o Padrão e o Avançado também enviam a peça ao ERP. Alguns dados aparecem nas duas listas: preço, cor e consumo, por exemplo, podem tanto vir do ERP quanto sair do PLM.
+
+Isso não significa que vão nos dois sentidos ao mesmo tempo. No levantamento definimos, dado a dado, qual sistema é a fonte oficial e qual apenas recebe. Assim nenhuma informação é sobrescrita por engano.
+
+#### O que está incluído no meu contrato?
+
+Vale separar duas coisas que costumam ser confundidas.
+
+O que a plataforma suporta é tudo o que está no catálogo de possibilidades de integração: fluxos nas duas direções, automações internas e integrações com sistemas de terceiros.
+
+O que o seu contrato cobre é o conjunto de fluxos definido no levantamento do seu projeto. Pode ser só uma direção, pode ser um punhado de fluxos, e isso é normal: quase nenhuma empresa contrata o catálogo inteiro.
+
+Quem define a fronteira é o Mapeamento de Campos, aprovado ao final da primeira etapa. Ele diz exatamente o que será integrado, em qual direção e com quais regras. Fluxos que não estiverem nele são cotados separadamente, e é justamente isso que evita discussão de escopo no meio do projeto.
+
+#### A troca acontece por arquivo, planilha ou PDF?
+
+Não. As integrações trocam dados estruturados com o ERP, campo a campo, via API. Nenhuma integração envia ou recebe PDF, CSV ou XLSX, em nenhuma das duas direções.
+
+A única exceção são imagens: a imagem cadastrada no ERP é anexada ao insumo no PLM, e a imagem aprovada do produto pode ser enviada ao ERP. Documentos em PDF gerados a partir da ficha técnica são produzidos pelo próprio PLM Coleção Moda.
+
+#### Dá para automatizar rotinas dentro do PLM, sem envolver o ERP?
+
+Sim. O mesmo mecanismo que conversa com o ERP também automatiza rotinas internas do PLM:
+
+- Iniciar fluxos de trabalho automaticamente quando as condições definidas pela sua empresa são atendidas
+- Disparar um novo fluxo quando o produto entra em uma etapa específica
+- Executar calculadoras de custo, preço, quantidade e consumo conforme a regra da empresa
+- Preencher e validar campos do produto, como geração de código interno
+- Dividir um fluxo conforme a característica do produto, direcionando cada caminho para a área correta
+
+#### A plataforma conversa apenas com o ERP?
+
+Não. O ERP é o destino mais comum, mas não é o único.
+
+API do próprio fornecedor de material. Com a referência do fornecedor preenchida no insumo, a plataforma consulta o sistema dele, converte os valores retornados para o padrão da sua empresa e grava nos campos técnicos do insumo. O resultado fica registrado junto ao item, e o campo de fornecedor é travado para não ser alterado depois, preservando a origem do dado. Esse fluxo não passa pelo ERP.
+
+Outros sistemas indicados pela sua empresa. Eventos do PLM, como criação e alteração de produto, podem ser enviados em tempo real para um sistema externo, além do ERP. Quais eventos são enviados fica definido na configuração.
+
+Solicitações a fornecedores. Solicitações enviadas a fornecedores e parceiros já saem preenchidas com os dados do produto.
+
+Os três fluxos que não passam pelo ERP estão detalhados no bloco Além do ERP.
+
+#### Quando cada integração acontece?
+
+Depende do tipo de dado. Cada integração é configurada para um momento, definido junto com a sua equipe no levantamento (os momentos possíveis estão no catálogo de possibilidades ):
+
+Momento | Uso típico
+Em intervalos programados | Sincronização periódica de cadastros do ERP: insumos, preços, fornecedores, grades e estoque
+Ao avançar uma etapa | Envio do produto e dos dados relacionados ao ERP no momento certo do desenvolvimento
+A cada alteração | Reação imediata à criação ou alteração de produto, cor, variante ou insumo
+Sob demanda | Reprocessamento e sincronização manual, quando a equipe precisa forçar uma atualização
+A partir de uma solicitação | Integrações disparadas quando uma solicitação é enviada a um fornecedor ou parceiro
+
+#### Só o que mudou é sincronizado, ou tudo de novo toda vez?
+
+Nas integrações de cadastro, é possível trazer apenas o que mudou no ERP desde a última sincronização. Isso permite atualizações frequentes sem sobrecarregar o sistema de gestão.
+
+Também é possível consultar o ERP pontualmente: a partir do código do produto, a Integra Moda lê uma referência já cadastrada no ERP e preenche os campos correspondentes na ficha do PLM, conforme o mapeamento definido na configuração, sem que ninguém precise abrir o outro sistema.
+
+### Funciona com o meu ERP?
+
+Compatibilidade
+
+#### Quais ERPs já têm conector pronto?
+
+TOTVS Moda, Sisplan, Linx, Senior Sistemas, Adsomos, Consistem, Excia, Systextil, Virtual Age, Vexta, Organiza Têxtil e Produtec.
+
+Todos os conectores são desenvolvidos e mantidos pela equipe da Integra Moda. A lista completa e atualizada está em ERPs suportados.
+
+#### E se o meu ERP não estiver na lista?
+
+Novos ERPs são avaliados sob consulta. O requisito é que exista alguma forma de troca de dados disponível, e a lista é mais ampla do que se imagina:
+
+- API REST
+- Web service SOAP ou XML, comum em ERPs têxteis mais antigos
+- Acesso direto à base de dados, liberado pelo fornecedor do ERP
+- Em último caso, quando o ERP não expõe nada programático, troca por arquivo estruturado em pasta ou FTP
+
+Ou seja: seu ERP não precisa ter uma API moderna. Na avaliação verificamos quais informações ele disponibiliza e em qual formato, antes de qualquer compromisso de escopo.
+
+#### Meu ERP tem muita customização. Isso é problema?
+
+Customização é a regra, não a exceção, nas empresas de moda. Por isso o Mapeamento de Campos é feito para a sua empresa: cada campo do PLM é ligado ao campo correspondente do seu ERP, com os formatos, obrigatoriedades e validações que a sua operação exige.
+
+O que muda de cliente para cliente não é o conector, é o mapeamento. Ele é definido e validado com a sua equipe na primeira etapa da implantação.
+
+#### Tenho várias marcas, ou mais de uma empresa. Preciso de um contrato para cada uma?
+
+Depende de qual das duas coisas. A distinção é importante:
+
+Marcas: sem limite. Quantas marcas a sua empresa tiver, todas entram no mesmo contrato, sem custo adicional por marca. Todas as marcas e integrações são gerenciadas em um único painel, com o histórico separado por fluxo.
+
+Empresas: um contrato por CNPJ. Cada empresa tem contrato próprio, com plano e mensalidade próprios. O motivo é prático: a implantação é feita para o ERP, os acessos e as regras daquela empresa, e o mapeamento de campos vale para aquele cenário, não para o do grupo inteiro.
+
+Na prática: um grupo com cinco marcas dentro de um CNPJ tem um contrato. O mesmo grupo com três CNPJs tem três.
+
+### O que a minha equipe precisa fazer.
+
+Implantação
+
+#### O que preciso disponibilizar para a integração acontecer?
+
+A integração liga dois sistemas, e as duas pontas precisam exatamente da mesma coisa. Não basta liberar o ERP: sem acesso equivalente na Coleção Moda, a integração não sai do lugar.
+
+Em cada um dos dois lados, ERP e Coleção Moda
+
+- Credenciais de acesso ativas e validadas. Na Coleção Moda, o token de integração liberado para a sua empresa. No ERP, endpoint e credenciais liberados pela sua equipe ou pelo fornecedor do sistema
+- Acesso às rotas necessárias, de leitura e de escrita, conforme os fluxos escolhidos. Acesso só de leitura não sustenta integração nas duas direções
+- Ambiente de homologação do ERP, se houver. Na ausência, os testes são feitos em produção, com registros fictícios criados pela sua equipe
+- Um contato técnico de referência, seu ou do fornecedor, para resolver dúvida de acesso e de comportamento da API
+- Documentação técnica dos serviços disponíveis
+
+Da sua equipe
+
+- Um contato de TI para intermediar liberações de acesso e rede nos dois lados
+- Um responsável de negócio para validar o mapeamento de campos, ou seja, qual campo do PLM corresponde a qual campo do ERP
+- Os cadastros de referência usados pelas fichas técnicas, como insumos, cores e grades, existindo no sistema de destino antes da homologação, seja por integração contratada ou por cadastro manual
+
+Sobre os cadastros de referência: uma integração de saída só grava o que o sistema de destino já reconhece. Uma estrutura de produto que aponta para um insumo inexistente no ERP não é aceita. A escolha entre integração e digitação é sua, e depende de quantos insumos novos entram a cada coleção. O que não dá é entrar em homologação antes de eles existirem.
+
+Também pedimos os limites de chamadas das APIs do seu ERP e da Coleção Moda, informados pelos respectivos fornecedores, para dimensionar a frequência das sincronizações.
+
+O token da Coleção Moda é solicitado pela sua empresa diretamente à Coleção Moda. A Integra Moda não emite nem libera esse acesso.
+
+O responsável de negócio é o ponto mais importante. É quem conhece a regra da casa e evita que a integração leve o dado certo para o campo errado. Na prática, os dois itens que mais atrasam projeto são o ambiente de homologação e a liberação das credenciais, por isso o prazo de execução só começa a contar depois que os acessos estão validados.
+
+#### Vocês migram os dados que já existem?
+
+A implantação cobre a carga inicial dos cadastros ativos das integrações contratadas e tudo o que passar a ocorrer a partir da entrada em produção.
+
+Carga em massa de histórico não faz parte do escopo: registros inativos ou descontinuados, produtos de coleções anteriores, estruturas antigas e histórico de custo ou preço.
+
+Se a sua empresa precisar levar esse histórico de um sistema para o outro, avaliamos separadamente. É um trabalho com escopo, prazo e riscos próprios, contratado como Sob Medida, junto com qualquer plano e com orçamento próprio.
+
+Na prática, a maior parte das empresas não precisa: o que interessa integrar é a coleção que está em desenvolvimento agora, e o histórico segue consultável onde sempre esteve.
+
+#### Como é o processo de implantação?
+
+Em três etapas, todas incluídas no plano, sem custo de implantação:
+
+Etapa | O que acontece
+Levantamento e mapeamento | Levantamento de campos, construção do mapeamento, configuração de credenciais e estruturação do ambiente
+Desenvolvimento | Autenticação com a API do ERP e sincronização de protótipos, produtos, coleções, materiais, grades, preços e imagens
+Testes e homologação | Validação completa, correções e aceite final, com documentação técnica incluída
+
+Na primeira etapa, o levantamento, definimos quais dados vão do ERP para o PLM, quais voltam do PLM para o ERP e com que frequência cada sincronização acontece.
+
+#### As APIs já existem e o motor de mapeamento está pronto. Não é só parametrizar?
+
+Parte da pergunta está certa, e vale reconhecer o que de fato já existe: a plataforma. Recepção de eventos, execução, tentativas em caso de falha, auditoria e os conectores de comunicação com cada ERP estão prontos. É exatamente por isso que não cobramos o desenvolvimento de uma camada de integração do zero, e isso já está refletido no preço.
+
+O que não existe pronto é a sua integração. Quais campos saem do PLM e para onde vão no seu ERP. Em qual formato. Com quais regras de obrigatoriedade. O que fazer quando o dado chega incompleto. Como a sua empresa nomeia coleção, linha e grupo, e como isso se traduz no cadastro do ERP.
+
+Nada disso é configuração de tela. É levantamento, mapeamento, desenvolvimento, teste e homologação com a sua equipe, até o aceite.
+
+A prova disso é simples: dois clientes com o mesmo ERP têm integrações diferentes, porque não usam o ERP do mesmo jeito.
+
+#### Se o conector do meu ERP já existe, a implantação não é rápida?
+
+O conector pronto evita construir uma camada de integração do zero. Mas ele não elimina o trabalho que é específico da sua empresa, que é justamente onde a implantação consome esforço:
+
+- O mapeamento campo a campo entre PLM e ERP, com formatos e conversões
+- As regras de negócio, obrigatoriedades e validações da sua operação
+- O comportamento esperado quando o ERP recusa um cadastro
+- Os testes e a homologação com a sua equipe, até o aceite
+
+Cada cenário é avaliado individualmente, e na maioria das empresas de moda essa camada é mais complexa do que parece na primeira conversa, porque quase nenhuma usa o ERP exatamente como ele veio.
+
+O escopo é delimitado pelo Mapeamento de Campos, aprovado ao final da primeira etapa. Ele define exatamente o que entra. Inclusões pedidas depois dessa aprovação são cotadas à parte, e é isso que evita discussão de escopo no meio do projeto.
+
+O prazo é o mesmo em qualquer plano: até 15 dias úteis, como na pergunta 18.
+
+#### Quanto tempo leva a implantação?
+
+Até 15 dias úteis, em qualquer plano, contados a partir da entrega dos acessos.
+
+A contagem começa na confirmação de que todos os acessos técnicos foram recebidos, testados e estão funcionando. Indisponibilidade ou expiração desses acessos suspende a contagem enquanto durar.
+
+#### Preciso parar a operação durante a implantação?
+
+Não. A integração só entra em produção depois da etapa de testes e homologação, com aceite da sua equipe. Até lá, o processo atual continua rodando normalmente.
+
+As integrações também podem ser ligadas por partes, uma de cada vez, começando pelas que dão retorno mais rápido.
+
+#### Minha equipe precisa de treinamento?
+
+O plano inclui um treinamento virtual de 1 hora. Ele cobre o uso do painel: acompanhar execuções, ler o histórico e reprocessar manualmente quando necessário.
+
+As equipes de criação, modelagem e desenvolvimento seguem trabalhando dentro do PLM Coleção Moda, sem mudança de ferramenta.
+
+### E quando alguma coisa dá errado?
+
+Operação e falhas
+
+#### O que acontece se uma integração falhar?
+
+A falha é tratada em quatro camadas:
+
+- Reprocessamento automático, com cada tentativa registrada
+- Status de falha visível no painel em tempo real, sem precisar abrir chamado
+- Notificação automática por e-mail, com destinatários e frequência configuráveis
+- Reprocessamento manual a partir do histórico, quando a causa já foi resolvida
+
+Nenhum dado é descartado. Tudo permanece no histórico de execuções.
+
+#### Como eu sei que o dado realmente chegou ao ERP?
+
+Cada execução gera um registro completo, consultável no painel:
+
+Integração | Fluxo executado, por exemplo da Coleção Moda para o TOTVS
+Recebido em | Data e hora do evento na origem
+Duração | Tempo total de processamento
+Tentativas | Reprocessamentos automáticos em caso de falha
+Dados enviados | O conteúdo exato transformado e enviado ao destino
+Resposta do destino | Retorno do ERP, sucesso ou detalhe do erro
+
+Quando o ERP recusa um cadastro, a mensagem de erro dele aparece no registro. Isso encurta a conversa entre a sua TI, o fornecedor do ERP e a nossa equipe.
+
+#### Por quanto tempo o histórico fica disponível?
+
+90 dias, com o conteúdo completo de cada execução: o que foi recebido da origem, o que foi enviado ao destino e o que o ERP respondeu. Dentro desse período, qualquer execução pode ser reprocessada manualmente.
+
+#### Por que uma plataforma, e não um desenvolvimento avulso?
+
+Porque integração não é um projeto que termina. Ela roda todo dia, e todo dia alguma coisa pode dar errado do outro lado: o ERP fora do ar, uma credencial que expira, um campo obrigatório que mudou, uma coleção com volume três vezes maior que o normal.
+
+Um desenvolvimento sob encomenda resolve o dia da entrega. Depois disso, quando algo falha, é preciso encontrar quem escreveu aquilo e esperar disponibilidade.
+
+Com a plataforma, o que continua depois da entrega é o que está incluído na mensalidade: execução contínua, painel com o status de cada sincronização, histórico de 90 dias com o que foi enviado e o que o ERP respondeu, reprocessamento automático e manual, alertas de falha e suporte.
+
+Na prática, isso significa que a integração não depende de uma pessoa específica. Nem da sua equipe, que muda, nem da nossa. Ela é um serviço em operação, não um entregável que alguém deixou na sua empresa.
+
+#### Quem monitora a integração no dia a dia?
+
+A infraestrutura é gerenciada pela equipe da Integra Moda, com a plataforma disponível 24 horas por dia, 7 dias por semana.
+
+Do lado do cliente, cada plano inclui usuários com acesso ao painel de monitoramento, que também recebem os alertas de falha por e-mail: 1 no Essencial, 3 no Padrão e 9 no Avançado. Usuário adicional custa R$ 49 por mês. A ideia é que a sua equipe descubra um problema pelo alerta, não pela reclamação de quem estava esperando o cadastro.
+
+#### Como os dados da minha empresa são tratados?
+
+Os dados trafegam por conexão segura (HTTPS/TLS), com credenciais próprias de cada cliente. A plataforma trata apenas os dados estritamente necessários para executar as integrações contratadas, e o conteúdo de cada execução fica retido por 90 dias.
+
+Os dados trafegados são de desenvolvimento de produto: insumos, fichas técnicas, custos e cadastros.
+
+Uma distinção importante: a Integra Moda é responsável pelos dados que trafegam pela plataforma. Os dados que ficam armazenados dentro do seu PLM e do seu ERP seguem as políticas de privacidade e segurança dos respectivos fornecedores desses sistemas.
+
+### Como funciona a cobrança.
+
+Comercial
+
+#### Quanto custa?
+
+Depende do plano. São três, com mensalidade fixa e sem custo de implantação:
+
+- Essencial, R$ 390 por mês: os cadastros do ERP chegam à Coleção Moda. 1 usuário e 2.000 requisições por mês
+- Padrão, R$ 590 por mês: os dois sentidos, com a peça aprovada indo para o ERP e o código voltando para a Coleção Moda. 3 usuários e 5.000 requisições por mês
+- Avançado, R$ 690 por mês: o cadastro completo da peça no ERP, com acesso por MCP (seu assistente de IA consulta as integrações). 9 usuários e 10.000 requisições por mês
+
+Todos incluem a implantação, plataforma 24h, histórico de 90 dias, alertas de falha por e-mail, marcas ilimitadas e suporte de segunda a sexta. A mensalidade começa a contar na assinatura, o contrato mínimo é de 24 meses e o token da Coleção Moda é contratado à parte, direto com a Coleção Moda.
+
+O que fica fora dos três planos entra como Sob Medida, contratado junto com qualquer plano e com orçamento próprio para o seu escopo.
+
+Usuário adicional: R$ 49 por mês, em qualquer plano. Detalhes em Preços.
+
+Esses valores são por empresa. Marcas são ilimitadas dentro do mesmo CNPJ, mas cada CNPJ tem contrato, plano e mensalidade próprios.
+
+#### A mensalidade da Integra Moda cobre o PLM Coleção Moda?
+
+Não. São contratos separados, com empresas diferentes.
+
+A Integra Moda é a camada de integração entre o PLM Coleção Moda e o seu ERP. O PLM Coleção Moda é um produto de outra empresa, com mensalidades, taxas e condições próprias, definidas por ela. Somos parceiros comerciais, e não temos ingerência sobre a política de preços deles.
+
+O mesmo vale para o seu ERP: licenças e módulos são contratados diretamente com o fornecedor do sistema.
+
+Ou seja, para operar a integração a sua empresa precisa ter contrato ativo com a Coleção Moda, com o seu ERP e com a Integra Moda. O que cobramos cobre apenas a nossa parte.
+
+#### Vocês cobram por hora?
+
+Não. A implantação está incluída na mensalidade do plano, e o que fica fora dos planos é orçado por escopo, como Sob Medida.
+
+O que a sua empresa contrata é um resultado em produção: a integração funcionando, com prazo, testes, homologação, aceite e garantia. O risco de o trabalho render mais ou menos horas do que o previsto é nosso, não seu.
+
+A tarifa de hora técnica existe, mas se aplica apenas a serviços adicionais depois da implantação: ajustes pontuais, atendimentos fora do escopo contratado e alterações pedidas após a aprovação do Mapeamento de Campos. Sempre com aprovação prévia da sua empresa, nunca como surpresa na fatura.
+
+#### Existe custo de implantação?
+
+Não. A implantação está incluída em todos os planos: levantamento, mapeamento de campos, desenvolvimento, testes, homologação e a documentação técnica entregue no aceite.
+
+Você paga só a mensalidade do plano escolhido, a partir da assinatura.
+
+#### Posso começar com poucas integrações e ampliar depois?
+
+Sim. Muitas empresas começam pelo Essencial, que traz os cadastros do ERP para a Coleção Moda, e sobem para o Padrão ou o Avançado quando querem enviar a peça para o ERP. Você pode subir de plano a qualquer momento, e o valor novo vale a partir da mensalidade seguinte. Mudar para um plano menor é possível depois dos 24 meses de contrato, sem multa, com aviso de 30 dias.
+
+O que for pedido fora do plano e do mapeamento aprovado é tratado conforme o tamanho:
+
+- Ajuste pontual, como incluir um campo: hora técnica vigente, sempre com aprovação prévia da sua empresa
+- Fluxo que não está em nenhum plano, como ordem de produção, pedido ou estoque: Sob Medida, com orçamento próprio
+
+#### O que conta como uma requisição no limite do plano?
+
+Cada plano tem um limite mensal de requisições: 2.000 no Essencial, 5.000 no Padrão e 10.000 no Avançado. Até 20% acima do limite, você recebe só um aviso por e-mail. Acima de 20%, o excedente inteiro é cobrado a R$ 49 a cada 1.000 requisições, no mês seguinte. A regra é a mesma nos três planos.
+
+Uma requisição é uma execução completa de integração: um evento recebido do PLM, ou uma ida ao ERP para buscar dados.
+
+Quantas chamadas técnicas acontecem dentro dessa execução não importa para a contagem. Um produto que precisa de dezenas de chamadas ao ERP para ser cadastrado, com grade, cores e estrutura, continua sendo uma requisição.
+
+Reprocessamento não consome requisição, nem o automático nem o manual. Se o ERP estiver fora do ar e a integração precisar tentar várias vezes, isso não entra na sua conta. Você não paga pela falha da plataforma nem pela indisponibilidade de terceiros.
+
+#### E se eu passar do limite de requisições?
+
+Nada para de funcionar. A integração continua rodando normalmente.
+
+- Até 20% acima do limite do plano: só um aviso por e-mail, sem cobrança
+- Acima de 20%: R$ 49 a cada 1.000 requisições, calculado sobre todo o excedente e cobrado no mês seguinte
+- Acima de 20% por dois meses seguidos: sugerimos o plano seguinte, sem obrigação de trocar
+
+O painel mostra o consumo, então não existe surpresa no fechamento da fatura.
+
+#### A integração tem garantia?
+
+Sim, enquanto o contrato estiver ativo. A correção de defeitos da integração está incluída na mensalidade, sem prazo de garantia separado.
+
+Não há limite de ciclos de correção: enquanto houver defeito, ele é corrigido. Considera-se defeito o comportamento divergente do Mapeamento de Campos aprovado no levantamento.
+
+Se a Coleção Moda ou o fornecedor do seu ERP mudar a API, a adaptação da integração está incluída na mensalidade. Já a troca de ERP é uma integração nova, contratada como Sob Medida.
+
+#### Existe prazo mínimo de contrato?
+
+Sim. O contrato mínimo é de 24 meses, contados da assinatura. É o que permite incluir a implantação na mensalidade, sem cobrar por ela à parte.
+
+Se a sua empresa decidir sair antes, há multa de 20% sobre as mensalidades que faltam até o fim do prazo. A multa não se aplica quando a saída decorre da descontinuação da API da Coleção Moda ou do seu ERP pelos respectivos fornecedores.
+
+Depois dos 24 meses, a sua empresa pode cancelar ou mudar para um plano menor quando quiser, sem multa, com aviso de 30 dias.
+
+Vale considerar o efeito prático: sem o plano ativo, as integrações deixam de ser executadas e os cadastros voltam a ser feitos manualmente nos dois sistemas.
+
+#### O que acontece se a mensalidade atrasar?
+
+A mensalidade em atraso fica sujeita a multa de 2%, juros de 1% ao mês e correção monetária pelo IPCA/IBGE.
+
+A partir daí existem dois marcos, e eles são bem diferentes entre si:
+
+Após 10 dias | As integrações são suspensas. Nenhuma sincronização é executada até a regularização. O acesso à plataforma continua: a sua equipe entra normalmente e consulta o histórico do que já foi processado.
+Após 90 dias | O contrato é rescindido automaticamente, todos os acessos são bloqueados e todos os dados da sua empresa mantidos na plataforma Integra Moda são removidos em definitivo.
+
+O marco de 90 dias é um ponto sem retorno. A remoção é definitiva e irrecuperável, e alcança o histórico de execuções, os registros de workflows, os logs e os payloads processados. Não existe reativação: voltar a operar significa nova contratação, com novo mapeamento e nova implantação. Se houver qualquer dado que a sua empresa queira preservar, ele precisa ser extraído antes desse prazo.
+
+Uma delimitação importante: isso vale apenas para os dados que estão sob responsabilidade da Integra Moda. Os cadastros e o conteúdo que ficam dentro do PLM Coleção Moda e do seu ERP não são afetados, porque não estão na nossa plataforma e seguem as políticas dos respectivos fornecedores.
+
+Vale entender o efeito prático da suspensão dos 10 dias antes que ela aconteça: com as integrações paradas, os dados deixam de fluir entre o PLM e o seu ERP, e os cadastros voltam a ser feitos manualmente nos dois sistemas. Como isso costuma cair no meio do desenvolvimento de uma coleção, a interrupção pesa mais do que o valor da mensalidade.
+
+O vencimento é todo dia 10, e o pagamento pode ser feito por depósito bancário, PIX ou boleto.
+
+#### Como funciona o suporte?
+
+Suporte técnico incluído no plano, por e-mail ou telefone, de segunda a sexta, das 8h às 12h e das 14h às 18h.
+
+A primeira resposta técnica acontece em até 1 dia útil, contada a partir do registro do chamado dentro desse horário. Chamado aberto fora dele começa a contar no primeiro dia útil seguinte.
+
+Não há prazo fixo de resolução, porque cada problema tem natureza e complexidade diferentes. Depois do diagnóstico inicial, informamos o andamento e o prazo estimado.
+
+Vale notar a diferença entre as duas coisas: a plataforma processa integrações 24 horas por dia, 7 dias por semana. Já o atendimento humano é de segunda a sexta, em horário comercial.
+
+Boa parte das dúvidas de operação é respondida pelo próprio painel, que mostra o que foi enviado e o que o ERP respondeu, sem precisar abrir chamado.
+
+---
+
+Fonte: https://integramoda.com.br/colecao-de-moda.html
+
+## Coleção de moda: o que é, tipos e como criar a sua.
+
+Um guia do tema à peça na loja, com uma coleção de exemplo em números: mix, cronograma, custo e grade. Atualizado em 11 de dezembro de 2026.
+
+Procura o software? A Coleção Moda é um PLM, e a Integra Moda integra a Coleção Moda ao seu ERP.
+
+### O que é uma coleção de moda?
+
+Coleção de moda é um conjunto de peças de roupa ou acessórios criadas para serem lançadas juntas, ligadas por um mesmo tema, público, cartela de cores e período de venda.
+
+O que separa uma coleção de um amontoado de peças é a coerência. A blusa combina com a calça, as duas usam a mesma cartela e qualquer uma delas conta a mesma história na vitrine.
+
+O modelo de coleções por estação costuma ser atribuído ao costureiro Charles Frederick Worth, que trabalhou em Paris na segunda metade do século XIX. Hoje a marca escolhe o próprio ritmo: duas coleções grandes por ano, lançamentos mensais ou cápsulas avulsas.
+
+### Quais são os tipos de coleção de moda?
+
+Os nomes mudam de marca para marca, e uma coleção pode estar em mais de um tipo.
+
+Tipo | Para que serve | Quando usar
+Comercial | Vender: peças usáveis, preço definido, grade completa | É a base da maioria das marcas
+Conceitual | Mostrar uma ideia e construir a imagem da marca | Desfile, campanha, editorial
+Cápsula | Poucas peças que combinam entre si | Parceria, data especial, teste de público
+De estação | Acompanhar primavera-verão ou outono-inverno | Marcas com calendário de atacado ou varejo
+Resort (cruise) | Abastecer a loja entre duas estações | Férias e meia-estação
+Em drops | Lançar em partes, com novidade frequente | Venda on-line e público que compra por impulso
+
+### Como criar uma coleção de moda em 8 passos?
+
+#### Passo 01/08 Escolha o tipo e o objetivo
+
+Decida se a coleção é comercial, conceitual ou cápsula, quando ela chega à loja e quanto precisa vender. Todas as escolhas seguintes dependem dessa resposta.
+
+#### Passo 02/08 Defina para quem é
+
+Descreva o cliente, a faixa de preço e a ocasião de uso. Use o histórico: o que vendeu a preço cheio, o que sobrou e quais tamanhos faltaram.
+
+#### Passo 03/08 Pesquise e escolha o tema
+
+Reúna referências em um painel (moodboard) e resuma o tema em uma frase. Se a frase não ajuda a dizer o que fica fora da coleção, ela ainda está vaga.
+
+#### Passo 04/08 Monte o mix e o cronograma
+
+Defina quantos modelos de cada tipo entram e conte as semanas de trás para frente, a partir do lançamento. Há um exemplo pronto dos dois logo abaixo.
+
+#### Passo 05/08 Feche a cartela
+
+Escolha cores, tecidos, estampas e aviamentos. Repetir o mesmo tecido em vários modelos facilita atingir o mínimo do fornecedor.
+
+#### Passo 06/08 Desenhe e escreva a ficha técnica
+
+Cada croqui aprovado vira um desenho técnico, com materiais, consumo, medidas e acabamentos. É a ficha que leva a ideia para a modelagem e a costura.
+
+#### Passo 07/08 Prove a peça-piloto e confira o custo
+
+Costure um protótipo, prove no corpo, ajuste a modelagem e recalcule o custo. Peça que estoura o preço-alvo muda ou sai da coleção.
+
+#### Passo 08/08 Aprove, cadastre e produza
+
+A peça aprovada ganha grade, cores e SKU, entra no ERP e segue para compra de material, corte, costura e distribuição.
+
+### Quantas peças tem uma coleção de moda?
+
+Não existe número obrigatório. Uma cápsula costuma ficar perto de dez modelos, e uma coleção de estação pode passar de cem. O limite de verdade é o que a sua equipe consegue desenvolver no prazo e o que a loja consegue vender.
+
+Mais útil do que o total é o mix: quantos modelos de cada tipo, divididos entre básico (vende sempre), fashion (a tendência da estação) e vanguarda (chama atenção e vende pouco). Este é um exemplo de coleção feminina com 24 modelos:
+
+Tipo de peça | Básico | Fashion | Vanguarda | Total
+Blusas | 5 | 4 | 1 | 10
+Calças | 3 | 2 | 0 | 5
+Vestidos | 2 | 3 | 1 | 6
+Jaquetas | 1 | 1 | 1 | 3
+Total | 11 | 10 | 3 | 24
+
+Exemplo ilustrativo. Note que há mais blusas do que calças e jaquetas: quem compra uma parte de baixo costuma levar mais de uma parte de cima.
+
+### Como montar o cronograma da coleção?
+
+Comece pelo fim. Marque a data em que a peça precisa estar na loja e volte as semanas. Este exemplo usa 26 semanas: para lançar em 1º de março de 2027, o trabalho começa em 31 de agosto de 2026.
+
+Semanas antes | Etapa | Só avança quando
+26 a 23 | Pesquisa, público e tema | O tema cabe em uma frase
+22 a 19 | Mix, cartela e croquis | O mix está fechado
+18 a 14 | Ficha técnica e modelagem | Toda peça tem ficha
+13 a 11 | Peça-piloto, prova e custo | A peça cabe no preço-alvo
+10 a 9 | Grade, cadastro no ERP e compra | O material está pedido
+8 a 3 | Corte, costura e acabamento | O lote passou na revisão
+2 a 0 | Fotos, distribuição e lançamento | A loja recebeu a grade
+
+Exemplo ilustrativo. Tecido importado ou estampa exclusiva pedem mais tempo.
+
+### Ficha técnica e pré-custo: quanto custa cada peça?
+
+A ficha técnica é o documento que permite produzir a peça sem perguntar nada a quem criou. Uma boa ficha traz:
+
+- referência, nome da peça e coleção;
+- desenho técnico de frente e costas;
+- tecidos e aviamentos, com fornecedor e consumo;
+- cores, estampas e onde cada uma entra;
+- tabela de medidas por tamanho;
+- costuras, acabamentos, etiquetas e observações.
+
+Com o consumo e os preços, a mesma ficha dá o pré-custo, a estimativa feita antes de produzir. Exemplo de uma blusa estampada:
+
+Item | Conta | Valor
+Tecido | 1,20 m × R$ 18,90 | R$ 22,68
+Aviamentos | Botões, linha e etiqueta | R$ 3,20
+Estampa | Uma aplicação | R$ 4,50
+Costura | Facção, por peça | R$ 14,00
+Pré-custo | | R$ 44,38
+
+Com markup de 2,5, que precisa cobrir despesas, impostos e margem, o preço sugerido é R$ 110,95. Se o seu cliente paga até R$ 99, é melhor descobrir agora do que depois de cortar o tecido.
+
+Exemplo ilustrativo. Custos e markup variam por empresa.
+
+### Da peça aprovada à produção: grade, SKU e ERP
+
+Aqui a conta que parecia pequena cresce. Cada combinação de modelo, cor e tamanho é um SKU, o código que identifica aquele item no estoque.
+
+Na coleção de exemplo | Quantidade
+Modelos | 24
+Cores por modelo | 3
+Tamanhos (PP, P, M, G, GG) | 5
+SKUs: 24 × 3 × 5 | 360
+
+São 360 códigos, mais 24 fichas com materiais e consumo. Em muitas marcas, alguém redigita tudo isso no ERP, bem na semana mais apertada do cronograma. Um erro no consumo vira compra errada de tecido.
+
+Marcas que desenvolvem a coleção em um PLM, o sistema que cuida da peça da ideia à aprovação, podem ligar esse sistema ao ERP, que cuida de compra, produção, estoque e nota fiscal.
+
+É o que a Integra Moda faz para quem usa a Coleção Moda como PLM: a peça aprovada chega ao ERP com grade, SKU e ficha técnica, e os tecidos e aviamentos cadastrados no ERP ficam disponíveis para o estilista. O que vai em cada direção é definido com a sua equipe e depende do plano. Veja o que é possível integrar e os preços.
+
+### Como dar nome a uma coleção de moda?
+
+O nome sai do tema, então só escolha depois que o tema estiver fechado. Três caminhos que funcionam:
+
+- Um lugar: Litoral Norte, Feira Livre, Quintal.
+- Uma sensação ou hora do dia: Primeira Luz, Maresia, Depois da Chuva.
+- Um material ou técnica: Linho Cru, Avesso, Trama.
+
+Antes de decidir, leia em voz alta, veja se cabe na etiqueta e pesquise se outra marca já usa o nome, inclusive no INPI.
+
+### Perguntas frequentes sobre coleção de moda
+
+#### Qual é a diferença entre coleção e linha?
+
+A coleção tem tema e período de venda. A linha é permanente e reúne peças de mesmo uso, como linha fitness ou linha básica, que seguem à venda de uma coleção para outra.
+
+#### Quanto tempo leva para criar uma coleção de moda?
+
+Depende do tamanho e dos fornecedores. No exemplo desta página são 26 semanas da pesquisa ao lançamento. Uma cápsula com tecido já em estoque leva bem menos.
+
+#### Quem trabalha na criação de uma coleção?
+
+Em geral estilo, modelagem, pilotagem, engenharia de produto (ficha e custo), compras, PCP e comercial. Em marcas pequenas, a mesma pessoa faz vários desses papéis.
+
+#### Que sistema usar para desenvolver uma coleção?
+
+Planilha atende quem tem poucas peças. Com mais gente e mais modelos, o PLM guarda fichas, custos, provas e prazos em um lugar só, e o ERP cuida da operação. Um não substitui o outro.
+
+#### Coleção de moda e Coleção Moda são a mesma coisa?
+
+Não. Coleção de moda é o conjunto de peças explicado nesta página. A Coleção Moda é um software de PLM para desenvolver coleções, e o site oficial é colecao.moda. A Integra Moda é outro produto: liga a Coleção Moda ao ERP da sua empresa.
