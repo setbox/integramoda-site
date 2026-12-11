@@ -1,0 +1,41 @@
+---
+title: Integração Coleção Moda e Excia - Integra Moda
+description: Integre a Coleção Moda ao Excia, em servidor próprio ou nuvem. Entenda qual custo de tecido usar e onde controlar protótipos.
+lastmod: '2026-12-11'
+documento: ERP C07 · Excia
+weight: 9
+grupo: erp
+erp: excia
+css:
+- base
+- conteudo
+- artigo
+- erp
+intro: Tecidos e aviamentos do Excia aparecem para o estilista, e a peça aprovada volta para o ERP. Funciona com a instalação em servidor próprio ou em nuvem.
+schema:
+  tipo: servico
+  nome: Excia
+  pai: integracao-colecao-moda
+---
+{{< secao id="custo" ficha="C07 · Qual custo usar" titulo="Custo médio ou última compra: qual vai para o pré-custo?" >}}
+<p>O Excia calcula o <strong>custo médio</strong> do material automaticamente. É o número certo para a contabilidade, mas nem sempre para decidir o preço de uma peça que ainda vai ser comprada.</p>
+<div class="tbl" tabindex="0" role="region" aria-label="Comparação entre custos do tecido"><table><thead><tr><th scope="col">Custo</th><th scope="col">O que mostra</th><th scope="col">Melhor para</th></tr></thead><tbody><tr><td>Médio</td><td>Quanto vale o que está no estoque</td><td>Peça feita com tecido que você já tem</td></tr><tr><td>Última compra</td><td>Quanto o fornecedor cobrou por último</td><td>Coleção que ainda vai comprar tecido</td></tr></tbody></table></div>
+<p>Exemplo: 100 m comprados a R$&nbsp;18 e mais 100 m a R$&nbsp;22 dão custo médio de R$&nbsp;20. Quem precificar a próxima coleção com R$&nbsp;20 pode perder R$&nbsp;2 por metro. No levantamento, a sua equipe escolhe qual custo a Coleção Moda recebe.</p>
+<p class="nota">Exemplo ilustrativo. Os custos disponíveis são confirmados no levantamento.</p>
+{{< /secao >}}
+
+{{< secao id="servidor" ficha="C07 · Servidor ou nuvem" titulo="O meu Excia fica em um servidor da empresa. Muda alguma coisa?" >}}
+<p>A <a href="https://www.exciasistemas.com.br/solucoes/excia-erp" target="_blank" rel="noopener">Excia</a> informa que o sistema pode ser instalado em servidor próprio ou em nuvem. Para o usuário, a integração é igual. Para a TI, há uma diferença:</p>
+<ul><li><strong>Nuvem:</strong> peça o endereço e a credencial de acesso ao fornecedor.</li><li><strong>Servidor próprio:</strong> a sua TI também precisa liberar o acesso externo e manter o servidor ligado nos horários de sincronização.</li></ul>
+<p>Se o servidor cair no meio do caminho, a execução é refeita depois e fica registrada no histórico.</p>
+{{< /secao >}}
+
+{{< secao id="prototipo" ficha="C07 · Protótipos" titulo="O Excia controla protótipos, e a Coleção Moda também. Uso qual?" >}}
+<p>Escolha um só. Controlar a mesma peça-piloto nos dois sistemas gera duas versões da verdade. Como o desenho, as provas e as aprovações já ficam na Coleção Moda, o caminho mais simples é acompanhar o protótipo nela e mandar para o Excia o que foi aprovado.</p>
+{{< /secao >}}
+
+{{< perguntas ficha="C07 · Perguntas" titulo="Perguntas sobre Coleção Moda e Excia" >}}
+{{< pergunta titulo="O MRP continua no Excia?" >}}<p>Sim. O cálculo de necessidade de material é do ERP. A integração entrega a ficha com o consumo que ele usa.</p>{{< /pergunta >}}
+{{< pergunta titulo="Com que frequência os tecidos são atualizados?" >}}<p>A frequência é combinada com a sua equipe, e dá para trazer só o que mudou desde a última vez.</p>{{< /pergunta >}}
+{{< pergunta titulo="A imagem do tecido também vem?" >}}<p>Sim, as imagens dos insumos fazem parte de todos os planos, quando estão cadastradas no ERP.</p>{{< /pergunta >}}
+{{< /perguntas >}}

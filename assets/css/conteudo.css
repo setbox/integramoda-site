@@ -1,0 +1,29 @@
+.volta-indice{display:none}
+@media (max-width: 767px){.volta-indice{position:fixed;left:16px;bottom:16px;z-index:40;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:9999px;border:1px solid #69737F;background:#1F2430;color:#FFFFFF;font-weight:700;font-size:14px;text-decoration:none;opacity:0;visibility:hidden;transition:opacity .18s ease-out,visibility .18s}.volta-indice.on{opacity:1;visibility:visible}.volta-indice:hover{color:#FFFFFF;background:#12161C}}
+.qa{border-bottom:1px solid #E2E6E0}
+.qa summary{display:flex;align-items:flex-start;gap:14px;min-height:44px;padding:18px 0;font-weight:700;font-size:17px;line-height:1.45;cursor:pointer;list-style:none}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary:hover .q{color:#2A6E0B}
+.qa summary .m{font-size:13px;font-weight:600;color:#2A6E0B;padding-top:3px;flex:none;width:28px}
+.qa summary .q{flex:1;min-width:0}
+.chev{flex:none;margin-top:3px;transition:transform .2s}
+.qa[open] .chev{transform:rotate(180deg)}
+.ans{padding:0 0 22px 42px;color:#5B6472;font-size:16px;line-height:1.7}
+.ans p{margin:0 0 10px}
+.ans strong{color:#1F2430;font-weight:700}
+.ans ul{margin:0 0 12px;padding:0;list-style:none}
+.ans li{position:relative;padding:4px 0 4px 18px}
+.ans li::before{content:"";position:absolute;left:2px;top:17px;width:7px;height:1px;background:#2A6E0B}
+.tbl{overflow-x:auto;margin:4px 0 14px;border:1px solid #E2E6E0;border-radius:8px;max-width:none !important}
+.tbl table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.55}
+.tbl th,.tbl td{text-align:left;vertical-align:top;padding:10px 14px;border-bottom:1px solid #E2E6E0}
+.tbl thead th{font-size:12px;font-weight:600;color:#5B6472;background:#F5F7F4;border-bottom:1px solid #1F2430}
+.tbl tbody tr:last-child td{border-bottom:0}
+.tbl td:first-child{color:#1F2430;font-weight:700}
+.grp{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:24px 72px;align-items:start}
+.side{position:sticky;top:96px}
+.side h2{font-size:clamp(28px,3vw,38px);line-height:1.12}
+.side p.nome{margin:12px 0 0;font-size:15px;color:#5B6472}
+.perguntas{border-top:1px solid #1F2430;min-width:0}
+@media (max-width: 900px){.grp{grid-template-columns:minmax(0,1fr)}.side{position:static}.ans{padding-left:0}}
+@media (max-width: 767px){.faq-sec{padding:64px 0 !important}}

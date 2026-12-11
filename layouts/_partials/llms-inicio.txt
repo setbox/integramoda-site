@@ -1,0 +1,9 @@
+# Integra Moda
+
+> Integra Moda integra o PLM Coleção Moda ao ERP de marcas de moda brasileiras, nas duas direções, sem redigitação. A implantação está incluída na mensalidade.
+
+- Para quem é: marcas e confecções que usam a Coleção Moda e um ERP.
+- A Integra Moda é uma marca própria, que pertence à Setbox. Não é a Coleção Moda, que é o PLM de outra empresa (https://www.colecao.moda/), nem o programa de consultoria de mesmo nome.
+- ERPs atendidos: {{ range $i, $e := site.Data.erps }}{{ if $i }}, {{ end }}{{ $e.nome }}{{ end }}. Outros, sob consulta.
+- Preços em dezembro de 2026: Essencial R$ {{ site.Data.planos.essencial }}/mês, Padrão R$ {{ site.Data.planos.padrao }}/mês, Avançado R$ {{ site.Data.planos.avancado }}/mês. Sem custo de implantação, contrato mínimo de 24 meses. O token da Coleção Moda é contratado à parte.
+- Contato: contato@setbox.com.br, WhatsApp +55 41 99907-3688.

@@ -1,0 +1,34 @@
+.dado{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:12px;margin:0;padding:14px 20px;border-bottom:1px dashed #2A313B;font-size:15px}
+.dado:last-child{border-bottom:0}
+.dado dt{color:#9BA3AE}
+.dado dd{margin:0;color:#E8EBE6}
+.indice dl{margin:0}
+.previa{display:block;max-width:100%;height:auto;border:1px solid #E2E6E0;border-radius:8px;background:#FFF}
+.artigo > .btns{margin:8px 0 16px}
+.depois{border:1px solid #E2E6E0;border-radius:8px;background:#FFF;padding:20px 24px;margin:16px 0 0;color:#1F2430}
+.depois p{margin:0 0 12px}
+.depois[hidden]{display:none}
+.campos{display:grid;gap:16px;max-width:560px}
+.campos label{display:grid;gap:6px;font-size:15px;font-weight:700;color:#1F2430}
+.campos input,.campos select{min-height:48px;width:100%;padding:0 14px;border:1px solid #87908A;border-radius:6px;background:#FFF;color:#1F2430;font:400 17px/1.2 Nunito,sans-serif}
+.campos input:focus-visible,.campos select:focus-visible,.item input:focus-visible{outline:2px solid #3FA110;outline-offset:2px}
+.campos .aj{font-weight:400;color:#5B6472;font-size:14px}
+.result{margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#E2E6E0;border:1px solid #E2E6E0;border-radius:8px;overflow:hidden}
+.artigo > .result,.artigo > .campos{max-width:640px}
+@media (max-width: 599px){.result{grid-template-columns:minmax(0,1fr)}}
+.artigo > .campos + .nota{margin-top:20px}
+.artigo > .previa + .nota{margin-top:12px}
+.result > div{background:#FFF;padding:16px 20px}
+.result dt{font-size:14px;color:#5B6472}
+.result dd{margin:4px 0 0;font:600 26px/1.2 'Exo 2',sans-serif;color:#1F2430;font-variant-numeric:tabular-nums}
+.leitura{margin:16px 0;color:#1F2430}
+.lista{border:0;margin:0 0 24px;padding:0;min-width:0}
+.lista legend{font:600 21px/1.3 'Exo 2',sans-serif;color:#1F2430;padding:0;margin-bottom:8px}
+.item{display:grid;grid-template-columns:24px minmax(0,1fr);gap:14px;align-items:center;min-height:48px;padding:8px 0;border-bottom:1px solid #E2E6E0;color:#1F2430;cursor:pointer}
+.item input{width:22px;height:22px;margin:0;accent-color:#2A6E0B}
+.placar{font:600 26px/1.2 'Exo 2',sans-serif;color:#1F2430;margin:0 0 8px}
+.mats{display:grid;gap:0;margin:0;padding:0;list-style:none;border-top:1px solid #1F2430}
+.artigo > .mats{max-width:none;padding:0}
+.artigo .mats li{padding:20px 0;border-bottom:1px solid #E2E6E0}
+.mats a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:19px}
+.mats p{margin:0}

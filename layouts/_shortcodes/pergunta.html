@@ -1,0 +1,2 @@
+{{- $n := add .Ordinal 1 -}}{{- if .Page.Params.erp }}{{ $n = add $n 1 }}{{ end -}}
+{{- partial "pergunta.html" (dict "numero" $n "titulo" (.Get "titulo") "id" (.Get "id") "fechada" (.Get "fechada") "resposta" (strings.TrimSpace .Inner)) -}}

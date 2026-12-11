@@ -1,0 +1,40 @@
+---
+title: Integração Coleção Moda e Sisplan - Integra Moda
+description: 'Integre a Coleção Moda ao Sisplan: consumo certo para custo, compra e PCP, quem manda em cada dado e o que pedir sobre a API Sisplan.'
+lastmod: '2026-12-11'
+documento: ERP C02 · Sisplan
+weight: 4
+grupo: erp
+erp: sisplan
+css:
+- base
+- conteudo
+- artigo
+- erp
+intro: No Sisplan, a ficha técnica alimenta custo, compra e produção. A integração faz essa ficha chegar da Coleção Moda sem erro de digitação.
+schema:
+  tipo: servico
+  nome: Sisplan
+  pai: integracao-colecao-moda
+---
+{{< secao id="consumo" ficha="C02 · Consumo" titulo="Quanto custa um número digitado errado?" >}}
+<p>Imagine uma blusa que gasta <strong>1,42 m</strong> de tecido. Ao copiar a ficha, alguém digita <strong>1,24 m</strong>. Em um corte de 500 peças, faltam <strong>90 metros</strong>.</p>
+<p>Ninguém percebe na hora. O Sisplan calcula o custo e a necessidade de compra com o número que recebeu, e o erro só aparece na mesa de corte. Com a integração, o consumo aprovado na Coleção Moda é o mesmo que chega ao ERP.</p>
+<p class="nota">Exemplo ilustrativo.</p>
+{{< /secao >}}
+
+{{< secao id="dono" ficha="C02 · Quem manda" titulo="Qual sistema manda em cada informação?" >}}
+<p>Um dado só pode ter um dono. Esta é uma divisão comum, e a sua empresa pode escolher outra:</p>
+<div class="tbl" tabindex="0" role="region" aria-label="Divisão de dados entre Coleção Moda e Sisplan"><table><thead><tr><th scope="col">Informação</th><th scope="col">Quem manda</th><th scope="col">Quem recebe</th></tr></thead><tbody><tr><td>Tecidos, aviamentos e preços</td><td>Sisplan</td><td>Coleção Moda</td></tr><tr><td>Cores e grades</td><td>Sisplan</td><td>Coleção Moda</td></tr><tr><td>Desenho, medidas e consumo</td><td>Coleção Moda</td><td>Sisplan</td></tr><tr><td>Código da peça</td><td>Sisplan</td><td>Coleção Moda</td></tr></tbody></table></div>
+{{< /secao >}}
+
+{{< secao id="repetida" ficha="C02 · Peça que volta" titulo="E a peça que repete de uma coleção para outra?" >}}
+<p>Segundo a <a href="https://sisplansistemas.com.br/es/segmentos/confeccao" target="_blank" rel="noopener">Sisplan</a>, a ficha e a estrutura podem ser reaproveitadas entre coleções. Nesse caso a peça já existe no ERP, e cadastrar de novo criaria uma duplicata.</p>
+<p>O levantamento define como tratar: localizar a peça pela referência e atualizar, ou criar uma nova quando a mudança for grande. Também é possível buscar no ERP os dados de um cadastro que já existe.</p>
+{{< /secao >}}
+
+{{< perguntas ficha="C02 · Perguntas" titulo="Perguntas sobre Coleção Moda e Sisplan" >}}
+{{< pergunta titulo="Preciso contratar a API Sisplan?" >}}<p>A Sisplan apresenta a API como um item próprio. Confirme com ela se a sua licença já inclui o acesso.</p>{{< /pergunta >}}
+{{< pergunta titulo="A integração cria a ordem de produção no Sisplan?" >}}<p>Não nos três planos. A ficha chega pronta para o seu PCP, e a ordem de produção pode ser contratada como Sob Medida.</p>{{< /pergunta >}}
+{{< pergunta titulo="Trabalho com facção. Isso entra?" >}}<p>Detalhes de produção e de terceiros fazem parte do plano Avançado.</p>{{< /pergunta >}}
+{{< /perguntas >}}

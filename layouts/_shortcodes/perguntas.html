@@ -1,0 +1,5 @@
+<section id="perguntas" class="faq-sec{{ if modBool (add .Ordinal 1) 2 }} sec-cinza{{ end }}" style="padding: 88px 0" aria-labelledby="perguntas-t"><div class="w grp">
+<div class="side"><p class="fl2" aria-hidden="true">{{ .Get "ficha" | safeHTML }}</p><h2 class="t" id="perguntas-t">{{ .Get "titulo" | safeHTML }}</h2></div>
+<div class="perguntas">
+{{ with .Page.Params.erp }}{{ $n := (partial "erp.html" .).nome }}{{ partial "pergunta.html" (dict "numero" 1 "titulo" (printf "Vocês atendem o %s?" $n) "resposta" (printf "<p>Sim, atendemos o %s. A integração é desenvolvida para a sua empresa, com os campos e as regras que você usa.</p>" $n)) }}{{ end }}{{ .Inner | safeHTML }}</div>
+</div></section>

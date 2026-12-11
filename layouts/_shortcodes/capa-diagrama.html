@@ -1,0 +1,5 @@
+<section class="grade-noite capa" data-nav-hero aria-labelledby="titulo"><div class="w capa-d">
+<span class="faixa" aria-hidden="true"></span>
+<div><p class="fl2 fl2n" aria-hidden="true">{{ .Get "ficha" | safeHTML }}</p><h1 class="t" id="titulo">{{ .Get "titulo" | safeHTML }}</h1></div>
+<p class="intro">{{ .Get "intro" | safeHTML }}</p>
+{{ .Inner | safeHTML }}</div></section>

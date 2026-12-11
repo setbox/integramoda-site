@@ -1,0 +1,4 @@
+{{- $slug := . -}}
+{{- $achado := dict -}}
+{{- range site.Data.erps -}}{{- if eq .slug $slug -}}{{- $achado = . -}}{{- end -}}{{- end -}}
+{{- return $achado -}}

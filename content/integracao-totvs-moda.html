@@ -1,0 +1,41 @@
+---
+title: Integração Coleção Moda e TOTVS Moda - Integra Moda
+description: 'Integre a Coleção Moda ao TOTVS Moda: protótipo ou produto, grade de cor e tamanho e o que já existe de API para PLM. Implantação incluída no plano.'
+lastmod: '2026-12-11'
+documento: ERP C01 · TOTVS Moda
+weight: 3
+grupo: erp
+erp: totvs-moda
+css:
+- base
+- conteudo
+- artigo
+- erp
+intro: A peça nasce na Coleção Moda e chega ao TOTVS Moda sem ninguém digitar de novo. Tecidos, cores e grades cadastrados no ERP fazem o caminho inverso.
+schema:
+  tipo: servico
+  nome: TOTVS Moda
+  pai: integracao-colecao-moda
+---
+{{< secao id="momento" ficha="C01 · Protótipo ou produto" titulo="A peça entra no TOTVS Moda como protótipo ou já aprovada?" >}}
+<p>É a primeira decisão do projeto, porque define quantos cadastros o ERP vai receber e em que momento da coleção.</p>
+<div class="tbl" tabindex="0" role="region" aria-label="Comparação entre enviar protótipo e enviar produto aprovado"><table><thead><tr><th scope="col">Escolha</th><th scope="col">Bom quando</th><th scope="col">Cuidado</th></tr></thead><tbody><tr><td>Enviar desde o protótipo</td><td>Compras e engenharia precisam enxergar a peça cedo</td><td>Peça cancelada também vai existir no ERP</td></tr><tr><td>Enviar só a aprovada</td><td>O ERP deve guardar apenas o que vai ser vendido</td><td>O prazo entre aprovar e produzir fica mais curto</td></tr></tbody></table></div>
+<p>Muitas marcas ficam no meio do caminho: a peça só segue quando passa por uma etapa escolhida da Coleção Moda, como a aprovação da peça-piloto.</p>
+{{< /secao >}}
+
+{{< secao id="grade" ficha="C01 · Grade" titulo="Por que a grade pede mais atenção do que o resto?" >}}
+<p>Segundo a TOTVS, o TOTVS Moda cadastra produto e matéria-prima com <strong>grade nativa</strong>: cor e tamanho não viram uma referência nova. É prático para a operação, mas exige que os dois sistemas falem das mesmas cores e dos mesmos tamanhos.</p>
+<p>Três situações que valem conferir antes de começar:</p>
+<ul><li>a mesma cor com dois nomes, como "off white" na criação e "cru" no ERP;</li><li>tamanhos que o estilo usa e o ERP ainda não tem;</li><li>aviamento que muda com a cor da peça, como o zíper que acompanha o tecido.</li></ul>
+{{< /secao >}}
+
+{{< secao id="api" ficha="C01 · API para PLM" titulo="O TOTVS Moda já tem API para PLM. O que a Integra Moda acrescenta?" >}}
+<p>As <a href="https://produtos.totvs.com/totvs-moda/totvs-moda-2508-36-em-agosto-de-2025/" target="_blank" rel="noopener">novidades publicadas pela TOTVS</a> mostram recursos para receber protótipos e cadastros vindos de um PLM. A API é a porta de entrada. Ela não decide o que fazer quando falta um campo, nem avisa a sua equipe quando um cadastro é recusado.</p>
+<p>A Integra Moda cuida desse meio: aplica as regras da sua empresa, guarda 90 dias de histórico com a resposta do ERP, refaz o que falhou e avisa por e-mail.</p>
+{{< /secao >}}
+
+{{< perguntas ficha="C01 · Perguntas" titulo="Perguntas sobre Coleção Moda e TOTVS Moda" >}}
+{{< pergunta titulo="Qual versão do TOTVS Moda eu preciso ter?" >}}<p>Conferimos no levantamento. A TOTVS cita recursos para PLM a partir da versão 2301, e o que importa é quais acessos estão liberados na sua instalação.</p>{{< /pergunta >}}
+{{< pergunta titulo="Uso o Virtual Age. É a mesma integração?" >}}<p>Sim. Virtual Age é o nome anterior do TOTVS Moda. Veja a página sobre <a href="integracao-virtual-age.html">Coleção Moda e Virtual Age</a>.</p>{{< /pergunta >}}
+{{< pergunta titulo="E se a minha empresa usa Protheus ou outro sistema da TOTVS?" >}}<p>É outro ERP, com outra estrutura. Avaliamos sob consulta, antes de qualquer compromisso.</p>{{< /pergunta >}}
+{{< /perguntas >}}

@@ -1,0 +1,8 @@
+{{ partial "llms-inicio.txt" . }}
+{{ range site.Pages.ByWeight }}{{ if and .Params.grupo (ne .Params.grupo "opcional") }}
+---
+
+Fonte: {{ partial "endereco.html" . }}
+
+{{ partial "em-texto.html" . }}
+{{ end }}{{ end }}

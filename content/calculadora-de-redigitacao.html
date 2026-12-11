@@ -1,0 +1,73 @@
+---
+title: 'Calculadora: quanto custa redigitar a ficha no ERP'
+description: Calcule quanto a sua marca gasta por ano para digitar a ficha técnica de novo no ERP. Grátis, sem cadastro e com o resultado na hora.
+lastmod: '2026-12-11'
+documento: H.04 · Calculadora da redigitação
+weight: 22
+llms:
+  nome: Calculadora da redigitação
+  texto: Quanto a sua marca gasta por ano para digitar a ficha de novo no ERP.
+capa:
+  ficha: Ficha H.04 · Calculadora da redigitação
+  h1: Quanto custa digitar a ficha de novo no ERP?
+  intro:
+  - Seis respostas rápidas e você vê as horas e o valor por ano. Os números ficam no seu navegador.
+  botoes:
+  - texto: Fazer a conta
+    url: '#conta'
+  - texto: Ver os preços
+    url: /#precos
+  caixa:
+    titulo: Ficha do material
+    linhas:
+    - nome: Formato
+      valor: Na própria página
+    - nome: Você informa
+      valor: Modelos, tempo e custo da hora
+    - nome: Ela mostra
+      valor: Horas e reais por coleção e por ano
+    - nome: Preço
+      valor: Grátis, sem cadastro
+final:
+  ficha: H.04 · Próximo passo
+  titulo: Quer conferir a conta com a gente?
+  texto: Mande o resultado e diga qual ERP você usa. Se a integração não valer a pena para o seu volume, dizemos também.
+  whatsapp: 'Olá! Vi a calculadora da redigitação no site da Integra Moda. O meu ERP é: '
+  assunto: Integra Moda - Calculadora da redigitação
+grupo: material
+css:
+- base
+- conteudo
+- artigo
+- material
+schema:
+  tipo: WebApplication
+  nome: Calculadora da redigitação
+  pai: materiais
+js:
+- calculadora
+---
+{{< secao id="conta" ficha="H.04 · Sua conta" titulo="Faça a sua conta" >}}
+<form class="campos" id="calc" data-clarity-mask="true">
+<label for="c-mod">Modelos por coleção<input id="c-mod" type="number" inputmode="numeric" min="0" max="10000" value="80"></label>
+<label for="c-col">Coleções por ano<input id="c-col" type="number" inputmode="numeric" min="0" max="60" value="4"></label>
+<label for="c-min">Minutos para cadastrar um modelo no ERP<input id="c-min" type="number" inputmode="numeric" min="0" max="1000" value="45"><span class="aj">Conte ficha, cores, tamanhos, materiais e imagem.</span></label>
+<label for="c-cor">Modelos que precisam de correção (%)<input id="c-cor" type="number" inputmode="numeric" min="0" max="100" value="10"><span class="aj">Consideramos que corrigir leva o mesmo tempo do cadastro.</span></label>
+<label for="c-hora">Custo da hora de quem digita (R$)<input id="c-hora" type="number" inputmode="decimal" min="0" max="1000" step="0.01" value="30"><span class="aj">Salário com encargos, dividido pelas horas do mês.</span></label>
+<label for="c-erp">Qual é o seu ERP?<select id="c-erp"><option value="">Escolha</option>{{< opcoes-erp >}}<option>Outro</option></select></label>
+</form>
+<p class="nota">Os valores iniciais são um exemplo. Troque pelos seus.</p>
+{{< /secao >}}
+
+{{< secao id="resultado" ficha="H.04 · Resultado" titulo="O que a redigitação custa" >}}
+<div aria-live="polite" data-clarity-mask="true">
+<dl class="result"><div><dt>Horas por coleção</dt><dd id="r-h">66</dd></div><div><dt>Custo por coleção</dt><dd id="r-c">R$&nbsp;1.980</dd></div><div><dt>Custo por ano</dt><dd id="r-a">R$&nbsp;7.920</dd></div></dl>
+<p class="leitura" id="r-t">Em um ano, redigitar custa R$&nbsp;7.920. O plano Padrão custa R$&nbsp;{preco-padrao-ano}, sem contar o token da Coleção Moda.</p>
+</div>
+<div class="btns"><a class="b1" id="r-wa" href="https://wa.me/5541999073688?text=Ol%C3%A1%21%20Fiz%20a%20conta%20na%20calculadora%20da%20Integra%20Moda%20e%20quero%20saber%20o%20que%20d%C3%A1%20para%20integrar." target="_blank" rel="noopener">Enviar o resultado pelo WhatsApp</a></div>
+{{< /secao >}}
+
+{{< secao id="considerar" ficha="H.04 · Limites" titulo="O que esta conta não mostra?" >}}
+<ul><li><strong>O que sobra de trabalho:</strong> a integração reduz a digitação, mas alguém continua conferindo e cuidando dos cadastros.</li><li><strong>O erro que passou:</strong> um consumo digitado errado vira compra errada, e isso não está na conta.</li><li><strong>O atraso:</strong> o cadastro costuma cair na semana em que a compra precisa sair.</li></ul>
+<p>A comparação usa o plano Padrão, que leva a peça aprovada para o ERP. A implantação está incluída, e o contrato mínimo é de 24 meses. Veja os <a href="/#precos">três planos</a>.</p>
+{{< /secao >}}

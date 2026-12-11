@@ -283,7 +283,7 @@ Graphite ink on white paper, a night palette for covers, and a green that marks 
 - **Headline** (600, clamp 30px to 44px, -0.02em, balanced): section headings.
 - **Title** (600, 18px to 24px): card, plan and block headings.
 - **Lead** (400, clamp 15px to 20px): cover subtitles, in Night Lead on dark.
-- **Body** (400, 16px, line-height 1.65): paragraphs, capped near 62ch. Lists and table cells at 15px.
+- **Body** (400, 16px, line-height 1.65): paragraphs, filling the whole width of their column, with no cap (owner decision of 2026-12-11). Lists and table cells at 15px.
 - **Caption** (400, 12px to 13px): figure captions, notes, footer text.
 - **Code / label** (Plex Mono 400, 13px): ficha labels, item codes, dimension-line text, numbers in tables.
 - **Price** (Plex Mono 600, 40px, tabular): plan prices.
@@ -340,7 +340,7 @@ A Night Surface card with an 8px radius: header with REF and a success badge, th
 - **Sob Medida:** a dark grid block with a secondary button.
 
 ### Catalog tables
-Code (Plex Mono, Button Green), item (bold) and description columns, grouped by section with a Surface group row; the description column is held near 75ch on desktop. On mobile each row stacks.
+Code (Plex Mono, Button Green), item (bold) and description columns, grouped by section with a Surface group row. On mobile each row stacks.
 
 ### Navigation
 - **Header:** fixed, 72px, white logo on the dark glass over the cover, graphite logo on white after it; the logos cross-fade. A page whose first section is dark marks the nav with `data-nav-sobre-hero` and the cover with `data-nav-hero`; a page without it starts white.

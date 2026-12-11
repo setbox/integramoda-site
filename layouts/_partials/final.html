@@ -1,0 +1,14 @@
+{{- $wa := "https://wa.me/5541999073688" -}}
+{{- with .whatsapp }}{{ $wa = printf "%s?text=%s" $wa (replace (urlquery .) "+" "%20") }}{{ end -}}
+{{- $mail := "mailto:contato@setbox.com.br" -}}
+{{- with .assunto }}{{ $mail = printf "%s?subject=%s" $mail (replace (urlquery .) "+" "%20") }}{{ end -}}
+<section class="sec final escuro" aria-labelledby="final-t"><div class="w final-g">
+<div><p class="fl2 fl2n" aria-hidden="true">{{ .ficha }}</p><h2 class="t h2" id="final-t">{{ .titulo }}</h2><p class="lead" style="margin-top: 18px">{{ .texto | safeHTML }}</p></div>
+<div class="final-card">
+<a class="b1 bn" href="{{ $mail | safeURL }}">Falar com a equipe por e-mail</a>{{ if .whatsapp }}<a class="b2 b2n" href="{{ $wa | safeURL }}" target="_blank" rel="noopener">Falar pelo WhatsApp</a>{{ else }}<a class="b2 b2n" href="integracoes.html">Ver as possibilidades de integração</a>{{ end }}
+<dl class="contatos">
+<div><dt>E-mail</dt><dd><a class="m" href="mailto:contato@setbox.com.br">contato@setbox.com.br</a></dd></div>
+<div><dt>WhatsApp</dt><dd><a class="m" href="{{ $wa | safeURL }}" target="_blank" rel="noopener">(41) 99907-3688</a></dd></div>
+</dl>
+</div>
+</div></section>

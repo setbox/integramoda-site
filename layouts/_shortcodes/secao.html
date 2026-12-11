@@ -1,0 +1,4 @@
+<section id="{{ .Get "id" }}" class="faq-sec{{ if modBool (add .Ordinal 1) 2 }} sec-cinza{{ end }}" style="padding: 88px 0" aria-labelledby="{{ .Get "id" }}-t"><div class="w grp">
+<div class="side"><p class="fl2" aria-hidden="true">{{ .Get "ficha" | safeHTML }}</p><h2 class="t" id="{{ .Get "id" }}-t">{{ .Get "titulo" | safeHTML }}</h2></div>
+<div class="artigo">{{ .Inner | safeHTML }}</div>
+</div></section>

@@ -1,0 +1,3 @@
+{{- with .Params.erp }}{{ partial "capa-erp.html" $ }}{{ else }}{{ with .Params.capa }}{{ partial "capa.html" . }}{{ end }}{{ end }}
+{{ .Content }}
+{{- with .Params.erp }}{{ partial "fim-erp.html" $ }}{{ else }}{{ with .Params.final }}{{ partial "final.html" . }}{{ end }}{{ end -}}

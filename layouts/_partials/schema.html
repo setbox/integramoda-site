@@ -1,0 +1,47 @@
+{{- $p := . -}}
+{{- $base := "https://integramoda.com.br/" -}}
+{{- $org := dict "@type" "Organization" "@id" (print $base "#organizacao") "name" "Integra Moda" "url" $base -}}
+{{- $r := "" -}}
+{{- with .Params.schema -}}
+  {{- $s := . -}}
+  {{- $desc := partial "precos.html" $p.Description -}}
+  {{- $g := slice -}}
+  {{- $comum := dict "description" $desc "url" (partial "endereco.html" $p) "inLanguage" "pt-BR" -}}
+  {{- if eq .tipo "home" -}}
+    {{- $of := slice -}}
+    {{- range slice (slice "Essencial" "essencial") (slice "Padrão" "padrao") (slice "Avançado" "avancado") -}}
+      {{- $v := string (index site.Data.planos (index . 1)) -}}
+      {{- $of = $of | append (dict "@type" "Offer" "name" (index . 0) "price" $v "priceCurrency" "BRL" "url" (print $base "#precos") "priceSpecification" (dict "@type" "UnitPriceSpecification" "price" $v "priceCurrency" "BRL" "unitText" "mês")) -}}
+    {{- end -}}
+    {{- $g = slice
+      (merge $org (dict "logo" (print $base "assets/favicon/android-chrome-512x512.png") "description" "Integração entre o PLM Coleção Moda e o ERP de marcas de moda." "disambiguatingDescription" "Plataforma de software que integra PLM e ERP. Não é o programa de consultoria de mesmo nome." "email" "contato@setbox.com.br" "contactPoint" (dict "@type" "ContactPoint" "contactType" "sales" "telephone" "+55-41-99907-3688" "email" "contato@setbox.com.br" "areaServed" "BR" "availableLanguage" "pt-BR") "parentOrganization" (dict "@type" "Organization" "name" "Setbox" "legalName" "SETBOX INFORMATICA LTDA" "url" "https://setbox.com.br/")))
+      (dict "@type" "WebSite" "@id" (print $base "#site") "name" "Integra Moda" "url" $base "inLanguage" "pt-BR" "publisher" (dict "@id" (print $base "#organizacao")))
+      (dict "@type" "SoftwareApplication" "name" "Integra Moda" "url" $base "applicationCategory" "BusinessApplication" "operatingSystem" "Web" "description" $desc "provider" (dict "@id" (print $base "#organizacao")) "offers" $of) -}}
+  {{- else -}}
+    {{- if eq .tipo "servico" -}}
+      {{- $nome := cond (isset $p.Params "erp") (printf "Integração Coleção Moda e %s" .nome) "Integração da Coleção Moda com ERP" -}}
+      {{- $g = $g | append (merge $comum (dict "@type" "Service" "name" $nome "serviceType" "Integração entre PLM e ERP" "areaServed" "BR" "provider" $org)) -}}
+      {{- if not (isset $p.Params "erp") -}}
+        {{- $li := slice -}}
+        {{- range $i, $e := site.Data.erps -}}{{- $li = $li | append (dict "@type" "ListItem" "position" (add $i 1) "name" $e.nome "url" (printf "%sintegracao-%s.html" $base $e.slug)) -}}{{- end -}}
+        {{- $g = $g | append (dict "@type" "ItemList" "name" "ERPs atendidos" "itemListElement" $li) -}}
+      {{- end -}}
+    {{- else if eq .tipo "artigo" -}}
+      {{- $g = $g | append (merge $comum (dict "@type" "Article" "headline" (.titulo | default $p.Params.capa.h1) "mainEntityOfPage" $p.Permalink "image" (print $base "og-image.png") "datePublished" ($p.Params.publicado | default "2026-12-11") "dateModified" ($p.Lastmod.Format "2006-01-02") "author" $org "publisher" $org)) -}}
+    {{- else if eq .tipo "glossario" -}}
+      {{- $t := slice -}}
+      {{- range site.Data.glossario -}}{{- $t = $t | append (dict "@type" "DefinedTerm" "name" .termo "description" .definicao "url" (printf "%s#%s" $p.Permalink .id)) -}}{{- end -}}
+      {{- $g = $g | append (merge $comum (dict "@type" "DefinedTermSet" "name" .nome "publisher" $org "hasDefinedTerm" $t)) -}}
+    {{- else if .tipo -}}
+      {{- $x := merge $comum (dict "@type" .tipo "name" .nome "isAccessibleForFree" true "publisher" $org) -}}
+      {{- if eq .tipo "WebApplication" -}}{{- $x = merge $x (dict "applicationCategory" "BusinessApplication" "operatingSystem" "Web" "offers" (dict "@type" "Offer" "price" "0" "priceCurrency" "BRL")) -}}{{- end -}}
+      {{- $g = $g | append $x -}}
+    {{- end -}}
+    {{- $c := slice (dict "@type" "ListItem" "position" 1 "name" "Integra Moda" "item" $base) -}}
+    {{- with .pai -}}{{- with site.GetPage (print "/" .) -}}{{- $c = $c | append (dict "@type" "ListItem" "position" 2 "name" .Params.schema.nome "item" .Permalink) -}}{{- else -}}{{- errorf "página pai %q não existe" . -}}{{- end -}}{{- end -}}
+    {{- $c = $c | append (dict "@type" "ListItem" "position" (add (len $c) 1) "name" .nome "item" $p.Permalink) -}}
+    {{- $g = $g | append (dict "@type" "BreadcrumbList" "itemListElement" $c) -}}
+  {{- end -}}
+  {{- $r = dict "@context" "https://schema.org" "@graph" $g -}}
+{{- end -}}
+{{- return $r -}}

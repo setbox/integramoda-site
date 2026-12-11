@@ -1,0 +1,13 @@
+.artigo{min-width:0;font-size:17px;line-height:1.7;color:#5B6472}
+.artigo > p{margin:0 0 16px}
+.artigo strong{color:#1F2430;font-weight:700}
+.artigo h3{margin:32px 0 8px;font-size:21px;line-height:1.3;color:#1F2430}
+.artigo > h3:first-child{margin-top:0}
+.artigo ul{margin:0 0 16px;padding-left:20px}
+.artigo li{padding:3px 0}
+.artigo .tbl{margin:8px 0 12px;background:#FFF}
+.artigo .tbl tfoot td{border-top:1px solid #1F2430;border-bottom:0;font-weight:700;color:#1F2430}
+.artigo .tbl .v{text-align:right;white-space:nowrap}
+.artigo .nota{font-size:15px}
+.artigo .passo{display:block;margin-bottom:2px;font-size:13px;font-weight:600;color:#2A6E0B}
+.resposta{border-left:1px solid #87908A;padding-left:20px;font-size:19px;line-height:1.6;color:#1F2430}

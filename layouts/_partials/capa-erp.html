@@ -1,0 +1,16 @@
+{{- $e := partial "erp.html" .Params.erp -}}
+{{- $site := strings.TrimSuffix "/" (replaceRE "^https://(www[.])?" "" $e.site) -}}
+{{- $linhas := slice
+  (dict "nome" "ERP" "valor" ($e.nomeCompleto | default $e.nome))
+  (dict "nome" "Site oficial" "valor" (printf `<a href="%s" target="_blank" rel="noopener">%s</a>` $e.site $site))
+  (dict "nome" "Situação" "valor" `<span class="disp">Atendemos este ERP</span>`)
+  (dict "nome" "Do ERP para a Coleção Moda" "valor" "Todos os planos")
+  (dict "nome" "Da Coleção Moda para o ERP" "valor" "Padrão e Avançado")
+  (dict "nome" "Implantação" "valor" "Incluída, em até 15 dias úteis depois dos acessos")
+  (dict "nome" "Mensalidade" "valor" "A partir de R$&nbsp;{preco-essencial}") -}}
+{{- partial "capa.html" (dict
+  "ficha" (printf "ERP %s · %s" $e.codigo $e.nome)
+  "h1" (printf "Integração da Coleção Moda com o %s" $e.nome)
+  "intro" (slice (printf "Atendemos o %s. %s" $e.nome .Params.intro))
+  "botoes" (slice (dict "texto" "Falar com a equipe" "url" "/#contato") (dict "texto" "Ver os preços" "url" "/#precos"))
+  "caixa" (dict "titulo" "Ficha da integração" "linhas" $linhas)) -}}

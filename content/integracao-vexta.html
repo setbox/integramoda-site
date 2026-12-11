@@ -1,0 +1,41 @@
+---
+title: Integração Coleção Moda e Vexta - Integra Moda
+description: 'Integre a Coleção Moda ao Vexta ERP para roupas, calçados e acessórios: grades diferentes, peça-piloto e aviso quando a ficha está incompleta.'
+lastmod: '2026-12-11'
+documento: ERP C10 · Vexta
+weight: 12
+grupo: erp
+erp: vexta
+css:
+- base
+- conteudo
+- artigo
+- erp
+intro: Roupa, calçado e bolsa na mesma coleção. Cada um tem a sua grade, e todos precisam chegar ao Vexta sem recadastro.
+schema:
+  tipo: servico
+  nome: Vexta
+  pai: integracao-colecao-moda
+---
+{{< secao id="grades" ficha="C10 · Grades" titulo="Como lidar com grades diferentes na mesma coleção?" >}}
+<p>O <a href="https://www.vexta.com.br/" target="_blank" rel="noopener">Vexta</a> atende confecção, calçados e acessórios. Uma marca que faz os três convive com tamanhos que não conversam entre si:</p>
+<div class="tbl" tabindex="0" role="region" aria-label="Grades por tipo de produto"><table><thead><tr><th scope="col">Produto</th><th scope="col">Grade de exemplo</th><th scope="col">Códigos em 3 cores</th></tr></thead><tbody><tr><td>Camiseta</td><td>PP, P, M, G, GG</td><td>15</td></tr><tr><td>Calça</td><td>36 a 46, de 2 em 2</td><td>18</td></tr><tr><td>Sapato</td><td>34 a 39</td><td>18</td></tr><tr><td>Bolsa</td><td>Único</td><td>3</td></tr></tbody></table></div>
+<p>A saída é dar nome a cada grade e usar o mesmo nome nos dois sistemas. O estilista escolhe "Calçado feminino", e os números certos aparecem.</p>
+<p class="nota">Exemplo ilustrativo.</p>
+{{< /secao >}}
+
+{{< secao id="piloto" ficha="C10 · Peça-piloto" titulo="A peça-piloto deve existir no ERP?" >}}
+<p>Depende do que você faz com ela depois. O Vexta prevê, por exemplo, dar saída em peças-piloto reprovadas como ponta de estoque. Se a sua marca vende as pilotos, elas precisam de cadastro. Se elas ficam no acervo, a Coleção Moda basta.</p>
+{{< /secao >}}
+
+{{< secao id="alerta" ficha="C10 · Ficha incompleta" titulo="O que acontece quando falta informação na ficha?" >}}
+<p>O módulo de engenharia do Vexta aponta inconsistências na ficha. Só que, a essa altura, a peça já saiu das mãos do estilo.</p>
+<p>Com a integração, a conferência começa antes:</p>
+<ul><li>o campo obrigatório é verificado antes do envio, conforme as regras da sua empresa;</li><li>se o ERP recusar, a resposta dele fica no histórico;</li><li>os responsáveis recebem um aviso por e-mail;</li><li>depois de corrigir, basta reprocessar.</li></ul>
+{{< /secao >}}
+
+{{< perguntas ficha="C10 · Perguntas" titulo="Perguntas sobre Coleção Moda e Vexta" >}}
+{{< pergunta titulo="Calçado tem ficha técnica diferente. A integração aceita?" >}}<p>Sim. O mapeamento pode variar por tipo de produto, e isso é combinado no levantamento.</p>{{< /pergunta >}}
+{{< pergunta titulo="Vendo no atacado e no varejo. Preciso de dois cadastros?" >}}<p>Na Coleção Moda, não: a peça é uma só. As tabelas de preço de cada canal continuam no ERP.</p>{{< /pergunta >}}
+{{< pergunta titulo="Um cadastro recusado conta duas vezes no limite do plano?" >}}<p>Não. Reprocessar não consome requisição.</p>{{< /pergunta >}}
+{{< /perguntas >}}

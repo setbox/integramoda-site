@@ -1,0 +1,40 @@
+---
+title: Integração Coleção Moda e Senior - Integra Moda
+description: 'Integre a Coleção Moda ao ERP da Senior: da ficha do estilista à estrutura e ao roteiro de produção, em linguagem que as duas áreas entendem.'
+lastmod: '2026-12-11'
+documento: ERP C04 · Senior
+weight: 6
+grupo: erp
+erp: senior
+css:
+- base
+- conteudo
+- artigo
+- erp
+intro: O estilo fala em ficha, cor e prova. O ERP fala em estrutura, roteiro e componente. A integração traduz uma língua para a outra.
+schema:
+  tipo: servico
+  nome: Senior
+  pai: integracao-colecao-moda
+---
+{{< secao id="traducao" ficha="C04 · Dicionário" titulo="Como a moda e o ERP chamam a mesma coisa?" >}}
+<p>O ERP da Senior atende indústrias de muitos setores, então usa palavras de engenharia. Este dicionário ajuda na primeira reunião:</p>
+<div class="tbl" tabindex="0" role="region" aria-label="Dicionário entre estilo e engenharia"><table><thead><tr><th scope="col">No estilo</th><th scope="col">Na engenharia</th><th scope="col">O que é</th></tr></thead><tbody><tr><td>Ficha técnica</td><td>Estrutura</td><td>A lista do que compõe a peça</td></tr><tr><td>Tecido e aviamento</td><td>Componente</td><td>Cada material da lista</td></tr><tr><td>Sequência de costura</td><td>Roteiro</td><td>As operações, na ordem</td></tr><tr><td>Modelo</td><td>Produto</td><td>O que vai ser fabricado</td></tr></tbody></table></div>
+<p>Um nome mal traduzido vira campo errado. É por isso que o Mapeamento de Campos é aprovado por quem usa os dois sistemas.</p>
+{{< /secao >}}
+
+{{< secao id="baixa" ficha="C04 · Baixa automática" titulo="Por que a ficha errada bagunça o estoque?" >}}
+<p>No <a href="https://www.senior.com.br/blog/erp-para-a-industria-textil-beneficios-e-solucoes" target="_blank" rel="noopener">artigo sobre indústria têxtil</a>, a Senior descreve a baixa automática de componentes, o <em>backflushing</em>: ao registrar a peça pronta, o sistema desconta os materiais conforme a ficha.</p>
+<p>É rápido, mas confia totalmente no cadastro. Se a ficha diz 6 botões e a peça leva 8, cada lote de mil peças deixa <strong>2 mil botões</strong> sobrando no sistema e faltando na prateleira. Enviar a ficha aprovada, sem cópia manual, corrige isso na origem.</p>
+{{< /secao >}}
+
+{{< secao id="grupo" ficha="C04 · Grupos" titulo="Uma TI para várias empresas do grupo?" >}}
+<p>É comum que a moda seja uma das empresas de um grupo que usa Senior em todas. Para esse caso, três pontos:</p>
+<ul><li>o contrato e a mensalidade são por CNPJ;</li><li>cada empresa tem o próprio mapeamento, mesmo com o mesmo ERP;</li><li>a integração pode começar por uma empresa, e as outras entram depois.</li></ul>
+{{< /secao >}}
+
+{{< perguntas ficha="C04 · Perguntas" titulo="Perguntas sobre Coleção Moda e Senior" >}}
+{{< pergunta titulo="O roteiro de produção também vai para o ERP?" >}}<p>Detalhes de produção fazem parte do plano Avançado. O que exatamente vai é definido no levantamento.</p>{{< /pergunta >}}
+{{< pergunta titulo="Preciso de consultoria da Senior durante o projeto?" >}}<p>Precisamos de um contato técnico que libere acesso e tire dúvidas. Pode ser da sua TI ou do fornecedor.</p>{{< /pergunta >}}
+{{< pergunta titulo="Meu ERP tem campos criados só para a minha empresa. Funciona?" >}}<p>Sim. Campos próprios são comuns e entram no mapeamento como os demais, se o ERP permitir acesso a eles.</p>{{< /pergunta >}}
+{{< /perguntas >}}

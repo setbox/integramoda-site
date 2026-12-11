@@ -1,0 +1,41 @@
+---
+title: Integração Coleção Moda e Produtec - Integra Moda
+description: 'Integre a Coleção Moda ao Produtec: onde aprovar o modelo, o que a facção precisa receber e como manter a coleção com o mesmo nome.'
+lastmod: '2026-12-11'
+documento: ERP C12 · Produtec
+weight: 14
+grupo: erp
+erp: produtec
+css:
+- base
+- conteudo
+- artigo
+- erp
+intro: Do modelo aprovado à facção. A Coleção Moda guarda a decisão, e o Produtec recebe a peça pronta para planejar, cortar e mandar costurar.
+schema:
+  tipo: servico
+  nome: Produtec
+  pai: integracao-colecao-moda
+---
+{{< secao id="aprovar" ficha="C12 · Aprovação" titulo="Aprovar o modelo na Coleção Moda ou no Produtec?" >}}
+<p>A <a href="https://produtec.com.br/" target="_blank" rel="noopener">Produtec</a> lista planejamento de coleção e aprovação de modelos entre os seus recursos. A Coleção Moda faz isso também. Antes de integrar, escolha onde mora cada decisão:</p>
+<div class="tbl" tabindex="0" role="region" aria-label="Onde fica cada decisão"><table><thead><tr><th scope="col">Decisão</th><th scope="col">Sugestão</th><th scope="col">Motivo</th></tr></thead><tbody><tr><td>O modelo entra na coleção?</td><td>Coleção Moda</td><td>É onde estão o desenho e as provas</td></tr><tr><td>Quantas peças produzir?</td><td>Produtec</td><td>É onde estão pedido e capacidade</td></tr><tr><td>Em que data corta?</td><td>Produtec</td><td>É onde está a programação</td></tr></tbody></table></div>
+<p>Assim a aprovação vira o gatilho: modelo aprovado na Coleção Moda, peça criada no Produtec.</p>
+{{< /secao >}}
+
+{{< secao id="faccao" ficha="C12 · Facção" titulo="O que a facção precisa receber para não ligar perguntando?" >}}
+<p>Quem costura fora da fábrica só tem o que está escrito. A Produtec oferece um módulo para facções que recebe as ordens de produção automaticamente. Para a ordem ajudar de verdade, a ficha por trás dela precisa trazer:</p>
+<ul><li>medidas por tamanho, com tolerância;</li><li>lista de aviamentos e quantidade por peça;</li><li>acabamentos e tipo de costura;</li><li>observações de quem fez a peça-piloto.</li></ul>
+<p>A maior parte disso nasce no desenvolvimento, dentro da Coleção Moda. Tabela de medidas e detalhes de produção e de terceiros são enviados no plano Avançado.</p>
+{{< /secao >}}
+
+{{< secao id="colecao" ficha="C12 · Mesmo nome" titulo="Por que a coleção precisa ter o mesmo nome nos dois sistemas?" >}}
+<p>"Verão 27", "VER/27" e "Alto Verão 2027" parecem iguais para uma pessoa. Para o sistema são três coleções, e o relatório de vendas por coleção sai dividido em três.</p>
+<p>Na integração, a lista oficial vem de um sistema só. O outro escolhe entre as opções, sem digitar.</p>
+{{< /secao >}}
+
+{{< perguntas ficha="C12 · Perguntas" titulo="Perguntas sobre Coleção Moda e Produtec" >}}
+{{< pergunta titulo="A nota fiscal de envio para a facção é emitida pela integração?" >}}<p>Não. A parte fiscal continua no ERP.</p>{{< /pergunta >}}
+{{< pergunta titulo="E se o modelo mudar depois de aprovado?" >}}<p>Dá para reenviar a cada alteração ou só quando a peça avança de etapa. A regra é da sua empresa.</p>{{< /pergunta >}}
+{{< pergunta titulo="Dá para acompanhar a produção pela Coleção Moda?" >}}<p>A etapa movida pelo ERP pode ser contratada como Sob Medida.</p>{{< /pergunta >}}
+{{< /perguntas >}}

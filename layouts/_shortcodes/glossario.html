@@ -1,0 +1,12 @@
+<form class="busca" id="busca" role="search"><label for="busca-termo">Buscar um termo</label><input id="busca-termo" type="search" autocomplete="off" placeholder="Ex.: facção"></form>
+<p class="nota" id="busca-total" role="status">{{ len site.Data.glossario }} termos</p>
+<div class="termos">
+{{ range site.Data.glossario }}<article class="termo" id="{{ .id }}">
+<h3 class="t">{{ .termo }}</h3><p class="termo-g">{{ .grupo }}</p>
+<p>{{ .definicao | safeHTML }}</p>
+<p><strong>Exemplo:</strong> {{ replace .exemplo "R$ " "R$&nbsp;" | safeHTML }}</p>
+{{ with .sinonimo }}<p><strong>Também se diz:</strong> {{ . }}.</p>
+{{ end }}{{ with .erp }}<p><strong>No ERP, costuma aparecer como:</strong> {{ . }}.</p>
+{{ end }}{{ with .link }}<p><a href="{{ .url }}">{{ .texto }}</a></p>
+{{ end }}</article>
+{{ end }}</div>

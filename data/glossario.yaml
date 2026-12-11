@@ -1,0 +1,268 @@
+- id: api
+  termo: API
+  grupo: Sistemas
+  definicao: A porta por onde um sistema conversa com outro, sem ninguém digitar.
+  exemplo: O ERP lê a ficha aprovada por uma API.
+- id: aviamento
+  termo: Aviamento
+  grupo: Materiais e custo
+  definicao: Tudo o que entra na peça além do tecido principal.
+  exemplo: Botão, zíper, linha, elástico e etiqueta.
+  erp: Componente ou insumo
+- id: beneficiamento
+  termo: Beneficiamento
+  grupo: Produção
+  definicao: Serviço que transforma o tecido ou a peça.
+  exemplo: Estampa, bordado, tingimento ou lavagem.
+- id: briefing
+  termo: Briefing
+  grupo: Criação
+  definicao: 'O resumo do que a coleção precisa ser: para quem, quando, por quanto e com que cara.'
+  exemplo: '"Linha praia, para mulheres de 30 a 45 anos, até R$ 199, na loja em setembro."'
+- id: cad
+  termo: CAD
+  grupo: Sistemas
+  definicao: Programa para desenhar moldes, graduar tamanhos e fazer o encaixe no computador.
+  exemplo: A modelista altera o molde na tela, e os outros tamanhos acompanham.
+- id: cartela-de-cores
+  termo: Cartela de cores
+  grupo: Criação
+  definicao: As cores que a coleção pode usar, cada uma com nome e código.
+  exemplo: 'Seis cores: preto, off white, terracota, oliva, areia e azul-noite.'
+  erp: Cadastro de cores
+- id: colecao-capsula
+  termo: Coleção cápsula
+  grupo: Criação
+  definicao: Coleção pequena, com poucas peças que combinam entre si, lançada fora do calendário principal.
+  exemplo: Oito peças de linho para as festas de fim de ano.
+- id: colecao-moda
+  termo: Coleção Moda
+  grupo: Sistemas
+  definicao: PLM brasileiro feito para a moda. Reúne desenho, ficha técnica, medidas, custo e aprovação da peça. É o sistema que a Integra Moda liga ao ERP.
+  exemplo: O estilo aprova o vestido na Coleção Moda, e ele chega pronto ao ERP.
+  link:
+    url: integracao-colecao-moda.html
+    texto: Ver a integração com o ERP
+- id: composicao
+  termo: Composição
+  grupo: Materiais e custo
+  definicao: As fibras do tecido e quanto há de cada uma. É informação obrigatória na etiqueta.
+  exemplo: 67% viscose e 33% linho.
+- id: consumo
+  termo: Consumo
+  grupo: Materiais e custo
+  definicao: Quanto de cada material uma peça gasta.
+  exemplo: Um vestido usa 1,42 m de tecido e seis botões.
+  erp: Quantidade por unidade
+- id: croqui
+  termo: Croqui
+  grupo: Criação
+  definicao: Desenho rápido que mostra a ideia da peça, sem medidas.
+  exemplo: O vestido desenhado no corpo, com o caimento aparecendo.
+- id: desenho-tecnico
+  termo: Desenho técnico
+  grupo: Criação
+  definicao: Desenho da peça esticada, de frente e de costas, com costuras, botões e recortes. Serve para produzir.
+  exemplo: O vestido sem corpo, com a posição exata dos seis botões.
+- id: drop
+  termo: Drop
+  grupo: Criação
+  definicao: Parte de uma coleção, lançada em data própria para ter novidade na loja mais vezes.
+  exemplo: Uma coleção de 24 modelos dividida em três drops de oito.
+- id: encaixe
+  termo: Encaixe
+  grupo: Produção
+  definicao: A arrumação dos moldes sobre o tecido para desperdiçar o mínimo.
+  exemplo: A manga cabe no vão entre a frente e as costas.
+  sinonimo: Risco
+- id: enfesto
+  termo: Enfesto
+  grupo: Produção
+  definicao: As camadas de tecido empilhadas para cortar várias peças de uma vez.
+  exemplo: Cinquenta folhas de viscose, uma sobre a outra.
+- id: erp
+  termo: ERP
+  grupo: Sistemas
+  definicao: Sistema que cuida de compra, produção, estoque, nota fiscal e financeiro.
+  exemplo: TOTVS Moda, Sisplan e Excia são ERPs usados na moda.
+  link:
+    url: minha-empresa-precisa-de-erp.html
+    texto: Minha empresa precisa?
+- id: faccao
+  termo: Facção
+  grupo: Produção
+  definicao: Oficina contratada para costurar as peças de outra empresa.
+  exemplo: A marca corta e manda 300 vestidos para a facção montar.
+  erp: Terceiro ou prestador
+- id: ficha-tecnica
+  termo: Ficha técnica
+  grupo: Produto
+  definicao: 'Documento que diz tudo o que é preciso para produzir a peça: materiais, medidas, cores e montagem.'
+  exemplo: A costureira que nunca viu o vestido consegue fazer um igual.
+  erp: Estrutura do produto
+  link:
+    url: ficha-tecnica-de-roupa.html
+    texto: Ver um exemplo preenchido
+- id: grade
+  termo: Grade
+  grupo: Produto
+  definicao: Os tamanhos em que a peça é feita. Em muitas empresas, inclui também as cores, então vale confirmar.
+  exemplo: PP, P, M, G e GG. Na compra, a grade também pode dizer quantas peças de cada tamanho.
+  erp: Faixa de tamanhos
+- id: graduacao
+  termo: Graduação
+  grupo: Produto
+  definicao: A regra que transforma a medida de um tamanho nas medidas dos outros.
+  exemplo: O busto cresce 4 cm a cada tamanho.
+  sinonimo: Gradação
+- id: gramatura
+  termo: Gramatura
+  grupo: Materiais e custo
+  definicao: O peso do tecido por metro quadrado. Quanto maior, mais encorpado.
+  exemplo: Uma malha de 160 g/m² é mais leve que um moletom de 300 g/m².
+- id: insumo
+  termo: Insumo
+  grupo: Materiais e custo
+  definicao: Qualquer material usado para fazer a peça. Tecido e aviamento são insumos.
+  exemplo: Viscose, botão e linha.
+  sinonimo: Matéria-prima
+  erp: Material ou matéria-prima
+- id: integra-moda
+  termo: Integra Moda
+  grupo: Sistemas
+  definicao: Plataforma que liga a Coleção Moda ao ERP. Leva a peça aprovada para a fábrica e traz tecidos, cores e grades para o estilo, sem ninguém digitar duas vezes.
+  exemplo: O vestido aprovado na Coleção Moda aparece no ERP, e o código dele volta para o estilo.
+  link:
+    url: plm-erp-integra-moda.html
+    texto: Ver o que cada sistema faz
+- id: look
+  termo: Look
+  grupo: Criação
+  definicao: Combinação de peças pensada para ser usada junto.
+  exemplo: Blusa de seda, calça reta e cinto.
+- id: lookbook
+  termo: Lookbook
+  grupo: Criação
+  definicao: Catálogo de fotos com os looks da coleção, para mostrar a lojistas e clientes.
+  exemplo: Um PDF de 20 páginas enviado aos representantes.
+- id: mapeamento-de-campos
+  termo: Mapeamento de Campos
+  grupo: Sistemas
+  definicao: A lista que diz qual informação de um sistema vira qual informação do outro. É o que define uma integração.
+  exemplo: O que o estilo chama de referência vira o código do produto no ERP.
+  link:
+    url: integracao-colecao-moda.html
+    texto: Ver como funciona a integração
+- id: markup
+  termo: Markup
+  grupo: Materiais e custo
+  definicao: O número que multiplica o custo para chegar ao preço de venda.
+  exemplo: R$ 53,53 vezes 2,6 dá R$ 139,18.
+  erp: Formação de preço
+- id: mix-de-produtos
+  termo: Mix de produtos
+  grupo: Criação
+  definicao: Quantos modelos de cada tipo entram na coleção.
+  exemplo: Dez blusas, cinco calças, seis vestidos e três jaquetas.
+- id: modelagem
+  termo: Modelagem
+  grupo: Produção
+  definicao: A criação dos moldes, que são as partes da peça que serão cortadas.
+  exemplo: Frente, costas, manga e gola do vestido.
+- id: moodboard
+  termo: Moodboard
+  grupo: Criação
+  definicao: Painel de imagens, cores e texturas que mostra o clima da coleção antes do primeiro desenho.
+  exemplo: Fotos de azulejo antigo, um retalho de linho e três tons de azul.
+  sinonimo: Painel semântico
+- id: mostruario
+  termo: Mostruário
+  grupo: Produção
+  definicao: As peças que o representante leva para o lojista ver e encomendar.
+  exemplo: Uma peça de cada modelo, pronta dois meses antes da entrega.
+- id: ordem-de-producao
+  termo: Ordem de produção
+  grupo: Produção
+  definicao: 'O documento que manda a fábrica produzir: qual peça, quantas de cada cor e tamanho e para quando.'
+  exemplo: Produzir 300 vestidos 1007, sendo 100 P, 120 M e 80 G, até o dia 20.
+  sinonimo: OP
+  erp: Ordem de produção ou OP
+- id: pcp
+  termo: PCP e PPCP
+  grupo: Sistemas
+  definicao: 'A área que decide o que, quanto e quando produzir. PCP é Planejamento e Controle da Produção. PPCP é Planejamento, Programação e Controle da Produção: a mesma área, com o nome mais completo.'
+  exemplo: O PCP decide que os 300 vestidos entram em produção na semana 12.
+- id: pdm
+  termo: PDM
+  grupo: Sistemas
+  definicao: Sistema que guarda os dados da peça, como desenho, ficha técnica e medidas. O PLM faz isso e também cuida de etapas, prazos e aprovações. A sigla vem do inglês Product Data Management.
+  exemplo: No PDM você encontra a ficha do vestido. No PLM, vê também quem falta aprovar.
+  link:
+    url: o-que-e-plm.html
+    texto: Entender o PLM
+- id: peca-piloto
+  termo: Peça-piloto
+  grupo: Produção
+  definicao: A primeira peça costurada, para provar e corrigir antes de produzir.
+  exemplo: 'A manga ficou curta: o molde muda antes de cortar mil peças.'
+  sinonimo: Piloto
+  erp: Protótipo ou amostra
+- id: perda
+  termo: Perda
+  grupo: Materiais e custo
+  definicao: A parte do material que sobra ou se estraga na produção e precisa entrar na conta.
+  exemplo: Com 5% de perda, 1,42 m viram 1,49 m.
+  sinonimo: Quebra
+- id: plm
+  termo: PLM
+  grupo: Sistemas
+  definicao: Sistema que cuida da peça da ideia à aprovação.
+  exemplo: A Coleção Moda é um PLM para moda.
+  link:
+    url: o-que-e-plm.html
+    texto: Entender o PLM
+- id: pre-custo
+  termo: Pré-custo
+  grupo: Materiais e custo
+  definicao: A estimativa do custo da peça, feita antes de produzir.
+  exemplo: Tecido, aviamentos e costura somam R$ 53,53.
+  erp: Custo previsto
+  link:
+    url: planilha-colecao-de-moda.html
+    texto: Calcular na planilha
+- id: private-label
+  termo: Private label
+  grupo: Produção
+  definicao: Quando uma empresa fabrica peças que serão vendidas com a marca de outra.
+  exemplo: A confecção produz a linha própria de um magazine.
+  sinonimo: Marca própria
+- id: referencia
+  termo: Referência
+  grupo: Produto
+  definicao: O código que identifica o modelo.
+  exemplo: 1007 é o vestido midi, em qualquer cor e tamanho.
+  erp: Código do produto
+- id: sku
+  termo: SKU
+  grupo: Produto
+  definicao: O código de uma combinação única de modelo, cor e tamanho. Cada SKU tem o seu estoque.
+  exemplo: 1007-PRE-M é o vestido 1007, preto, tamanho M.
+  erp: Item
+- id: tabela-de-medidas
+  termo: Tabela de medidas
+  grupo: Produto
+  definicao: As medidas da peça pronta em cada tamanho.
+  exemplo: No M, o busto tem 96 cm. No G, 100 cm.
+  link:
+    url: tabela-de-medidas-de-roupa.html
+    texto: Ver o modelo
+- id: tolerancia
+  termo: Tolerância
+  grupo: Produto
+  definicao: Quanto a peça pode sair diferente da medida e ainda ser aprovada.
+  exemplo: Busto de 96 cm, com 1 cm para mais ou para menos.
+- id: variante
+  termo: Variante
+  grupo: Produto
+  definicao: Cada versão do mesmo modelo. Costuma ser a cor ou a estampa.
+  exemplo: 'O vestido 1007 tem três variantes: preto, off white e terracota.'

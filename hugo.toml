@@ -1,0 +1,37 @@
+baseURL = "https://integramoda.com.br/"
+locale = "pt-BR"
+title = "Integra Moda"
+uglyURLs = true
+disableKinds = ["taxonomy", "term", "section", "RSS", "404"]
+disableHugoGeneratorInject = true
+
+[frontmatter]
+lastmod = ["lastmod"]
+
+[sitemap]
+filename = "sitemap.xml"
+
+[outputs]
+home = ["html", "llms", "llmsfull"]
+page = ["html"]
+
+[mediaTypes."text/plain"]
+suffixes = ["txt"]
+
+[outputFormats.llms]
+mediaType = "text/plain"
+baseName = "llms"
+isPlainText = true
+notAlternative = true
+
+[outputFormats.llmsfull]
+mediaType = "text/plain"
+baseName = "llms-full"
+isPlainText = true
+notAlternative = true
+
+[module]
+[[module.mounts]]
+source = "static"
+target = "static"
+excludeFiles = ["**/.DS_Store", "assets/brand/**", "**.py"]

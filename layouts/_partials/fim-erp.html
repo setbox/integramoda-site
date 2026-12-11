@@ -1,0 +1,14 @@
+{{- $e := partial "erp.html" .Params.erp -}}
+{{- $total := len site.Data.erps -}}
+{{- $pos := 0 -}}
+{{- range $i, $x := site.Data.erps -}}{{- if eq $x.slug $e.slug -}}{{- $pos = $i -}}{{- end -}}{{- end -}}
+{{- $itens := "" -}}
+{{- range slice 1 2 3 -}}{{- $o := index site.Data.erps (mod (add $pos .) $total) -}}{{- $itens = printf `%s<li><a href="integracao-%s.html">%s</a></li>` $itens $o.slug $o.nome -}}{{- end }}
+<section id="outros" class="faq-sec" style="padding: 88px 0" aria-labelledby="outros-t"><div class="w grp">
+<div class="side"><p class="fl2" aria-hidden="true">Outros ERPs</p><h2 class="t" id="outros-t">Usa outro ERP?</h2></div>
+<div class="artigo">
+<ul class="outros">{{ $itens | safeHTML }}<li><a href="integracao-colecao-moda.html">Ver os {{ $total }} ERPs</a></li></ul>
+<p class="nota">O que vai em cada direção é definido com a sua equipe e depende do plano e do que o seu ERP disponibiliza. {{ $e.nome }} é marca do seu fabricante, e a Integra Moda é um produto independente.</p>
+</div>
+</div></section>
+{{ partial "final.html" (dict "ficha" "Próximo passo" "titulo" (printf "Vamos olhar o seu %s?" $e.nome) "texto" "Conte como a ficha chega ao ERP hoje. Dizemos com clareza o que dá para integrar e qual plano serve para você.") }}

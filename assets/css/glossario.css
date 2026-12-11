@@ -1,0 +1,12 @@
+.busca{display:grid;gap:6px;margin:0 0 8px}
+.busca label{font-size:15px;font-weight:700;color:#1F2430}
+.busca input{min-height:48px;width:100%;padding:0 14px;border:1px solid #87908A;border-radius:6px;background:#FFF;color:#1F2430;font:400 17px/1.2 Nunito,sans-serif}
+.busca input:focus-visible{outline:2px solid #3FA110;outline-offset:2px}
+.termos{border-top:1px solid #1F2430}
+.artigo > .termos{max-width:none}
+.termo{padding:24px 0;border-bottom:1px solid #E2E6E0}
+.termo[hidden]{display:none}
+.termo:target h3{color:#2A6E0B}
+.termo p{margin:0 0 6px}
+.artigo .termo h3{margin:0 0 4px}
+.artigo .termo .termo-g{margin-bottom:8px;font-size:14px}

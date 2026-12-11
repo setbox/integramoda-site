@@ -1,0 +1,40 @@
+---
+title: Integração Coleção Moda e Consistem - Integra Moda
+description: 'Integre a Coleção Moda ao Consistem: pré-custo do estilo ao lado do custo apurado, empresas que tecem e confeccionam e quem participa do projeto.'
+lastmod: '2026-12-11'
+documento: ERP C06 · Consistem
+weight: 8
+grupo: erp
+erp: consistem
+css:
+- base
+- conteudo
+- artigo
+- erp
+intro: O Consistem mostra quanto a peça custou. A Coleção Moda mostra quanto ela deve custar. Ligados, os dois usam os mesmos materiais e a mesma ficha.
+schema:
+  tipo: servico
+  nome: Consistem
+  pai: integracao-colecao-moda
+---
+{{< secao id="custos" ficha="C06 · Projetado e apurado" titulo="Por que o custo do estilo não bate com o da fábrica?" >}}
+<p>A <a href="https://ajuda.consistem.com.br/modulos/custos/workspaces/custos-pcp-textil-confeccao" target="_blank" rel="noopener">documentação do Consistem</a> traz um painel de custos para têxtil e confecção que compara o custo apurado com o projetado. Quando a diferença é grande, a causa costuma ser uma destas:</p>
+<ul><li>o estilo usou um preço de tecido antigo;</li><li>o consumo mudou na modelagem e ninguém avisou custos;</li><li>a ficha não incluía um aviamento ou um serviço de terceiro.</li></ul>
+<p>As duas primeiras são problemas de informação parada. Com o preço vindo do ERP e o consumo indo direto da ficha, elas deixam de depender de alguém lembrar.</p>
+{{< /secao >}}
+
+{{< secao id="vertical" ficha="C06 · Tecido próprio" titulo="Sua empresa tece, tinge e costura?" >}}
+<p>Então o mesmo tecido tem duas vidas: é <strong>produto</strong> para a tecelagem e <strong>insumo</strong> para a confecção. O estilista só precisa da segunda.</p>
+<p>Por isso o levantamento separa o que deve aparecer na Coleção Moda. Fio, malha crua e produto químico ficam no ERP. Tecido acabado, com cor, largura, gramatura e composição, vai para quem desenha.</p>
+{{< /secao >}}
+
+{{< secao id="equipe" ficha="C06 · Quem participa" titulo="Quem precisa estar na conversa?" >}}
+<div class="tbl" tabindex="0" role="region" aria-label="Participantes do levantamento"><table><thead><tr><th scope="col">Área</th><th scope="col">O que ela decide</th></tr></thead><tbody><tr><td>Estilo</td><td>Quais informações do tecido ajudam a escolher</td></tr><tr><td>Engenharia e custos</td><td>Qual preço vale e como medir o consumo</td></tr><tr><td>PCP</td><td>Em que etapa a peça deve chegar ao ERP</td></tr><tr><td>TI</td><td>Acesso, credenciais e ambiente de teste</td></tr></tbody></table></div>
+<p>Uma pessoa precisa ter a palavra final. É ela quem aprova o Mapeamento de Campos, o documento que fecha o escopo.</p>
+{{< /secao >}}
+
+{{< perguntas ficha="C06 · Perguntas" titulo="Perguntas sobre Coleção Moda e Consistem" >}}
+{{< pergunta titulo="A apuração de custos muda?" >}}<p>Não. Ela continua no Consistem, com as suas regras. A integração só melhora o dado que entra.</p>{{< /pergunta >}}
+{{< pergunta titulo="A integração alcança a fiação e a tinturaria?" >}}<p>O foco é o desenvolvimento da peça. Processos de fábrica ficam no ERP.</p>{{< /pergunta >}}
+{{< pergunta titulo="Dá para ver o estoque de tecido na Coleção Moda?" >}}<p>Sim, como Sob Medida, junto com qualquer um dos planos.</p>{{< /pergunta >}}
+{{< /perguntas >}}

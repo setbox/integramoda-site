@@ -283,7 +283,7 @@
       },
       "body": {
         "displayName": "Body",
-        "purpose": "Paragraphs, capped near 62ch."
+        "purpose": "Paragraphs, filling the whole width of their column."
       },
       "code": {
         "displayName": "Code",

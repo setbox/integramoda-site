@@ -1,0 +1,68 @@
+---
+title: 'Como integrar PLM e ERP na confecção: passo a passo'
+description: 'Veja os cinco passos para integrar PLM e ERP na moda: por onde começar, o que preparar, quem faz o quê, quanto tempo leva e os erros a evitar.'
+lastmod: '2026-12-11'
+documento: Ficha N · Como integrar
+ogtype: article
+weight: 20
+llms:
+  nome: Como integrar PLM e ERP na confecção?
+  texto: os cinco passos, o que preparar e os erros a evitar
+grupo: guia
+css:
+- base
+- conteudo
+- artigo
+- diagrama
+schema:
+  tipo: artigo
+  nome: Como integrar PLM e ERP
+  titulo: Como integrar PLM e ERP na confecção?
+final:
+  ficha: Ficha N.07 · Próximo passo
+  titulo: Vamos dar o primeiro passo?
+  texto: Conte o que a sua equipe digita duas vezes. Dizemos por onde começar e qual plano resolve.
+  whatsapp: 'Olá! Quero integrar a Coleção Moda ao meu ERP, que é: '
+  assunto: Integra Moda - Como integrar
+---
+{{< capa-diagrama ficha="Ficha N.00 · Como integrar" titulo="Como integrar PLM e ERP na confecção?" intro="Em cinco passos: escolher o que vai passar, liberar os acessos, mapear os campos, desenvolver e testar. Você participa de quatro deles, e a sua equipe não para." >}}
+<div class="linha">
+<div class="trecho"><p>Antes de começar</p><ol><li><span class="m">Passo 1</span><strong>Escolher</strong><span>O que precisa passar de um sistema para o outro.</span><small>Quem faz: você, com a nossa ajuda</small></li><li><span class="m">Passo 2</span><strong>Liberar</strong><span>Os acessos da Coleção Moda e do ERP.</span><small>Quem faz: você e os fornecedores</small></li></ol></div>
+<div class="trecho im"><p>Implantação: até 15 dias úteis depois dos acessos</p><ol><li><span class="m">Passo 3</span><strong>Mapear</strong><span>Qual campo de um vira qual campo do outro.</span><small>Quem faz: nós, e você aprova</small></li><li><span class="m">Passo 4</span><strong>Desenvolver</strong><span>A integração é feita com as suas regras.</span><small>Quem faz: nós</small></li><li><span class="m">Passo 5</span><strong>Testar</strong><span>Peças de verdade, até a sua equipe aceitar.</span><small>Quem faz: nós e você</small></li></ol></div>
+</div>
+{{< /capa-diagrama >}}
+
+{{< secao id="o-que-e" ficha="Ficha N.01 · Definição" titulo="O que é integrar PLM e ERP?" >}}
+<p class="resposta">É fazer os dois sistemas trocarem informação sozinhos. O tecido cadastrado no ERP aparece no PLM, e a peça aprovada no PLM aparece no ERP.</p>
+<p>Não é trocar arquivo nem importar planilha. Se você ainda confunde os dois, veja <a href="plm-erp-integra-moda.html">o que cada um faz</a>.</p>
+{{< /secao >}}
+
+{{< secao id="comeco" ficha="Ficha N.02 · Primeiro passo" titulo="Por onde eu começo?" >}}
+<p>Pelo que mais atrapalha hoje. Não precisa integrar tudo de uma vez.</p>
+<div class="tbl" tabindex="0" role="region" aria-label="Por onde começar a integração"><table><thead><tr><th scope="col">O que acontece hoje</th><th scope="col">Comece por</th><th scope="col">Plano</th></tr></thead><tbody><tr><td>O estilo usa tecido ou cor que não existe no ERP</td><td>Do ERP para o PLM</td><td>Essencial</td></tr><tr><td>Alguém digita a ficha de novo no ERP</td><td>Os dois sentidos</td><td>Padrão</td></tr><tr><td>Também digita medidas, custo e detalhes de produção</td><td>Os dois sentidos, com o cadastro completo</td><td>Avançado</td></tr></tbody></table></div>
+<p>Compare os planos em <a href="/#precos">Preços</a>.</p>
+{{< /secao >}}
+
+{{< secao id="antes" ficha="Ficha N.03 · Preparação" titulo="O que preciso ter antes?" >}}
+<ul><li><strong>PLM e ERP funcionando.</strong> Integrar não conserta um sistema que ninguém usa.</li><li><strong>O token da Coleção Moda.</strong> É a chave de acesso, contratada à parte, direto com ela.</li><li><strong>O acesso ao ERP, para ler e gravar.</strong> Quem libera é a sua TI ou o fornecedor.</li><li><strong>Uma pessoa que decide.</strong> Ela conhece as regras da casa e aprova o mapeamento.</li></ul>
+<p>Peça os acessos cedo: o prazo só começa quando eles funcionam. O <a href="checklist-integracao.html">checklist</a> mostra o que falta.</p>
+{{< /secao >}}
+
+{{< secao id="mapear" ficha="Ficha N.04 · Mapeamento" titulo="O que é mapear os campos?" >}}
+<p>É o passo mais importante. Cada empresa usa os sistemas de um jeito, então é preciso combinar o que cada informação vira do outro lado:</p>
+<div class="tbl" tabindex="0" role="region" aria-label="O que se combina no mapeamento"><table><thead><tr><th scope="col">Assunto</th><th scope="col">O que se combina</th></tr></thead><tbody><tr><td>Cores</td><td>O "preto" do estilo é o mesmo "preto" do ERP?</td></tr><tr><td>Grade</td><td>Quem cria um tamanho novo, e onde?</td></tr><tr><td>Tecidos</td><td>O que fazer quando o tecido ainda não tem código?</td></tr></tbody></table></div>
+<p>Duas empresas com o mesmo ERP têm respostas diferentes.</p>
+<p>Tudo vira um documento, o Mapeamento de Campos, e você aprova antes do desenvolvimento. Ela define o que a integração faz.</p>
+{{< /secao >}}
+
+{{< secao id="erros" ficha="Ficha N.05 · Cuidados" titulo="O que costuma dar errado?" >}}
+<div class="tbl" tabindex="0" role="region" aria-label="Erros comuns e como evitar"><table><thead><tr><th scope="col">Erro</th><th scope="col">Como evitar</th></tr></thead><tbody><tr><td>O mesmo tecido cadastrado três vezes</td><td>Limpe o cadastro antes de integrar</td></tr><tr><td>Os dois sistemas mudam a mesma informação</td><td>Escolha um dono para cada uma</td></tr><tr><td>Testar só a peça mais simples</td><td>Teste também conjunto, estampa e grade especial</td></tr><tr><td>Só a TI participa</td><td>Chame quem cria a peça e quem cadastra</td></tr></tbody></table></div>
+{{< /secao >}}
+
+{{< perguntas ficha="Ficha N.06 · Perguntas" titulo="Perguntas frequentes" >}}
+{{< pergunta titulo="A produção para durante a implantação?" >}}<p>Não. O jeito atual continua até a sua equipe testar e aceitar.</p>{{< /pergunta >}}
+{{< pergunta titulo="Minha equipe precisa aprender outro sistema?" >}}<p>Não. O estilo segue na Coleção Moda, e a fábrica, no ERP. Um treinamento virtual de uma hora mostra o painel a quem vai acompanhar.</p>{{< /pergunta >}}
+{{< pergunta titulo="E as coleções antigas?" >}}<p>A implantação leva os cadastros ativos. Histórico em massa é avaliado à parte, como Sob Medida.</p>{{< /pergunta >}}
+{{< pergunta titulo="Quanto custa a implantação?" >}}<p>Está incluída na mensalidade, a partir de R$&nbsp;{preco-essencial}, com contrato mínimo de 24 meses.</p>{{< /pergunta >}}
+{{< pergunta titulo="E se eu trocar de ERP depois?" >}}<p>É uma integração nova, contratada como Sob Medida.</p>{{< /pergunta >}}
+{{< /perguntas >}}

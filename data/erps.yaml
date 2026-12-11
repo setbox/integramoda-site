@@ -1,0 +1,65 @@
+- codigo: C01
+  slug: totvs-moda
+  nome: TOTVS Moda
+  segmento: Têxtil e moda
+  site: https://www.totvs.com/moda/
+- codigo: C02
+  slug: sisplan
+  nome: Sisplan
+  segmento: Têxtil e confecção
+  site: https://sisplansistemas.com.br/
+- codigo: C03
+  slug: linx
+  nome: Linx
+  segmento: Indústria da moda
+  nomeCompleto: Linx e-Millennium e Linx ERP
+  site: https://www.linx.com.br/
+- codigo: C04
+  slug: senior
+  nome: Senior
+  segmento: Gestão empresarial
+  site: https://www.senior.com.br/
+  nomeNaHome: Senior Sistemas
+  nomeCompleto: Senior Sistemas
+- codigo: C05
+  slug: adsomos
+  nome: Adsomos
+  segmento: Gestão empresarial
+  site: https://adsomos.com/
+- codigo: C06
+  slug: consistem
+  nome: Consistem
+  segmento: Gestão empresarial
+  site: https://consistem.com.br/
+- codigo: C07
+  slug: excia
+  nome: Excia
+  segmento: Têxtil e indústria
+  site: https://exciasistemas.com.br/
+- codigo: C08
+  slug: systextil
+  nome: Systêxtil
+  segmento: Têxtil e confecção
+  site: https://systextil.com.br/
+  nomeNaHome: Systextil
+- codigo: C09
+  slug: virtual-age
+  nome: Virtual Age
+  segmento: Têxtil e moda
+  site: https://www.totvs.com/moda/
+- codigo: C10
+  slug: vexta
+  nome: Vexta
+  segmento: Têxtil e confecção
+  site: https://www.vexta.com.br/
+  nomeCompleto: Vexta ERP
+- codigo: C11
+  slug: organiza-textil
+  nome: Organiza Têxtil
+  segmento: Têxtil e confecção
+  site: https://www.organizatextil.com.br/
+- codigo: C12
+  slug: produtec
+  nome: Produtec
+  segmento: Têxtil e confecção
+  site: https://produtec.com.br/

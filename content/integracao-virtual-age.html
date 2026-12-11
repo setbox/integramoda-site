@@ -1,0 +1,41 @@
+---
+title: Integração Coleção Moda e Virtual Age - Integra Moda
+description: O Virtual Age hoje se chama TOTVS Moda. Veja como integrar a Coleção Moda a uma base com anos de uso e o que arrumar antes de começar.
+lastmod: '2026-12-11'
+documento: ERP C09 · Virtual Age
+weight: 11
+grupo: erp
+erp: virtual-age
+css:
+- base
+- conteudo
+- artigo
+- erp
+intro: Virtual Age é o nome anterior do TOTVS Moda. Se na sua empresa todo mundo ainda fala Virtual Age, você está na página certa.
+schema:
+  tipo: servico
+  nome: Virtual Age
+  pai: integracao-colecao-moda
+---
+{{< secao id="nome" ficha="C09 · O nome mudou" titulo="Virtual Age e TOTVS Moda são o mesmo sistema?" >}}
+<p>Sim. A Virtual Age nasceu em Cianorte, no Paraná, e foi comprada pela TOTVS em maio de 2014. A <a href="https://tdn.totvs.com/pages/releaseview.action?pageId=864982074" target="_blank" rel="noopener">documentação da TOTVS</a> trata o sistema como TOTVS Moda e ainda traz Virtual Age em várias páginas.</p>
+<p>Para a integração, o nome no contrato não faz diferença. O que muda o trabalho é a idade da base e as personalizações feitas ao longo dos anos.</p>
+{{< /secao >}}
+
+{{< secao id="arrumar" ficha="C09 · Base antiga" titulo="O que arrumar em uma base com muitos anos de uso?" >}}
+<p>Quem usa o sistema há tempo costuma carregar cadastros que ninguém mais abre. Tudo o que estiver ativo aparece para o estilista, então uma limpeza curta antes melhora o resultado:</p>
+<ul><li><strong>Cores repetidas:</strong> escolha uma e inative as outras.</li><li><strong>Tecidos fora de linha:</strong> inative para que ninguém monte uma peça com eles.</li><li><strong>Fornecedores antigos:</strong> deixe ativos só os que ainda vendem para você.</li><li><strong>Descrições abreviadas:</strong> troque por nomes que o estilo entenda sem perguntar ao PCP.</li></ul>
+<p>A implantação carrega os cadastros ativos. Levar coleções passadas de um sistema para o outro é um projeto à parte, orçado como Sob Medida.</p>
+{{< /secao >}}
+
+{{< secao id="conferir" ficha="C09 · Por onde começar" titulo="Três perguntas para fazer à sua TI hoje" >}}
+<h3 class="t">Qual é a nossa versão?</h3><p>Uma versão antiga pode não ter os acessos de que a integração precisa.</p>
+<h3 class="t">Temos ambiente de homologação?</h3><p>Com ele, os testes ficam longe da operação. Sem ele, testamos em produção com registros fictícios.</p>
+<h3 class="t">O que foi personalizado para nós?</h3><p>Campos criados sob encomenda entram no levantamento como qualquer outro, desde que alguém saiba para que servem.</p>
+{{< /secao >}}
+
+{{< perguntas ficha="C09 · Perguntas" titulo="Perguntas sobre Coleção Moda e Virtual Age" >}}
+{{< pergunta titulo="Preciso migrar para o TOTVS Moda antes de integrar?" >}}<p>Não há uma migração por causa do nome: é o mesmo sistema. Pode ser necessário atualizar a versão, e isso se descobre no levantamento.</p>{{< /pergunta >}}
+{{< pergunta titulo="O histórico de coleções antigas vai para a Coleção Moda?" >}}<p>Não na implantação padrão, que começa pela coleção em desenvolvimento. O histórico continua no ERP.</p>{{< /pergunta >}}
+{{< pergunta titulo="Onde vejo os detalhes de grade e protótipo?" >}}<p>Na página sobre <a href="integracao-totvs-moda.html">Coleção Moda e TOTVS Moda</a>, que trata do mesmo sistema.</p>{{< /pergunta >}}
+{{< /perguntas >}}

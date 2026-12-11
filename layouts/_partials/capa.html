@@ -1,0 +1,13 @@
+<section class="grade-noite capa" data-nav-hero aria-labelledby="titulo">
+ <div class="w capa-g">
+  <div class="capa-txt">
+    <span class="faixa" aria-hidden="true"></span>
+    <div><p class="fl2 fl2n" aria-hidden="true">{{ .ficha }}</p><h1 class="t" id="titulo">{{ .h1 | safeHTML }}</h1></div>
+    {{ range .intro }}<p class="intro">{{ . | safeHTML }}</p>
+    {{ end }}{{ with .botoes }}<div class="btns">{{ range $i, $b := . }}<a class="{{ cond (eq $i 0) "b1 bn" "b2 b2n" }}" href="{{ .url }}"{{ if .baixar }} download rel="nofollow" data-baixar{{ end }}>{{ .texto }}</a>{{ end }}</div>{{ end }}
+  </div>
+  {{ if .erps }}<nav class="indice" id="indice" aria-label="ERPs"><div class="indice-h"><span>Escolha o seu ERP</span><span class="m">{{ len site.Data.erps }} ERPs</span></div>{{ range site.Data.erps }}<a href="integracao-{{ .slug }}.html"><span class="m c">{{ .codigo }}</span><span>{{ .nome }}</span></a>{{ end }}</nav>
+  {{- else }}{{ with .indice }}<nav class="indice" id="indice" aria-label="{{ .nome }}"><div class="indice-h"><span>{{ .titulo }}</span><span class="m">{{ .contador }}</span></div>{{ range .itens }}<a href="{{ .url }}"><span class="m c">{{ .codigo }}</span><span>{{ .texto }}</span></a>{{ end }}</nav>{{ end }}
+  {{- with .caixa }}<div class="indice" id="indice"><div class="indice-h"><span>{{ .titulo }}</span></div><dl>{{ range .linhas }}<div class="dado"><dt>{{ .nome }}</dt><dd>{{ .valor | safeHTML }}</dd></div>{{ end }}</dl></div>{{ end }}{{ end }}
+ </div>
+</section>

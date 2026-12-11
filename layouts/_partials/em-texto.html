@@ -1,0 +1,23 @@
+{{- $s := partial "precos.html" (partial "principal.html" .) -}}
+{{- $s = replaceRE `(?s)<section[^>]*class="[^"]*\bfinal\b.*?</section>` "" $s -}}
+{{- range slice "svg" "script" "style" "nav" "button" -}}{{- $s = replaceRE (printf `(?s)<%s\b.*?</%s>` . .) "" $s -}}{{- end -}}
+{{- $s = replaceRE `(?s)<div class="btns">.*?</div>` "" $s -}}
+{{- range slice "p" "span" "div" "i" "b" -}}{{- $s = replaceRE (printf `(?s)<%s\b[^>]*aria-hidden="true"[^>]*>.*?</%s>` . .) "" $s -}}{{- end -}}
+{{- $s = replaceRE `<span class="seg-m">.*?</span>` "" $s -}}
+{{- $s = replaceRE `<span class="m">\d+</span><span class="q">` "" $s -}}
+{{- $s = replaceRE `(?s)<!--.*?-->` "" $s -}}
+{{- $s = replaceRE `\s*\n\s*` " " $s -}}
+{{- $s = replaceRE `<h1[^>]*>` "\n\n## " $s -}}
+{{- $s = replaceRE `<h2[^>]*>` "\n\n### " $s -}}
+{{- $s = replaceRE `<(h[34]|summary|legend)[^>]*>` "\n\n#### " $s -}}
+{{- $s = replaceRE `</(h\d|summary|legend|p|ul|ol|table|dl|section|div|label)>` "\n\n" $s -}}
+{{- $s = replaceRE `<li[^>]*>` "\n- " $s -}}
+{{- $s = replaceRE `</t[dh]>\s*<t([dh])` " | <t$1" $s -}}
+{{- $s = replaceRE `</tr>` "\n" $s -}}
+{{- $s = replaceRE `</dt>` ": " $s -}}
+{{- $s = htmlUnescape (replaceRE `<[^>]+>` " " $s) -}}
+{{- $s = replaceRE `[ \t\x{00a0}]+` " " $s -}}
+{{- $s = replaceRE `(?m)^ +| +$` "" $s -}}
+{{- $s = replaceRE ` ([.,;:])` "$1" $s -}}
+{{- $s = replaceRE `\n{3,}` "\n\n" $s -}}
+{{- return (strings.TrimSpace $s) -}}

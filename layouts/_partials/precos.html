@@ -1,0 +1,6 @@
+{{- $t := . -}}
+{{- range $nome, $valor := site.Data.planos -}}
+  {{- $t = replace $t (printf "{preco-%s}" $nome) (string $valor) -}}
+  {{- $t = replace $t (printf "{preco-%s-ano}" $nome) (lang.FormatNumberCustom 0 (mul $valor 12) "- , .") -}}
+{{- end -}}
+{{- return $t -}}

@@ -1,0 +1,9 @@
+{{ partial "llms-inicio.txt" . }}
+{{- range slice (slice "Produto" "produto") (slice "Integração por ERP" "erp") (slice "Guias" "guia") (slice "Materiais gratuitos" "material") (slice "Optional" "opcional") }}
+{{- $grupo := index . 1 }}
+## {{ index . 0 }}
+
+{{ range site.Pages.ByWeight }}{{ if eq .Params.grupo $grupo }}{{ $url := partial "endereco.html" . }}{{ if .Params.erp }}- [Coleção Moda e {{ (partial "erp.html" .Params.erp).nome }}]({{ $url }}): {{ .Description }}
+{{ else }}{{ with .Params.llms }}- [{{ .nome }}]({{ $url }}): {{ .texto }}
+{{ end }}{{ end }}{{ end }}{{ end }}{{ if eq $grupo "produto" }}- [Texto completo do site]({{ site.BaseURL }}llms-full.txt): conteúdo das páginas em um arquivo
+{{ end }}{{ end }}

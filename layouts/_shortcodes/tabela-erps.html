@@ -1,0 +1,2 @@
+{{ range site.Data.erps }}              <tr><td class="c m">{{ .codigo }}</td><th scope="row"><a href="integracao-{{ .slug }}.html">{{ .nomeNaHome | default .nome }}</a><span class="seg-m">{{ .segmento }}</span></th><td class="seg">{{ .segmento }}</td></tr>
+{{ end }}
