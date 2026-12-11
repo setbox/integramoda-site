@@ -212,9 +212,9 @@ O painel: status de cada integração em tempo real.
 
 ### Compatível com os principais ERPs do setor têxtil.
 
-Conectores desenvolvidos e mantidos pela equipe da Integra Moda. Novos ERPs sob consulta.
+Atendemos os 12 ERPs abaixo, com integração desenvolvida e mantida pela nossa equipe. Outros ERPs, sob consulta.
 
-ERPs com conector disponível Cód. | ERP | Segmento
+ERPs que atendemos Cód. | ERP | Segmento
 C01 | TOTVS Moda | Têxtil e moda
 C02 | Sisplan | Têxtil e confecção
 C03 | Linx | Varejo e moda
@@ -227,9 +227,9 @@ C09 | Virtual Age | Têxtil e moda
 C10 | Vexta | Têxtil e confecção
 C11 | Organiza Têxtil | Têxtil e confecção
 C12 | Produtec | Têxtil e confecção
-Conectores disponíveis | 12
+ERPs atendidos | 12
 
-Conector disponível quer dizer que a comunicação com aquele ERP já está resolvida. A integração em si continua sendo desenvolvida para a sua empresa: quais campos, em qual formato, com quais regras. Dois clientes com o mesmo ERP têm integrações diferentes. Entenda o que já está pronto e o que não está
+Atender o seu ERP quer dizer que fazemos a integração com ele. Ela é desenvolvida para a sua empresa: quais campos, em qual formato, com quais regras. Dois clientes com o mesmo ERP têm integrações diferentes. Entenda o que já está pronto e o que não está
 
 ### Seu PLM e seu ERP conversando, sem redigitação.
 
@@ -346,7 +346,7 @@ Fonte: https://integramoda.com.br/integracao-totvs-moda.html
 
 ## Integração da Coleção Moda com o TOTVS Moda
 
-A peça nasce na Coleção Moda e chega ao TOTVS Moda sem ninguém digitar de novo. Tecidos, cores e grades cadastrados no ERP fazem o caminho inverso.
+Atendemos o TOTVS Moda. A peça nasce na Coleção Moda e chega ao TOTVS Moda sem ninguém digitar de novo. Tecidos, cores e grades cadastrados no ERP fazem o caminho inverso.
 
 Falar com a equipe Ver os preços
 
@@ -354,7 +354,7 @@ Ficha da integração
 
 ERP: TOTVS Moda
 
-Situação: Disponível
+Situação: Atendemos este ERP
 
 Do ERP para a Coleção Moda: Todos os planos
 
@@ -392,6 +392,10 @@ A Integra Moda cuida desse meio: aplica as regras da sua empresa, guarda 90 dias
 
 ### Perguntas sobre Coleção Moda e TOTVS Moda
 
+#### Vocês atendem o TOTVS Moda?
+
+Sim, atendemos o TOTVS Moda. A integração é desenvolvida para a sua empresa, com os campos e as regras que você usa.
+
 #### Qual versão do TOTVS Moda eu preciso ter?
 
 Conferimos no levantamento. A TOTVS cita recursos para PLM a partir da versão 2301, e o que importa é quais acessos estão liberados na sua instalação.
@@ -419,7 +423,7 @@ Fonte: https://integramoda.com.br/integracao-sisplan.html
 
 ## Integração da Coleção Moda com o Sisplan
 
-No Sisplan, a ficha técnica alimenta custo, compra e produção. A integração faz essa ficha chegar da Coleção Moda sem erro de digitação.
+Atendemos o Sisplan. No Sisplan, a ficha técnica alimenta custo, compra e produção. A integração faz essa ficha chegar da Coleção Moda sem erro de digitação.
 
 Falar com a equipe Ver os preços
 
@@ -427,7 +431,7 @@ Ficha da integração
 
 ERP: Sisplan
 
-Situação: Disponível
+Situação: Atendemos este ERP
 
 Do ERP para a Coleção Moda: Todos os planos
 
@@ -463,6 +467,10 @@ O levantamento define como tratar: localizar a peça pela referência e atualiza
 
 ### Perguntas sobre Coleção Moda e Sisplan
 
+#### Vocês atendem o Sisplan?
+
+Sim, atendemos o Sisplan. A integração é desenvolvida para a sua empresa, com os campos e as regras que você usa.
+
 #### Preciso contratar a API Sisplan?
 
 A Sisplan apresenta a API como um item próprio. Confirme com ela se a sua licença já inclui o acesso.
@@ -490,7 +498,7 @@ Fonte: https://integramoda.com.br/integracao-linx.html
 
 ## Integração da Coleção Moda com o Linx
 
-Para a marca que cria e também vende. A peça sai da Coleção Moda com grade, imagem e preço definidos, sem novo cadastro antes de chegar à loja.
+Atendemos o Linx. Para a marca que cria e também vende. A peça sai da Coleção Moda com grade, imagem e preço definidos, sem novo cadastro antes de chegar à loja.
 
 Falar com a equipe Ver os preços
 
@@ -498,7 +506,7 @@ Ficha da integração
 
 ERP: Linx
 
-Situação: Disponível
+Situação: Atendemos este ERP
 
 Do ERP para a Coleção Moda: Todos os planos
 
@@ -534,6 +542,10 @@ Assim a liquidação da loja não é desfeita por uma sincronização. O envio d
 
 ### Perguntas sobre Coleção Moda e Linx
 
+#### Vocês atendem o Linx?
+
+Sim, atendemos o Linx. A integração é desenvolvida para a sua empresa, com os campos e as regras que você usa.
+
 #### As vendas da loja voltam para a Coleção Moda?
 
 Não nos planos. O catálogo cobre cadastro e desenvolvimento de produto. Se você quer ver vendas ao lado da coleção, conte para a gente avaliar.
@@ -561,7 +573,7 @@ Fonte: https://integramoda.com.br/integracao-senior.html
 
 ## Integração da Coleção Moda com o Senior
 
-O estilo fala em ficha, cor e prova. O ERP fala em estrutura, roteiro e componente. A integração traduz uma língua para a outra.
+Atendemos o Senior. O estilo fala em ficha, cor e prova. O ERP fala em estrutura, roteiro e componente. A integração traduz uma língua para a outra.
 
 Falar com a equipe Ver os preços
 
@@ -569,7 +581,7 @@ Ficha da integração
 
 ERP: Senior Sistemas
 
-Situação: Disponível
+Situação: Atendemos este ERP
 
 Do ERP para a Coleção Moda: Todos os planos
 
@@ -607,6 +619,10 @@ No artigo sobre indústria têxtil, a Senior descreve a baixa automática de com
 
 ### Perguntas sobre Coleção Moda e Senior
 
+#### Vocês atendem o Senior?
+
+Sim, atendemos o Senior. A integração é desenvolvida para a sua empresa, com os campos e as regras que você usa.
+
 #### O roteiro de produção também vai para o ERP?
 
 Detalhes de produção fazem parte do plano Avançado. O que exatamente vai é definido no levantamento.
@@ -634,7 +650,7 @@ Fonte: https://integramoda.com.br/integracao-adsomos.html
 
 ## Integração da Coleção Moda com o Adsomos
 
-Uma conversa curta com o suporte do Adsomos resolve metade do projeto. Deixamos a mensagem pronta para você enviar.
+Atendemos o Adsomos. Para começar, faltam só os acessos, e deixamos a mensagem pronta para você pedir ao suporte do Adsomos.
 
 Falar com a equipe Ver os preços
 
@@ -642,7 +658,7 @@ Ficha da integração
 
 ERP: Adsomos
 
-Situação: Disponível
+Situação: Atendemos este ERP
 
 Do ERP para a Coleção Moda: Todos os planos
 
@@ -652,17 +668,16 @@ Implantação: Incluída, em até 15 dias úteis depois dos acessos
 
 Mensalidade: A partir de R$ 390
 
-### O que perguntar ao suporte do Adsomos?
+### O que pedir ao suporte do Adsomos?
 
-Copie, ajuste e envie. Com as respostas, a nossa primeira reunião já começa pelo que interessa.
+Copie, ajuste e envie. Com os acessos em mãos, o projeto começa mais rápido.
 
-Olá! Vamos integrar o nosso PLM, a Coleção Moda, ao ERP. Precisamos saber:
+Olá! Vamos integrar o nosso PLM, a Coleção Moda, ao ERP. Precisamos de:
 
-- Qual é a forma de integração disponível na nossa versão (API, web service ou outra)?
-- Ela permite ler e também gravar cadastros?
-- Existe um ambiente de teste?
-- Há documentação que possam nos enviar?
-- Quem é o contato técnico para dúvidas?
+- Endereço e credencial de acesso à integração.
+- Permissão para ler e gravar cadastros.
+- Um ambiente de teste, se houver.
+- O nome de um contato técnico para dúvidas.
 
 ### O que a moda tem que outros setores não têm?
 
@@ -691,9 +706,9 @@ No Avançado entram tabela de medidas, estampas, custo e detalhes de produção.
 
 ### Perguntas sobre Coleção Moda e Adsomos
 
-#### E se o meu Adsomos não tiver uma API?
+#### Vocês atendem o Adsomos?
 
-Ainda pode dar certo por web service ou por outra forma de acesso. Avaliamos antes de você assumir qualquer compromisso.
+Sim, atendemos o Adsomos. A integração é desenvolvida para a sua empresa, com os campos e as regras que você usa.
 
 #### Posso subir de plano no meio do contrato?
 
@@ -718,7 +733,7 @@ Fonte: https://integramoda.com.br/integracao-consistem.html
 
 ## Integração da Coleção Moda com o Consistem
 
-O Consistem mostra quanto a peça custou. A Coleção Moda mostra quanto ela deve custar. Ligados, os dois usam os mesmos materiais e a mesma ficha.
+Atendemos o Consistem. O Consistem mostra quanto a peça custou. A Coleção Moda mostra quanto ela deve custar. Ligados, os dois usam os mesmos materiais e a mesma ficha.
 
 Falar com a equipe Ver os preços
 
@@ -726,7 +741,7 @@ Ficha da integração
 
 ERP: Consistem
 
-Situação: Disponível
+Situação: Atendemos este ERP
 
 Do ERP para a Coleção Moda: Todos os planos
 
@@ -764,6 +779,10 @@ Uma pessoa precisa ter a palavra final. É ela quem aprova o Mapeamento de Campo
 
 ### Perguntas sobre Coleção Moda e Consistem
 
+#### Vocês atendem o Consistem?
+
+Sim, atendemos o Consistem. A integração é desenvolvida para a sua empresa, com os campos e as regras que você usa.
+
 #### A apuração de custos muda?
 
 Não. Ela continua no Consistem, com as suas regras. A integração só melhora o dado que entra.
@@ -791,7 +810,7 @@ Fonte: https://integramoda.com.br/integracao-excia.html
 
 ## Integração da Coleção Moda com o Excia
 
-Tecidos e aviamentos do Excia aparecem para o estilista, e a peça aprovada volta para o ERP. Funciona com a instalação em servidor próprio ou em nuvem.
+Atendemos o Excia. Tecidos e aviamentos do Excia aparecem para o estilista, e a peça aprovada volta para o ERP. Funciona com a instalação em servidor próprio ou em nuvem.
 
 Falar com a equipe Ver os preços
 
@@ -799,7 +818,7 @@ Ficha da integração
 
 ERP: Excia
 
-Situação: Disponível
+Situação: Atendemos este ERP
 
 Do ERP para a Coleção Moda: Todos os planos
 
@@ -836,6 +855,10 @@ Escolha um só. Controlar a mesma peça-piloto nos dois sistemas gera duas vers�
 
 ### Perguntas sobre Coleção Moda e Excia
 
+#### Vocês atendem o Excia?
+
+Sim, atendemos o Excia. A integração é desenvolvida para a sua empresa, com os campos e as regras que você usa.
+
 #### O MRP continua no Excia?
 
 Sim. O cálculo de necessidade de material é do ERP. A integração entrega a ficha com o consumo que ele usa.
@@ -863,7 +886,7 @@ Fonte: https://integramoda.com.br/integracao-systextil.html
 
 ## Integração da Coleção Moda com o Systêxtil
 
-Do desenho ao mostruário e à produção. A Coleção Moda cuida da criação, e o Systêxtil cuida da fábrica, do fio à peça pronta.
+Atendemos o Systêxtil. Do desenho ao mostruário e à produção. A Coleção Moda cuida da criação, e o Systêxtil cuida da fábrica, do fio à peça pronta.
 
 Falar com a equipe Ver os preços
 
@@ -871,7 +894,7 @@ Ficha da integração
 
 ERP: Systêxtil
 
-Situação: Disponível
+Situação: Atendemos este ERP
 
 Do ERP para a Coleção Moda: Todos os planos
 
@@ -900,11 +923,15 @@ O momento de enviar a peça ao ERP costuma ser o começo do mostruário, quando 
 
 ### O Systêxtil já tem um Hub de APIs. Para que a Integra Moda?
 
-A Systêxtil divulga um Hub de APIs para conversar com PLM, modelagem, e-commerce e CRM. É uma boa notícia: significa que há por onde entrar.
+A Systêxtil divulga um Hub de APIs para conversar com PLM, modelagem, e-commerce e CRM. É por esse lado que o ERP conversa com outros sistemas.
 
 O hub abre o caminho do lado do ERP. Alguém ainda precisa ler a Coleção Moda, aplicar as regras da sua marca, gravar no lugar certo e perceber quando algo falha. Esse é o trabalho da Integra Moda.
 
 ### Perguntas sobre Coleção Moda e Systêxtil
+
+#### Vocês atendem o Systêxtil?
+
+Sim, atendemos o Systêxtil. A integração é desenvolvida para a sua empresa, com os campos e as regras que você usa.
 
 #### Escreve-se Systextil ou Systêxtil?
 
@@ -933,7 +960,7 @@ Fonte: https://integramoda.com.br/integracao-virtual-age.html
 
 ## Integração da Coleção Moda com o Virtual Age
 
-Virtual Age é o nome anterior do TOTVS Moda. Se na sua empresa todo mundo ainda fala Virtual Age, você está na página certa.
+Atendemos o Virtual Age. Virtual Age é o nome anterior do TOTVS Moda. Se na sua empresa todo mundo ainda fala Virtual Age, você está na página certa.
 
 Falar com a equipe Ver os preços
 
@@ -941,7 +968,7 @@ Ficha da integração
 
 ERP: Virtual Age
 
-Situação: Disponível
+Situação: Atendemos este ERP
 
 Do ERP para a Coleção Moda: Todos os planos
 
@@ -984,6 +1011,10 @@ Campos criados sob encomenda entram no levantamento como qualquer outro, desde q
 
 ### Perguntas sobre Coleção Moda e Virtual Age
 
+#### Vocês atendem o Virtual Age?
+
+Sim, atendemos o Virtual Age. A integração é desenvolvida para a sua empresa, com os campos e as regras que você usa.
+
 #### Preciso migrar para o TOTVS Moda antes de integrar?
 
 Não há uma migração por causa do nome: é o mesmo sistema. Pode ser necessário atualizar a versão, e isso se descobre no levantamento.
@@ -1011,7 +1042,7 @@ Fonte: https://integramoda.com.br/integracao-vexta.html
 
 ## Integração da Coleção Moda com o Vexta
 
-Roupa, calçado e bolsa na mesma coleção. Cada um tem a sua grade, e todos precisam chegar ao Vexta sem recadastro.
+Atendemos o Vexta. Roupa, calçado e bolsa na mesma coleção. Cada um tem a sua grade, e todos precisam chegar ao Vexta sem recadastro.
 
 Falar com a equipe Ver os preços
 
@@ -1019,7 +1050,7 @@ Ficha da integração
 
 ERP: Vexta ERP
 
-Situação: Disponível
+Situação: Atendemos este ERP
 
 Do ERP para a Coleção Moda: Todos os planos
 
@@ -1060,6 +1091,10 @@ Com a integração, a conferência começa antes:
 
 ### Perguntas sobre Coleção Moda e Vexta
 
+#### Vocês atendem o Vexta?
+
+Sim, atendemos o Vexta. A integração é desenvolvida para a sua empresa, com os campos e as regras que você usa.
+
 #### Calçado tem ficha técnica diferente. A integração aceita?
 
 Sim. O mapeamento pode variar por tipo de produto, e isso é combinado no levantamento.
@@ -1087,7 +1122,7 @@ Fonte: https://integramoda.com.br/integracao-organiza-textil.html
 
 ## Integração da Coleção Moda com o Organiza Têxtil
 
-Lingerie não se cadastra como jeans, e jeans não se cadastra como tricô. Veja o que muda na integração conforme o que você fabrica.
+Atendemos o Organiza Têxtil. Lingerie não se cadastra como jeans, e jeans não se cadastra como tricô. Veja o que muda na integração conforme o que você fabrica.
 
 Falar com a equipe Ver os preços
 
@@ -1095,7 +1130,7 @@ Ficha da integração
 
 ERP: Organiza Têxtil
 
-Situação: Disponível
+Situação: Atendemos este ERP
 
 Do ERP para a Coleção Moda: Todos os planos
 
@@ -1136,6 +1171,10 @@ O resto do trabalho é nosso, e o plano inclui um treinamento virtual de 1 hora.
 
 ### Perguntas sobre Coleção Moda e Organiza Têxtil
 
+#### Vocês atendem o Organiza Têxtil?
+
+Sim, atendemos o Organiza Têxtil. A integração é desenvolvida para a sua empresa, com os campos e as regras que você usa.
+
 #### Como ficam as lavagens do jeans?
 
 São definidas no levantamento. Há marcas que tratam cada lavagem como cor e outras que criam um produto para cada.
@@ -1163,7 +1202,7 @@ Fonte: https://integramoda.com.br/integracao-produtec.html
 
 ## Integração da Coleção Moda com o Produtec
 
-Do modelo aprovado à facção. A Coleção Moda guarda a decisão, e o Produtec recebe a peça pronta para planejar, cortar e mandar costurar.
+Atendemos o Produtec. Do modelo aprovado à facção. A Coleção Moda guarda a decisão, e o Produtec recebe a peça pronta para planejar, cortar e mandar costurar.
 
 Falar com a equipe Ver os preços
 
@@ -1171,7 +1210,7 @@ Ficha da integração
 
 ERP: Produtec
 
-Situação: Disponível
+Situação: Atendemos este ERP
 
 Do ERP para a Coleção Moda: Todos os planos
 
@@ -1210,6 +1249,10 @@ A maior parte disso nasce no desenvolvimento, dentro da Coleção Moda. Tabela d
 Na integração, a lista oficial vem de um sistema só. O outro escolhe entre as opções, sem digitar.
 
 ### Perguntas sobre Coleção Moda e Produtec
+
+#### Vocês atendem o Produtec?
+
+Sim, atendemos o Produtec. A integração é desenvolvida para a sua empresa, com os campos e as regras que você usa.
 
 #### A nota fiscal de envio para a facção é emitida pela integração?
 
@@ -1555,11 +1598,11 @@ Também é possível consultar o ERP pontualmente: a partir do código do produt
 
 Compatibilidade
 
-#### Quais ERPs já têm conector pronto?
+#### Quais ERPs vocês atendem?
 
-TOTVS Moda, Sisplan, Linx, Senior Sistemas, Adsomos, Consistem, Excia, Systextil, Virtual Age, Vexta, Organiza Têxtil e Produtec.
+Atendemos TOTVS Moda, Sisplan, Linx, Senior Sistemas, Adsomos, Consistem, Excia, Systextil, Virtual Age, Vexta, Organiza Têxtil e Produtec.
 
-Todos os conectores são desenvolvidos e mantidos pela equipe da Integra Moda. A lista completa e atualizada está em ERPs suportados.
+Todas as integrações são desenvolvidas e mantidas pela equipe da Integra Moda. A lista completa e atualizada está em ERPs que atendemos.
 
 #### E se o meu ERP não estiver na lista?
 
@@ -1576,7 +1619,7 @@ Ou seja: seu ERP não precisa ter uma API moderna. Na avaliação verificamos qu
 
 Customização é a regra, não a exceção, nas empresas de moda. Por isso o Mapeamento de Campos é feito para a sua empresa: cada campo do PLM é ligado ao campo correspondente do seu ERP, com os formatos, obrigatoriedades e validações que a sua operação exige.
 
-O que muda de cliente para cliente não é o conector, é o mapeamento. Ele é definido e validado com a sua equipe na primeira etapa da implantação.
+O que muda de cliente para cliente é o mapeamento, mesmo quando o ERP é igual. Ele é definido e validado com a sua equipe na primeira etapa da implantação.
 
 #### Tenho várias marcas, ou mais de uma empresa. Preciso de um contrato para cada uma?
 
@@ -1641,7 +1684,7 @@ Na primeira etapa, o levantamento, definimos quais dados vão do ERP para o PLM,
 
 #### As APIs já existem e o motor de mapeamento está pronto. Não é só parametrizar?
 
-Parte da pergunta está certa, e vale reconhecer o que de fato já existe: a plataforma. Recepção de eventos, execução, tentativas em caso de falha, auditoria e os conectores de comunicação com cada ERP estão prontos. É exatamente por isso que não cobramos o desenvolvimento de uma camada de integração do zero, e isso já está refletido no preço.
+Parte da pergunta está certa, e vale reconhecer o que de fato já existe: a plataforma. Recepção de eventos, execução, tentativas em caso de falha, auditoria e a comunicação com os ERPs que atendemos já estão prontas. É exatamente por isso que não cobramos o desenvolvimento de uma camada de integração do zero, e isso já está refletido no preço.
 
 O que não existe pronto é a sua integração. Quais campos saem do PLM e para onde vão no seu ERP. Em qual formato. Com quais regras de obrigatoriedade. O que fazer quando o dado chega incompleto. Como a sua empresa nomeia coleção, linha e grupo, e como isso se traduz no cadastro do ERP.
 
@@ -1649,9 +1692,9 @@ Nada disso é configuração de tela. É levantamento, mapeamento, desenvolvimen
 
 A prova disso é simples: dois clientes com o mesmo ERP têm integrações diferentes, porque não usam o ERP do mesmo jeito.
 
-#### Se o conector do meu ERP já existe, a implantação não é rápida?
+#### Se vocês já atendem o meu ERP, a implantação não é rápida?
 
-O conector pronto evita construir uma camada de integração do zero. Mas ele não elimina o trabalho que é específico da sua empresa, que é justamente onde a implantação consome esforço:
+Já atender o seu ERP evita construir uma camada de integração do zero. Mas isso não elimina o trabalho que é específico da sua empresa, que é justamente onde a implantação consome esforço:
 
 - O mapeamento campo a campo entre PLM e ERP, com formatos e conversões
 - As regras de negócio, obrigatoriedades e validações da sua operação

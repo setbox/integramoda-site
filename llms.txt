@@ -22,7 +22,7 @@
 - [Coleção Moda e Sisplan](https://integramoda.com.br/integracao-sisplan.html): Integre a Coleção Moda ao Sisplan: consumo certo para custo, compra e PPCP, quem manda em cada dado e o que pedir sobre a API Sisplan.
 - [Coleção Moda e Linx](https://integramoda.com.br/integracao-linx.html): Integre a Coleção Moda ao Linx: descubra qual sistema Linx a sua marca usa e como levar a coleção do estilo até a loja sem recadastrar.
 - [Coleção Moda e Senior](https://integramoda.com.br/integracao-senior.html): Integre a Coleção Moda ao ERP da Senior: da ficha do estilista à estrutura e ao roteiro de produção, em linguagem que as duas áreas entendem.
-- [Coleção Moda e Adsomos](https://integramoda.com.br/integracao-adsomos.html): Integre a Coleção Moda ao Adsomos: o que confirmar com o suporte, com mensagem pronta para enviar, e como começar pelos cadastros.
+- [Coleção Moda e Adsomos](https://integramoda.com.br/integracao-adsomos.html): Integre a Coleção Moda ao Adsomos: como pedir os acessos ao suporte, com mensagem pronta para enviar, e como começar pelos cadastros.
 - [Coleção Moda e Consistem](https://integramoda.com.br/integracao-consistem.html): Integre a Coleção Moda ao Consistem: pré-custo do estilo ao lado do custo apurado, empresas que tecem e confeccionam e quem participa do projeto.
 - [Coleção Moda e Excia](https://integramoda.com.br/integracao-excia.html): Integre a Coleção Moda ao Excia, em servidor próprio ou nuvem. Entenda qual custo de tecido usar e onde controlar protótipos.
 - [Coleção Moda e Systêxtil](https://integramoda.com.br/integracao-systextil.html): Integre a Coleção Moda ao Systêxtil: cor de cartela e cor de tinturaria, do mostruário à produção e o papel do Hub de APIs.

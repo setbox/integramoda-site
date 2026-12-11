@@ -104,6 +104,7 @@ Nav links: Como funciona, Integrações, Preços, FAQ, then Entrar and the CTA. 
 ## Content Conventions
 
 - Language: Brazilian Portuguese
+- Public text says "atendemos o ERP X", never "conector": customers do not know the word (owner decision of 2026-12-11)
 - Before changing any public text, read `~/obsidian/setbox/produtos/integramoda/decisoes-de-discurso-comercial.md`, `glossario-e-fronteiras.md` and `modelo-de-precos-por-plano.md`.
 - Plan prices may be published (owner decision of 2026-12-03): the three plans (Essencial, Padrão, Avançado) appear side by side in `index.html#precos`, because the decoy effect only works with all three visible, and the setup the old rule protected no longer exists. Keep the values in sync between `index.html#precos` and the Comercial section of `faq.html`. Since 2026-12-11 the prices also appear in the JSON-LD of `index.html`, in `integracao-colecao-moda.html`, in the data box of every `integracao-<erp>.html` (starting price), in the home meta description and in `llms.txt`/`llms-full.txt`.
 - Still never publish hours, hourly rate, hour-based quotes or field-level mapping detail. Sob Medida goes out as scope and value, never as hours times rate.
