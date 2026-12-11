@@ -1,0 +1,15 @@
+.capa-form{align-items:start}
+.vem{margin:0;padding:0;list-style:none;color:#E8EBE6;font-size:17px;line-height:1.5}
+.vem li{position:relative;padding:8px 0 8px 28px}
+.vem li::before{content:"";position:absolute;left:0;top:19px;width:14px;height:3px;background:#3FA110}
+.form-lead{max-width:none;min-width:0;padding:28px;border-radius:8px;background:#FFF}
+.form-lead h2{margin:0;font-size:24px;line-height:1.2;color:#1F2430}
+.form-lead .aviso{margin:0;padding:12px 16px;border:1px solid #B3261E;border-radius:6px;color:#8C1D18;font-size:15px;line-height:1.5}
+.form-lead .aviso[hidden]{display:none}
+.form-lead [aria-invalid]{border-color:#B3261E}
+.form-lead label.aceite{grid-template-columns:24px minmax(0,1fr);gap:12px;font-weight:400;font-size:14px;line-height:1.5;color:#5B6472;cursor:pointer}
+.form-lead .aceite input{width:22px;height:22px;min-height:0;margin:0;padding:0;accent-color:#2A6E0B}
+.form-lead button{width:100%;border:0;font-family:inherit;cursor:pointer}
+.form-lead button[disabled]{opacity:.7;cursor:default}
+.isca{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+@media (max-width: 479px){.form-lead{padding:24px 20px}}

@@ -5,7 +5,10 @@ __pycache__/
 *.xlsx
 *.docx
 
-static/assets/materiais/
+# Entregues por e-mail a quem preenche o formulário
+!static/assets/materiais/*.xlsx
+static/assets/materiais/gen_materiais.py
+static/assets/materiais/dicionario-estilo-erp.pdf
 
 # Gerado pelo Hugo
 /public/

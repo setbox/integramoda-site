@@ -20,7 +20,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{{ .Title }}</title>
   <meta name="description" content="{{ $desc }}">
-  <!-- Open Graph / WhatsApp / LinkedIn -->
+  {{ if .Params.noindex }}<meta name="robots" content="noindex, follow">
+  {{ end }}<!-- Open Graph / WhatsApp / LinkedIn -->
   <meta property="og:type" content="{{ .Params.ogtype | default "website" }}">
   <meta property="og:url" content="{{ partial "endereco.html" . }}">
   <link rel="canonical" href="{{ partial "endereco.html" . }}">

@@ -1,3 +1,3 @@
-{{- with .Params.erp }}{{ partial "capa-erp.html" $ }}{{ else }}{{ with .Params.capa }}{{ partial "capa.html" . }}{{ end }}{{ end }}
+{{- with .Params.erp }}{{ partial "capa-erp.html" $ }}{{ else }}{{ with .Params.captura }}{{ partial "captura.html" . }}{{ end }}{{ with .Params.capa }}{{ partial "capa.html" . }}{{ end }}{{ end }}
 {{ .Content }}
 {{- with .Params.erp }}{{ partial "fim-erp.html" $ }}{{ else }}{{ with .Params.final }}{{ partial "final.html" . }}{{ end }}{{ end -}}

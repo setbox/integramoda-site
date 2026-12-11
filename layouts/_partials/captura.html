@@ -1,0 +1,25 @@
+<section class="grade-noite capa" data-nav-hero aria-labelledby="titulo">
+ <div class="w capa-g capa-form">
+  <div class="capa-txt">
+    <span class="faixa" aria-hidden="true"></span>
+    <div><p class="fl2 fl2n" aria-hidden="true">{{ .ficha }}</p><h1 class="t" id="titulo">{{ .h1 }}</h1></div>
+    <p class="intro">{{ .intro }}</p>
+    <ul class="vem">{{ range .lista }}<li>{{ . }}</li>{{ end }}</ul>
+  </div>
+  <form class="campos form-lead" id="formulario" action="https://crm.setbox.com.br/api/leads/integra-moda" method="post" aria-labelledby="form-t">
+    <h2 class="t" id="form-t">Receba por e-mail, grátis</h2>
+    <p class="aviso" id="aviso" role="alert" hidden>Não deu para enviar. Confira os campos e tente de novo.</p>
+    <label><span>Seu nome</span><input type="text" name="name" autocomplete="name" required maxlength="120"></label>
+    <label><span>Seu e-mail</span><input type="email" name="email" autocomplete="email" required maxlength="160"></label>
+    <label><span>Sua marca</span><input type="text" name="brand" autocomplete="organization" required maxlength="120"></label>
+    <label><span>Celular com DDD <span class="aj">(opcional)</span></span><input type="tel" name="phone" autocomplete="tel-national" inputmode="tel" placeholder="(41) 99999-1234" maxlength="20" pattern="\s*(\+?55)?[\s.\-]*\(?0?[1-9][0-9]\)?[\s.\-]*9[0-9]{4}[\s.\-]*[0-9]{4}\s*" title="Celular com DDD e nove dígitos"></label>
+    <label><span>Qual ERP vocês usam?</span><select name="erp" required><option value="" selected disabled>Escolha</option>{{ range sort site.Data.erps "nome" }}<option>{{ .nome }}</option>{{ end }}<option>Outro</option><option>Não sei</option><option>Não uso ERP</option></select></label>
+    <label><span>Vocês usam a Coleção Moda?</span><select name="colecao_moda" required><option value="" selected disabled>Escolha</option><option value="yes">Sim</option><option value="considering">Estamos avaliando</option><option value="no">Não</option></select></label>
+    <label class="aceite"><input type="checkbox" name="consent" value="true" required><span>Autorizo a Integra Moda a me enviar o material e a falar comigo por e-mail e WhatsApp sobre integração de sistemas. Posso pedir para parar quando quiser. Veja a <a href="privacidade.html#site">política de privacidade</a>.</span></label>
+    <div class="isca" aria-hidden="true"><label>Site <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+    <input type="hidden" name="material" value="{{ .material }}">
+    <input type="hidden" name="started_at" id="inicio" value="">
+    <button type="submit" class="b1">{{ .botao }}</button>
+  </form>
+ </div>
+</section>
