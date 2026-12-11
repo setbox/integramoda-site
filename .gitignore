@@ -4,3 +4,5 @@ __pycache__/
 # Material enviado sob solicitação, nunca publicado
 *.xlsx
 *.docx
+
+assets/materiais/

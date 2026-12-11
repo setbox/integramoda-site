@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /assets/materiais/
 
 Sitemap: https://integramoda.com.br/sitemap.xml

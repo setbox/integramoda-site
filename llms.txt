@@ -34,6 +34,18 @@
 ## Guias
 
 - [Coleção de moda](https://integramoda.com.br/colecao-de-moda.html): o que é, tipos e como criar, com exemplo de mix, cronograma, custo e SKU
+- [O que é PLM](https://integramoda.com.br/o-que-e-plm.html): para que serve na moda e qual a diferença para o ERP
+- [Minha empresa de vestuário precisa de um PLM?](https://integramoda.com.br/minha-empresa-precisa-de-plm.html): teste, quando esperar e como escolher
+- [Minha empresa de vestuário precisa de um ERP?](https://integramoda.com.br/minha-empresa-precisa-de-erp.html): teste, quando esperar e o que um ERP de moda tem de diferente
+
+## Materiais gratuitos
+
+- [Calculadora da redigitação](https://integramoda.com.br/calculadora-de-redigitacao.html): Quanto a sua marca gasta por ano para digitar a ficha de novo no ERP.
+- [Checklist de integração](https://integramoda.com.br/checklist-integracao.html): 16 itens para saber se a empresa está pronta para integrar.
+- [Ficha técnica de roupa](https://integramoda.com.br/ficha-tecnica-de-roupa.html): Um exemplo preenchido e um modelo em branco, com custo e SKUs.
+- [Planilha de coleção de moda](https://integramoda.com.br/planilha-colecao-de-moda.html): Mix, SKUs, cronograma e pré-custo com as fórmulas prontas.
+- [Tabela de medidas](https://integramoda.com.br/tabela-de-medidas-de-roupa.html): Gradua do PP ao GG e confere a peça-piloto.
+- [Dicionário do estilo e do ERP](https://integramoda.com.br/dicionario-estilo-erp.html): 16 termos traduzidos entre a criação e a fábrica.
 
 ## Optional
 

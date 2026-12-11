@@ -42,7 +42,7 @@ Três contratos ativos, um de cada lado e um no meio: Coleção Moda, ERP e Inte
 - Acesso ao ERP: endereço e credencial, liberados pela sua TI ou pelo fornecedor.
 - Uma pessoa que decide: quem conhece as regras da casa e aprova o mapeamento.
 
-Com os acessos testados, a implantação leva até 15 dias úteis.
+Com os acessos testados, a implantação leva até 15 dias úteis. Para saber se falta algo, faça o checklist de integração.
 
 ### Quanto custa?
 
@@ -51,7 +51,7 @@ Essencial | R$ 390 | Cadastros do ERP chegam à Coleção Moda
 Padrão | R$ 590 | Os dois sentidos
 Avançado | R$ 690 | Os dois sentidos, com o cadastro completo da peça
 
-A implantação está incluída. O contrato mínimo é de 24 meses. Veja usuários, limites e condições em Preços.
+A implantação está incluída. O contrato mínimo é de 24 meses. Veja usuários, limites e condições em Preços. Para comparar com o custo de digitar tudo de novo, use a calculadora.
 
 ### Perguntas sobre a integração
 
@@ -354,6 +354,8 @@ Ficha da integração
 
 ERP: TOTVS Moda
 
+Site oficial: totvs.com/moda
+
 Situação: Atendemos este ERP
 
 Do ERP para a Coleção Moda: Todos os planos
@@ -431,6 +433,8 @@ Ficha da integração
 
 ERP: Sisplan
 
+Site oficial: sisplansistemas.com.br
+
 Situação: Atendemos este ERP
 
 Do ERP para a Coleção Moda: Todos os planos
@@ -506,6 +510,8 @@ Ficha da integração
 
 ERP: Linx
 
+Site oficial: linx.com.br
+
 Situação: Atendemos este ERP
 
 Do ERP para a Coleção Moda: Todos os planos
@@ -580,6 +586,8 @@ Falar com a equipe Ver os preços
 Ficha da integração
 
 ERP: Senior Sistemas
+
+Site oficial: senior.com.br
 
 Situação: Atendemos este ERP
 
@@ -657,6 +665,8 @@ Falar com a equipe Ver os preços
 Ficha da integração
 
 ERP: Adsomos
+
+Site oficial: adsomos.com
 
 Situação: Atendemos este ERP
 
@@ -741,6 +751,8 @@ Ficha da integração
 
 ERP: Consistem
 
+Site oficial: consistem.com.br
+
 Situação: Atendemos este ERP
 
 Do ERP para a Coleção Moda: Todos os planos
@@ -818,6 +830,8 @@ Ficha da integração
 
 ERP: Excia
 
+Site oficial: exciasistemas.com.br
+
 Situação: Atendemos este ERP
 
 Do ERP para a Coleção Moda: Todos os planos
@@ -894,6 +908,8 @@ Ficha da integração
 
 ERP: Systêxtil
 
+Site oficial: systextil.com.br
+
 Situação: Atendemos este ERP
 
 Do ERP para a Coleção Moda: Todos os planos
@@ -967,6 +983,8 @@ Falar com a equipe Ver os preços
 Ficha da integração
 
 ERP: Virtual Age
+
+Site oficial: totvs.com/moda
 
 Situação: Atendemos este ERP
 
@@ -1050,6 +1068,8 @@ Ficha da integração
 
 ERP: Vexta ERP
 
+Site oficial: vexta.com.br
+
 Situação: Atendemos este ERP
 
 Do ERP para a Coleção Moda: Todos os planos
@@ -1130,6 +1150,8 @@ Ficha da integração
 
 ERP: Organiza Têxtil
 
+Site oficial: organizatextil.com.br
+
 Situação: Atendemos este ERP
 
 Do ERP para a Coleção Moda: Todos os planos
@@ -1209,6 +1231,8 @@ Falar com a equipe Ver os preços
 Ficha da integração
 
 ERP: Produtec
+
+Site oficial: produtec.com.br
 
 Situação: Atendemos este ERP
 
@@ -2019,6 +2043,8 @@ Com markup de 2,5, que precisa cobrir despesas, impostos e margem, o preço suge
 
 Exemplo ilustrativo. Custos e markup variam por empresa.
 
+Para fazer com as suas peças, baixe o modelo de ficha técnica e a planilha de coleção.
+
 ### Da peça aprovada à produção: grade, SKU e ERP
 
 Aqui a conta que parecia pequena cresce. Cada combinação de modelo, cor e tamanho é um SKU, o código que identifica aquele item no estoque.
@@ -2066,3 +2092,626 @@ Planilha atende quem tem poucas peças. Com mais gente e mais modelos, o PLM gua
 #### Coleção de moda e Coleção Moda são a mesma coisa?
 
 Não. Coleção de moda é o conjunto de peças explicado nesta página. A Coleção Moda é um software de PLM para desenvolver coleções, e o site oficial é colecao.moda. A Integra Moda é outro produto: liga a Coleção Moda ao ERP da sua empresa.
+
+---
+
+Fonte: https://integramoda.com.br/o-que-e-plm.html
+
+## O que é PLM e para que ele serve na moda?
+
+É o lugar único onde a peça vive enquanto ainda está sendo criada. Entenda com exemplos da rotina de uma confecção, sem termos técnicos.
+
+Ler a resposta Minha empresa precisa?
+
+### O que é PLM?
+
+PLM é o sistema que guarda tudo sobre a peça, da primeira ideia até a aprovação para produzir. A sigla vem do inglês Product Lifecycle Management, ou gestão do ciclo de vida do produto.
+
+Na moda, isso quer dizer desenho, ficha técnica, medidas, materiais, provas, custo e aprovações no mesmo lugar. Sem ele, cada pedaço mora em um canto: o desenho no computador do estilo, a medida na planilha e a aprovação em uma conversa de WhatsApp.
+
+### Para que serve um PLM?
+
+Para que todo mundo trabalhe com a mesma versão da peça. Na rotina, muda isto:
+
+Situação | Sem PLM | Com PLM
+O estilo troca o botão | Avisa um por um e torce para ninguém esquecer | Muda na ficha, e todos passam a ver o botão novo
+A prova pede ajuste | Anotação no papel da modelista | Comentário guardado na própria peça
+A diretoria quer o andamento | Alguém monta uma planilha | A tela mostra em que etapa está cada modelo
+O tecido encareceu | Descobre quando a nota chega | Atualiza o preço e vê quais peças mudam de custo
+Repetir uma peça antiga | Procura a pasta de dois anos atrás | Busca pela referência
+
+### Como uma peça passa pelo PLM?
+
+#### 1. Nasce no plano da coleção
+
+A marca define que precisa de um vestido midi até R$ 150. O modelo ganha uma referência.
+
+#### 2. Ganha desenho e ficha
+
+O estilo sobe o croqui, escolhe os tecidos e preenche a ficha técnica.
+
+#### 3. Passa pela prova
+
+A peça-piloto é medida. O que precisa mudar fica registrado, com foto.
+
+#### 4. Fecha o custo
+
+Consumo e preço dos materiais viram o custo da peça, antes de comprar.
+
+#### 5. É aprovada
+
+A partir daqui, a peça vai para o sistema que cuida da fábrica: o ERP.
+
+### Qual é a diferença entre PLM e ERP?
+
+O PLM decide como a peça é. O ERP cuida de produzir e vender. Um não substitui o outro.
+
+Sistema | Responde | Quem mais usa
+PLM | Como é a peça e em que etapa está? | Estilo, produto e modelagem
+ERP | Quanto comprar, produzir, vender e faturar? | PCP, compras, fiscal e financeiro
+CAD | Qual é o molde e como encaixar no tecido? | Modelagem e corte
+Planilha | O que alguém lembrou de anotar | Todos, cada um com a sua
+
+O ponto fraco fica entre os dois: a ficha aprovada no PLM costuma ser digitada de novo no ERP. É isso que a integração entre a Coleção Moda e o ERP resolve.
+
+### O que o PLM não faz?
+
+- Não emite nota nem controla caixa. Isso é do ERP.
+- Não cria por você. Ele organiza as decisões, e quem decide é a equipe.
+- Não conserta processo confuso. Se ninguém sabe quem aprova, o sistema só mostra a confusão mais rápido.
+
+Por isso, combine as etapas e quem aprova cada uma antes de escolher o sistema.
+
+### Perguntas frequentes
+
+#### PLM é só para marca grande?
+
+Não. O que pesa é quantas pessoas mexem na mesma peça e quantos modelos a marca desenvolve. Faça o teste de oito perguntas.
+
+#### PLM e PDM são a mesma coisa?
+
+São parecidos. O PDM guarda os dados do produto. O PLM guarda os dados e também cuida de etapas, prazos e aprovações.
+
+#### Preciso ter ERP para usar um PLM?
+
+Não. O PLM funciona sozinho. Os dois se completam quando a peça aprovada precisa virar compra, produção e venda.
+
+#### A Integra Moda é um PLM?
+
+Não. A Integra Moda liga a Coleção Moda, que é um PLM para moda, ao ERP da sua empresa.
+
+---
+
+Fonte: https://integramoda.com.br/minha-empresa-precisa-de-plm.html
+
+## Minha empresa de vestuário precisa de um PLM?
+
+Depende menos do tamanho e mais da bagunça. Faça o teste, veja quando não vale a pena e o que perguntar antes de contratar.
+
+Fazer o teste O que é PLM?
+
+### Precisa ou não precisa?
+
+Precisa quando mais de uma pessoa mexe na mesma peça e já não dá para ter certeza de qual é a versão certa. Se uma pessoa cuida de poucos modelos, a planilha ainda resolve.
+
+O PLM é o sistema que guarda desenho, ficha, medidas, custo e aprovações da peça. Ele vale o preço quando o erro de informação custa mais do que ele.
+
+### Faça o teste em um minuto
+
+Marque o que acontece na sua empresa Já cortamos ou compramos com base em uma ficha desatualizada A ficha da mesma peça existe em mais de um arquivo Três ou mais pessoas mexem na mesma ficha Para saber em que etapa está a peça, é preciso perguntar a alguém As aprovações ficam no WhatsApp ou no e-mail, e depois ninguém acha O custo da peça só aparece depois da peça-piloto pronta Desenvolvemos mais de uma coleção ao mesmo tempo Quando alguém sai da empresa, a informação vai junto 0 de 8
+
+Marque os itens para ver o resultado.
+
+Enviar o resultado pelo WhatsApp
+
+A régua é nossa e serve como ponto de partida: até 2, pode esperar; de 3 a 5, comece a avaliar; 6 ou mais, já precisa.
+
+### Quando ainda não vale a pena?
+
+- Você só revende. Quem compra pronto não desenvolve a peça e não tem o que pôr no PLM.
+- Uma pessoa faz tudo. Criar, modelar e aprovar na mesma cabeça não gera versão perdida.
+- Poucos modelos, que quase não mudam. Uniforme e básico repetido vivem bem em planilha.
+- A equipe não tem tempo de implantar. Sistema que ninguém preenche vira mais um arquivo desatualizado.
+
+Nesses casos, comece pela nossa ficha técnica e pela planilha de coleção.
+
+### E para o meu tipo de empresa?
+
+Empresa | Costuma precisar? | Por quê
+Marca com fábrica própria | Sim | Estilo e produção dependem da mesma ficha
+Marca que terceiriza a costura | Sim | A ficha é a única coisa que a oficina recebe
+Private label | Sim | Cada cliente tem regras e aprovações próprias
+Facção | Raramente | Recebe a ficha pronta da marca
+Loja multimarcas | Não | Não desenvolve produto
+Ateliê ou marca começando | Ainda não | O volume cabe em planilha
+
+### Quanto custa não ter?
+
+Some o que deu errado na última coleção por informação desencontrada. Um exemplo:
+
+O que aconteceu | Custo
+100 m de tecido comprados na cor antiga, a R$ 20 | R$ 2.000
+Duas peças-piloto refeitas, a R$ 250 | R$ 500
+30 peças vendidas com desconto de R$ 60, por atraso | R$ 1.800
+Total na coleção | R$ 4.300
+
+Faça a mesma lista com os seus números e compare com a mensalidade que pediram.
+
+Exemplo ilustrativo.
+
+### O que perguntar antes de contratar?
+
+- Foi feito para moda? Peça para ver grade, cores, medidas e prova funcionando.
+- O estilista consegue usar sozinho? Leve quem desenha para a demonstração.
+- Conversa com o meu ERP? Senão, a ficha será digitada duas vezes.
+- Consigo levar os meus dados embora? Pergunte antes de assinar.
+- Quem ajuda depois da venda? Peça para falar com um cliente atual.
+
+A Coleção Moda é o PLM que a Integra Moda liga ao ERP. Veja como funciona.
+
+### Perguntas frequentes
+
+#### Quantos modelos justificam um PLM?
+
+Não há número mágico. Trinta modelos com seis pessoas mexendo pedem mais controle do que cem modelos nas mãos de uma só.
+
+#### Contrato primeiro o PLM ou o ERP?
+
+Depende da dor. Erro na criação e na ficha pede PLM. Erro em estoque, nota e compra pede ERP. Veja se a sua empresa precisa de um ERP.
+
+#### O meu ERP já tem ficha técnica. Ainda preciso?
+
+Talvez. A ficha do ERP serve para comprar e produzir. Se a criação acontece fora dele, com desenho e prova soltos, o problema continua.
+
+#### A minha equipe vai usar?
+
+Usa quando o sistema poupa trabalho de quem preenche. Comece com uma coleção e tire a planilha antiga do ar.
+
+---
+
+Fonte: https://integramoda.com.br/minha-empresa-precisa-de-erp.html
+
+## Minha empresa de vestuário precisa de um ERP?
+
+Se estoque, venda e produção contam histórias diferentes, provavelmente sim. Faça o teste e veja o que procurar em um ERP de moda.
+
+Fazer o teste PLM ou ERP primeiro?
+
+### Precisa ou não precisa?
+
+Precisa quando estoque, venda, compra e produção deixam de bater. ERP é o sistema que junta tudo isso em um lugar só, com a nota fiscal e o financeiro.
+
+A lei não obriga a ter ERP. Ela cobra notas e obrigações fiscais em dia, e isso dá para fazer sem ele enquanto o volume é pequeno. Quando cresce, o controle à mão começa a errar. Confirme com o seu contador o que vale para a sua empresa.
+
+### Faça o teste em um minuto
+
+Marque o que acontece na sua empresa O estoque anotado não bate com o da prateleira Já faltou tecido ou aviamento no meio da produção A mesma venda é digitada em mais de um lugar Vendemos por mais de um canal: loja, atacado ou site Não sabemos o que cada facção tem em mãos hoje Só descobrimos se o mês deu lucro depois que ele acaba O contador pede dados que precisamos caçar Temos centenas de combinações de modelo, cor e tamanho em estoque 0 de 8
+
+Marque os itens para ver o resultado.
+
+Enviar o resultado pelo WhatsApp
+
+A régua é nossa e serve como ponto de partida: até 2, pode esperar; de 3 a 5, comece a avaliar; 6 ou mais, já precisa.
+
+### Quando ainda não vale a pena?
+
+- Você vende por um canal só e conta o estoque em uma tarde.
+- Produz sob encomenda, uma peça por vez.
+- Um emissor de notas e uma planilha ainda fecham o mês sem susto.
+
+Nessa fase, o melhor preparo é cadastrar direito: um código por produto, um nome por cor e uma grade só. Quando o ERP chegar, metade do trabalho estará feita.
+
+### O que um ERP de moda tem de diferente?
+
+Uma camiseta em três cores e cinco tamanhos são 15 itens de estoque. Um ERP genérico pode tratar cada um como produto separado. O de moda trata como uma peça só.
+
+Na hora de | ERP genérico costuma | ERP de moda costuma
+Cadastrar | Pedir um produto por cor e tamanho | Usar grade de cor e tamanho
+Vender no atacado | Listar item por item | Digitar o pedido na grade
+Produzir | Controlar uma ordem só | Dividir a ordem em corte, costura e acabamento
+Mandar para a facção | Pedir um controle à parte | Registrar o que saiu, o que voltou e o que faltou
+
+Varia de um fornecedor para outro. Peça para ver na demonstração.
+
+### Começo pelo PLM ou pelo ERP?
+
+Comece pelo que dói mais. O PLM cuida da peça até a aprovação, e o ERP cuida do que vem depois.
+
+O que dói | Comece por
+Estoque errado, nota, financeiro | ERP
+Falta de material na produção | ERP
+Ficha errada, prova perdida, atraso na criação | PLM
+Custo da peça só aparece no fim | PLM
+A mesma ficha é digitada duas vezes | Já tem os dois: falta integrar
+
+Na dúvida, a maioria resolve primeiro venda e nota, porque é o que trava o dia. Veja também se a sua empresa precisa de um PLM.
+
+### O que perguntar antes de contratar?
+
+- Tem grade de cor e tamanho? Peça para cadastrar uma peça sua na hora.
+- Controla facção? Se você terceiriza, é essencial.
+- Quanto custa até funcionar? Some implantação, treinamento e mensalidade.
+- Dá para ligar a outros sistemas? Site, loja e PLM vão precisar conversar com ele.
+- Quem já usa no meu tamanho? Ligue para dois clientes parecidos.
+
+Atendemos 12 ERPs usados na moda. Veja a lista de ERPs que atendemos.
+
+### Perguntas frequentes
+
+#### Planilha substitui um ERP?
+
+Por um tempo, sim. Ela falha quando duas pessoas editam ao mesmo tempo, quando o estoque muda toda hora e quando a nota depende de digitar tudo de novo.
+
+#### Quem é MEI precisa de ERP?
+
+Raramente. Um emissor de notas e uma planilha de estoque costumam bastar.
+
+#### Loja de roupas precisa de ERP?
+
+Se tem mais de uma loja ou também vende pela internet, quase sempre. O estoque precisa ser um só.
+
+#### Tenho ERP. Preciso de mais alguma coisa?
+
+Se a sua marca cria as próprias peças, talvez um PLM. E, se já tem os dois, vale calcular quanto custa digitar a ficha de novo.
+
+---
+
+Fonte: https://integramoda.com.br/materiais.html
+
+## Materiais gratuitos para a sua marca
+
+Modelos para planejar a coleção, escrever a ficha e decidir se vale a pena integrar. Baixe e use, sem cadastro.
+
+Ver os modelos Abrir a calculadora
+
+Ficha do material
+
+Materiais: 6
+
+Formatos: Excel, PDF e na própria página
+
+Para quem: Estilo, produto, PCP e TI
+
+Preço: Grátis, sem cadastro
+
+### Modelos para o dia a dia
+
+- Ficha técnica de roupa Um exemplo preenchido e um modelo em branco, com custo e SKUs.
+
+Excel e PDF
+
+- Planilha de coleção de moda Mix, SKUs, cronograma e pré-custo com as fórmulas prontas.
+
+Excel
+
+- Tabela de medidas Gradua do PP ao GG e confere a peça-piloto.
+
+Excel
+
+### Ferramentas para decidir
+
+- Calculadora da redigitação Quanto a sua marca gasta por ano para digitar a ficha de novo no ERP.
+
+Na página
+
+- Checklist de integração 16 itens para saber se a empresa está pronta para integrar.
+
+Na página e em PDF
+
+- Dicionário do estilo e do ERP 16 termos traduzidos entre a criação e a fábrica.
+
+Na página e em PDF
+
+---
+
+Fonte: https://integramoda.com.br/calculadora-de-redigitacao.html
+
+## Quanto custa digitar a ficha de novo no ERP?
+
+Seis respostas rápidas e você vê as horas e o valor por ano. Os números ficam no seu navegador.
+
+Fazer a conta Ver os preços
+
+Ficha do material
+
+Formato: Na própria página
+
+Você informa: Modelos, tempo e custo da hora
+
+Ela mostra: Horas e reais por coleção e por ano
+
+Preço: Grátis, sem cadastro
+
+### Faça a sua conta
+
+Modelos por coleção Coleções por ano Minutos para cadastrar um modelo no ERP Conte ficha, cores, tamanhos, materiais e imagem. Modelos que precisam de correção (%) Consideramos que corrigir leva o mesmo tempo do cadastro. Custo da hora de quem digita (R$) Salário com encargos, dividido pelas horas do mês. Qual é o seu ERP? Escolha Adsomos Consistem Excia Linx Organiza Têxtil Produtec Senior Sisplan Systêxtil TOTVS Moda Vexta Virtual Age Outro Os valores iniciais são um exemplo. Troque pelos seus.
+
+### O que a redigitação custa
+
+Horas por coleção: 66
+
+Custo por coleção: R$ 1.980
+
+Custo por ano: R$ 7.920
+
+Em um ano, redigitar custa R$ 7.920. O plano Padrão custa R$ 7.080, sem contar o token da Coleção Moda.
+
+Enviar o resultado pelo WhatsApp
+
+### O que esta conta não mostra?
+
+- O que sobra de trabalho: a integração reduz a digitação, mas alguém continua conferindo e cuidando dos cadastros.
+- O erro que passou: um consumo digitado errado vira compra errada, e isso não está na conta.
+- O atraso: o cadastro costuma cair na semana em que a compra precisa sair.
+
+A comparação usa o plano Padrão, que leva a peça aprovada para o ERP. A implantação está incluída, e o contrato mínimo é de 24 meses. Veja os três planos.
+
+---
+
+Fonte: https://integramoda.com.br/checklist-integracao.html
+
+## Sua empresa está pronta para integrar?
+
+Marque o que já é verdade. Em dois minutos, você sabe se pode começar ou o que resolver antes.
+
+Fazer o checklist Baixar em PDF
+
+Ficha do material
+
+Formato: Na própria página e em PDF
+
+Itens: 16, em quatro grupos
+
+Para quem: Quem usa a Coleção Moda e um ERP
+
+Preço: Grátis, sem cadastro
+
+### O que já está resolvido?
+
+Acessos Sabemos qual ERP usamos e qual é a versão O fornecedor do ERP informou como liberar o acesso O token da Coleção Moda já foi pedido Existe um ambiente de teste do ERP Cadastros Tecidos e aviamentos ativos estão atualizados no ERP Não há cores repetidas com nomes diferentes As grades de tamanho são iguais nos dois sistemas As coleções têm o mesmo nome nos dois sistemas Pessoas Alguém do estilo vai participar Alguém de custos ou PCP vai participar Uma pessoa tem a palavra final sobre as regras A TI sabe que o projeto vai acontecer Decisões Sabemos em que etapa a peça deve ir para o ERP Sabemos qual sistema manda no preço Sabemos qual sistema cria o código da peça Escolhemos peças reais para testar
+
+### Como a sua empresa está
+
+0 de 16
+
+Marque os itens acima para ver o resultado.
+
+Enviar o resultado pelo WhatsApp Baixar em PDF
+
+### Por que resolver os acessos primeiro?
+
+O prazo da implantação, de até 15 dias úteis, começa quando os acessos estão liberados. E eles dependem de terceiros: o fornecedor do ERP e a Coleção Moda. Pedir cedo é o que mais adianta o projeto.
+
+Veja também o que é preciso na página da integração da Coleção Moda com o seu ERP.
+
+---
+
+Fonte: https://integramoda.com.br/ficha-tecnica-de-roupa.html
+
+## Ficha técnica de roupa pronta para o ERP
+
+Um vestido preenchido de ponta a ponta e um modelo em branco. Com consumo, custo, medidas e os códigos que o ERP vai pedir.
+
+Baixar em Excel Ver os PDFs
+
+Ficha do material
+
+Formato: Excel e PDF
+
+Vem com: Exemplo preenchido e modelo em branco
+
+Calcula: Custo, preço, medidas e SKUs
+
+Preço: Grátis, sem cadastro
+
+### Escolha o seu modelo
+
+Excel com fórmulas PDF preenchido PDF em branco
+
+O download começou. Usa a Coleção Moda e um ERP? Diga qual é, e respondemos o que dá para integrar.
+
+Contar qual é o meu ERP
+
+Exemplo ilustrativo. Códigos, preços e medidas são fictícios.
+
+### O que não pode faltar em uma ficha técnica?
+
+A ficha está boa quando alguém que nunca viu a peça consegue produzir sem telefonar para o estilo.
+
+Parte | Responde | Quem usa
+Identificação | Que peça é esta e de qual coleção? | Todos
+Desenho | Como ela é, de frente e de costas? | Modelagem e costura
+Materiais | O que entra e quanto gasta? | Compras e custos
+Medidas | Que tamanho a peça pronta deve ter? | Modelagem e qualidade
+Cores e SKUs | Quais versões vão existir? | Cadastro e estoque
+Montagem | Em que ordem se costura? | Facção
+
+### Como calcular o custo pela ficha?
+
+Multiplique o consumo pela perda e pelo preço, e some tudo. No vestido do exemplo:
+
+- Tecido: 1,42 m, mais 5% de perda, a R$ 18,90 o metro, dá R$ 28,18.
+- Aviamentos: botões, linha e etiqueta somam R$ 3,35.
+- Costura: R$ 22,00.
+
+O custo fica em R$ 53,53. Com markup de 2,6, o preço sugerido é R$ 139,18. A perda é o item mais esquecido: sem ela, a conta erra para menos em todas as peças.
+
+### O que deixa a ficha pronta para o ERP?
+
+O ERP não entende "viscose preta". Ele entende códigos. Por isso o modelo tem três cuidados:
+
+- Código do material: o mesmo do ERP, para não cadastrar o tecido duas vezes.
+- Sigla da cor: uma só por cor, como PRE para preto.
+- SKU: referência, cor e tamanho, como 1007-PRE-M. A planilha monta sozinha.
+
+Planejando a coleção inteira? Use a planilha de coleção.
+
+---
+
+Fonte: https://integramoda.com.br/planilha-colecao-de-moda.html
+
+## Planilha de coleção de moda
+
+Quatro contas que toda coleção pede, já prontas: quantas peças, quantos códigos, quais prazos e qual preço.
+
+Baixar em Excel Ver o que vem
+
+Ficha do material
+
+Formato: Excel
+
+Abas: Mix, SKUs, Cronograma e Pré-custo
+
+Vem com: Exemplo de 24 modelos
+
+Preço: Grátis, sem cadastro
+
+### O que cada aba responde?
+
+Baixar a planilha
+
+O download começou. Usa a Coleção Moda e um ERP? Diga qual é, e respondemos o que dá para integrar.
+
+Contar qual é o meu ERP
+
+Aba | Você informa | Ela responde
+Mix | Modelos por tipo de peça | Qual o peso de cada tipo na coleção
+SKUs | Cores e tamanhos | Quantos códigos vão existir e quantas horas leva para cadastrar
+Cronograma | A data de lançamento | Quando cada etapa começa, termina e o que atrasou
+Pré-custo | Consumo, preços e markup | Se a peça cabe no preço que o cliente paga
+
+### Por onde começar?
+
+#### 1. Monte o mix
+
+Troque os tipos e as quantidades do exemplo. A aba SKUs usa esses totais.
+
+#### 2. Marque o lançamento
+
+As datas são contadas de trás para frente. Se a primeira etapa cair no passado, corte modelos ou adie.
+
+#### 3. Teste o preço antes de cortar
+
+Lance as peças mais caras no Pré-custo. A que passar do alvo volta para a ficha, para trocar tecido ou acabamento.
+
+### Por que a aba SKUs mostra horas?
+
+Porque é o trabalho que ninguém põe no cronograma. No exemplo, 24 modelos viram 360 códigos. A 45 minutos por modelo, são 18 horas de digitação bem na semana mais corrida.
+
+Quer ver isso em reais? Faça a conta na calculadora da redigitação. Para entender cada etapa, leia o guia de coleção de moda.
+
+Os tempos são ilustrativos. Cronometre um cadastro seu e troque o número.
+
+---
+
+Fonte: https://integramoda.com.br/tabela-de-medidas-de-roupa.html
+
+## Tabela de medidas que confere a peça-piloto
+
+Preencha o tamanho M. A planilha gradua os outros tamanhos e avisa quando a peça-piloto saiu da tolerância.
+
+Baixar em Excel Ver como funciona
+
+Ficha do material
+
+Formato: Excel
+
+Tamanhos: PP, P, M, G e GG
+
+Confere: Peça-piloto, medida por medida
+
+Preço: Grátis, sem cadastro
+
+### Como a planilha confere a peça?
+
+Baixar a tabela
+
+O download começou. Usa a Coleção Moda e um ERP? Diga qual é, e respondemos o que dá para integrar.
+
+Contar qual é o meu ERP
+
+Escolha o tamanho, meça a peça e digite. Cada linha responde "Dentro" ou "Fora da tolerância". Assim a conversa com a oficina é sobre números.
+
+### Como uma medida vira cinco tamanhos?
+
+Some o aumento para subir um tamanho e subtraia para descer. Com busto de 96 cm no M e aumento de 4 cm:
+
+PP | P | M | G | GG
+88 | 92 | 96 | 100 | 104
+
+Nem tudo cresce igual. No mesmo vestido do exemplo, o busto aumenta 4 cm por tamanho, e a manga, só meio centímetro.
+
+Medidas ilustrativas. Use as do seu molde e do seu público.
+
+### Quanto a peça pode errar?
+
+Quem decide é a marca. Um ponto de partida é pensar no que o cliente percebe ao vestir:
+
+- Mais rígida: ombro, decote e manga, onde pouco já aparece.
+- Mais solta: barra e comprimento, onde o tecido disfarça.
+- Malha: meça com a peça descansada, porque ela estica na mão.
+
+Combine a tolerância antes de cortar e escreva na ficha técnica.
+
+---
+
+Fonte: https://integramoda.com.br/dicionario-estilo-erp.html
+
+## Dicionário do estilo e do ERP
+
+As duas áreas falam da mesma peça com palavras diferentes. Aqui estão 16 traduções para a próxima reunião.
+
+Baixar em PDF Ver os termos
+
+Ficha do material
+
+Formato: Na própria página e em PDF
+
+Termos: 16
+
+Para quem: Estilo, PCP, compras e TI
+
+Preço: Grátis, sem cadastro
+
+### Quem diz o quê?
+
+O estilo diz | O ERP diz | O que é
+Ficha técnica | Estrutura do produto | Tudo o que entra na peça, com quantidades. Em inglês, BOM
+Tecido e aviamento | Insumo, matéria-prima ou componente | Cada material usado para fabricar a peça
+Consumo | Quantidade por unidade | Quanto de cada material uma peça gasta
+Referência | Código do produto | O número que identifica o modelo
+Cartela de cores | Cadastro de cores | As cores que a coleção pode usar
+Grade | Faixa de tamanhos | Os tamanhos em que a peça é feita, como PP a GG
+Cor e tamanho da peça | SKU ou item | O código de uma combinação única, que tem estoque próprio
+Peça-piloto | Protótipo ou amostra | A primeira peça costurada, para provar e corrigir
+Sequência de costura | Roteiro de produção | As operações, na ordem em que acontecem
+Estampa, bordado e lavagem | Beneficiamento | O serviço feito no tecido ou na peça, muitas vezes fora
+Facção | Terceiro ou prestador | A oficina que costura para a marca
+Mandar cortar | Ordem de produção (OP) | O documento que autoriza fabricar, com quantidade e prazo
+Lista de compras | Necessidade de materiais (MRP) | O cálculo do que falta comprar para produzir
+Planejar a produção | PCP ou PPCP | Decidir o que, quanto e quando produzir
+Preço sugerido | Formação de preço | Custo, despesas, impostos e margem viram preço
+Coleção | Período ou grupo de produtos | O conjunto que é lançado junto. Precisa ter o mesmo nome nos dois sistemas
+
+Os nomes podem variar conforme o ERP.
+
+Baixar em PDF
+
+O download começou. Usa a Coleção Moda e um ERP? Diga qual é, e respondemos o que dá para integrar.
+
+Contar qual é o meu ERP
+
+### Qual palavra mais confunde?
+
+Grade. Para uns, são só os tamanhos. Para outros, cor e tamanho juntos. Há ainda quem chame de grade a quantidade de cada tamanho no pedido.
+
+Antes de combinar qualquer regra entre sistemas, pergunte: "quando você diz grade, está falando de quê?".
+
+### E as siglas?
+
+- PLM: o sistema que cuida da peça da ideia à aprovação, como a Coleção Moda.
+- ERP: o sistema que cuida de compra, produção, estoque e nota fiscal.
+- API: a porta por onde um sistema conversa com outro.
+- SKU: o código de uma combinação de modelo, cor e tamanho.
+
+Quer ver os termos em uso? Baixe a ficha técnica preenchida.
