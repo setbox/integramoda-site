@@ -63,3 +63,8 @@
   nome: Produtec
   segmento: Têxtil e confecção
   site: https://produtec.com.br/
+- codigo: C13
+  slug: omie
+  nome: Omie
+  segmento: Gestão empresarial
+  site: https://www.omie.com.br/

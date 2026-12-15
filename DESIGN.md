@@ -325,7 +325,7 @@ Two radii carry the system: 6px for controls (buttons, tabs), 8px for containers
 A mono line (13px, Ink Secondary) followed by a 40px Outline rule, placed before a section heading and outside the `h2`, `aria-hidden`. Home: "Ficha 02 · Como funciona"; Integrações A.00 to A.08; FAQ B.00 to B.06; Privacidade C.00 to C.08.
 
 ### Item codes
-One prefix per kind of object, identical on every page: E01-E16 (ERP to PLM items), S01-S13 (PLM to ERP items), T01-T03 (third parties), R01-R05 (routines), M1-M6 (moments), N1-N3 (notes), C01-C12 (ERP connectors), F1-F3 (steps of "Como funciona"). The pricing conditions carry no code, only their titles. Codes sit in Plex Mono, Button Green on light, and are `aria-hidden` when they only decorate a heading.
+One prefix per kind of object, identical on every page: E01-E16 (ERP to PLM items), S01-S13 (PLM to ERP items), T01-T03 (third parties), R01-R05 (routines), M1-M6 (moments), N1-N3 (notes), C01-C13 (ERP connectors), F1-F3 (steps of "Como funciona"). The pricing conditions carry no code, only their titles. Codes sit in Plex Mono, Button Green on light, and are `aria-hidden` when they only decorate a heading.
 
 ### Dimension line (cota)
 A thin line with arrowhead terminals and mono text in the middle ("Coleção Moda → ERP"), used above sheets and tables to say what is being measured. Decorative and `aria-hidden`.

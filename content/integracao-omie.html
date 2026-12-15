@@ -1,0 +1,43 @@
+---
+title: Integração Coleção Moda e Omie - Integra Moda
+description: 'Integre a Coleção Moda ao Omie: cor e tamanho como variações do produto, quem libera a chave de acesso e o que conferir se a loja virtual já usa o Omie.'
+lastmod: '2026-12-15'
+documento: ERP C13 · Omie
+weight: 15
+grupo: erp
+erp: omie
+css:
+- base
+- conteudo
+- artigo
+- erp
+intro: A peça aprovada na Coleção Moda chega ao Omie com cor, tamanho e consumo, sem ninguém cadastrar tudo de novo.
+schema:
+  tipo: servico
+  nome: Omie
+  pai: integracao-colecao-moda
+---
+{{< secao id="variacoes" ficha="C13 · Variações" titulo="Como a cor e o tamanho entram no Omie?" >}}
+<p>O <a href="https://www.omie.com.br/" target="_blank" rel="noopener">Omie</a> atende comércio, serviços e indústria, não só moda. Nele, a grade é montada com variações: o produto tem uma ou duas características principais, como cor e tamanho, e cada combinação vira um item.</p>
+<div class="tbl" tabindex="0" role="region" aria-label="Da peça às variações no Omie"><table><thead><tr><th scope="col">Peça</th><th scope="col">Cores</th><th scope="col">Tamanhos</th><th scope="col">Variações no Omie</th></tr></thead><tbody><tr><td>Legging</td><td>4</td><td>PP, P, M, G, GG</td><td>20</td></tr><tr><td>Top</td><td>3</td><td>P, M, G</td><td>9</td></tr><tr><td>Faixa de cabelo</td><td>5</td><td>Único</td><td>5</td></tr></tbody></table></div>
+<p class="nota">Exemplo ilustrativo.</p>
+<p>Decida isso antes do primeiro lançamento de estoque. O Omie não deixa acrescentar variações a um produto que já teve movimentação.</p>
+{{< /secao >}}
+
+{{< secao id="chave" ficha="C13 · Chave de acesso" titulo="Quem libera o acesso ao Omie?" >}}
+<p>Alguém da sua empresa com perfil de administrador. O Omie usa um par de códigos, App Key e App Secret, que só o administrador consegue ver.</p>
+<ol><li>No Omie, abra "Meus Aplicativos" e clique na engrenagem do aplicativo da empresa.</li><li>Entre em "Resumo do App".</li><li>Procure a área "Chave de Integração (API)".</li></ol>
+<p><strong>Cuidado:</strong> não gere uma chave nova sem avisar. Quando a chave muda, tudo o que usava a antiga para de funcionar, como a loja virtual. E trate o App Secret como senha: nada de colar em grupo de mensagem.</p>
+{{< /secao >}}
+
+{{< secao id="ligados" ficha="C13 · Outros sistemas" titulo="O que mais já está ligado ao seu Omie?" >}}
+<p>Loja virtual, marketplace e relatórios costumam usar o mesmo cadastro de produtos. Antes de integrar, responda:</p>
+<ul><li><strong>Quem cria o produto hoje?</strong> Se a loja virtual também cria, a mesma peça pode nascer duas vezes.</li><li><strong>Quem muda o preço?</strong> Escolha um sistema só.</li><li><strong>Qual código todos usam?</strong> A referência da Coleção Moda precisa ser reconhecida nos outros.</li><li><strong>Quem precisa ser avisado?</strong> Anote o contato de quem cuida de cada ligação.</li></ul>
+<p>Com essas respostas, a peça tem uma porta de entrada só: aprovada na Coleção Moda, cadastrada no Omie e pronta para os demais.</p>
+{{< /secao >}}
+
+{{< perguntas ficha="C13 · Perguntas" titulo="Perguntas sobre Coleção Moda e Omie" >}}
+{{< pergunta titulo="A integração cria a ordem de produção no Omie?" >}}<p>Não nos três planos. A peça chega pronta para o seu PCP, e a ordem de produção pode ser contratada como Sob Medida.</p>{{< /pergunta >}}
+{{< pergunta titulo="O Omie limita o uso da integração?" >}}<p>Sim, o Omie define quantas chamadas aceita por minuto, e contas de teste têm um limite diário menor. Conferimos isso no levantamento.</p>{{< /pergunta >}}
+{{< pergunta titulo="A nota fiscal continua no Omie?" >}}<p>Sim. Venda, nota fiscal e financeiro continuam no Omie, como hoje. A integração cuida dos cadastros e da peça.</p>{{< /pergunta >}}
+{{< /perguntas >}}

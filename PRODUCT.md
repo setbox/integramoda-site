@@ -22,7 +22,7 @@ Each integration is defined with the brand's team and developed for that company
 
 ## Operating Context
 
-- Systems on each side: the Coleção Moda PLM and the brand's ERP. Connectors are listed for TOTVS Moda, Sisplan, Linx, Senior Sistemas, Adsomos, Consistem, Excia, Systextil, Virtual Age, Vexta, Organiza Têxtil and Produtec; other ERPs on request.
+- Systems on each side: the Coleção Moda PLM and the brand's ERP. Connectors are listed for TOTVS Moda, Sisplan, Linx, Senior Sistemas, Adsomos, Consistem, Excia, Systextil, Virtual Age, Vexta, Organiza Têxtil, Produtec and Omie; other ERPs on request.
 - Implementation steps, included in every plan: survey and field mapping, development, tests and acceptance with technical documentation.
 - The field mapping document approved in the survey defines what is integrated, in which direction and with which rules.
 - Contact is by e-mail (contato@setbox.com.br) and WhatsApp.
