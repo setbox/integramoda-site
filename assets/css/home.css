@@ -238,6 +238,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid #3FA110; outline-offs
 .grade tr.grp td.g { background: #EDF1EB; }
 .grade tbody tr { border-bottom: 1px solid #E2E6E0; }
 .grade tbody th[scope="row"] { padding: 10px 12px 10px 20px; text-align: left; font-weight: 400; font-size: 15px; line-height: 1.45; }
+.grade tbody th[scope="row"] .obs { display: block; font-size: 12px; color: #5B6472; }
 .grade tbody td { padding: 10px 4px; text-align: center; vertical-align: middle; }
 .grade tbody td.g { background: #F5F7F4; }
 .grade td svg { margin: 0 auto; }
